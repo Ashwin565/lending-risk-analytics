@@ -1,0 +1,8 @@
+Dataset,Column,Missing Count,Missing Percentage
+Customers,bureau_score,959,7.99
+Customers,credit_utilisation_pct,959,7.99
+Applications,reject_reason,9840,42.46
+Applications,bureau_score,1825,7.88
+Applications,loan_id,13343,57.58
+Loans,closed_date,1565,15.92
+Installments,paid_date,5242,15.13

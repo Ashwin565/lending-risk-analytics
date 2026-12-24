@@ -1,0 +1,5 @@
+Validation Category,Total Checks,Passed Checks,Failed Checks,Pass Rate (%),Status
+Duplicate Records,4,4,0,100.0,PASS
+Primary Key Validation,4,4,0,100.0,PASS
+Referential Integrity,5,5,0,100.0,PASS
+Logical Business Rules,32,32,0,100.0,PASS

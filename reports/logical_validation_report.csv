@@ -1,0 +1,33 @@
+Validation Check,Invalid Records,Status
+Invalid customer age,0,PASS
+Invalid monthly income,0,PASS
+Invalid bureau score,0,PASS
+Invalid credit utilisation,0,PASS
+Invalid requested amount,0,PASS
+Invalid application decision,0,PASS
+Rejected application with loan,0,PASS
+Missing rejection reason,0,PASS
+Invalid application date,0,PASS
+Invalid principal,0,PASS
+Invalid tenure,0,PASS
+Invalid interest rate,0,PASS
+Invalid processing fee,0,PASS
+Invalid credit band,0,PASS
+Invalid loan status,0,PASS
+Invalid disbursement date,0,PASS
+Invalid closure date,0,PASS
+Closed loan without date,0,PASS
+Active loan with closure date,0,PASS
+Negative amounts,0,PASS
+Excess principal payment,0,PASS
+Excess interest payment,0,PASS
+Excess penalty payment,0,PASS
+Unpaid installment with payment,0,PASS
+Paid installment without principal,0,PASS
+Payment after snapshot,0,PASS
+Invalid due date,0,PASS
+Invalid paid date,0,PASS
+Invalid installment schedule,0,PASS
+Closed loan with unpaid EMI,0,PASS
+Active loan with all EMIs paid,0,PASS
+Principal reconciliation issues,0,PASS

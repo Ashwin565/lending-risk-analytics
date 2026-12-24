@@ -1,0 +1,5 @@
+Table,Total Rows,Primary Key,Duplicate Rows,Unique IDs,Missing IDs,PK Valid
+Customers,12000,customer_id,0,12000,0,True
+Applications,23174,application_id,0,23174,0,True
+Loans,9831,loan_id,0,9831,0,True
+Installments,34656,installment_id,0,34656,0,True

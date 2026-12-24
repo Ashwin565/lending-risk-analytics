@@ -1,0 +1,6 @@
+Relationship,Foreign Key,Invalid References,Status
+Applications -> Customers,customer_id,0,PASS
+Loans -> Customers,customer_id,0,PASS
+Loans -> Applications,application_id,0,PASS
+Installments -> Loans,loan_id,0,PASS
+Applications -> Loans,loan_id,0,PASS

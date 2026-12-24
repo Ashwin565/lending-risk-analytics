@@ -1,0 +1,5 @@
+Dataset,Rows,Columns,Total Cells,Missing Values,Duplicate Rows
+Customers,12000,12,144000,1918,0
+Applications,23174,8,185392,25008,0
+Loans,9831,15,147465,1565,0
+Installments,34656,11,381216,5242,0
