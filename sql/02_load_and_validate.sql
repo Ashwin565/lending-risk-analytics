@@ -58,35 +58,6 @@ SET
 
 SHOW WARNINGS;
 
-SELECT COUNT(*) AS total_customers
-FROM customers;
-
--- 2. Import Applications Data
-
-LOAD DATA LOCAL INFILE
-'C:/Users/Ashwin.V/git/lending-risk-analytics/data/raw/applications.csv'
-INTO TABLE applications
-FIELDS TERMINATED BY ','
-OPTIONALLY ENCLOSED BY '"'
-LINES TERMINATED BY '\n'
-IGNORE 1 ROWS
-(
-    application_id,
-    customer_id,
-    application_date,
-    decision,
-    @reject_reason,
-    @bureau_score,
-    requested_amount,
-    @loan_id
-)
-SET
-    reject_reason = NULLIF(@reject_reason, ''),
-    bureau_score = NULLIF(@bureau_score, ''),
-    loan_id = NULLIF(TRIM(TRAILING '\r' FROM @loan_id), '');
-
-SHOW WARNINGS;
-
 SELECT COUNT(*) AS total_applications
 FROM applications;
 
@@ -190,7 +161,7 @@ UNION ALL
 SELECT 'Installments', COUNT(*)
 FROM installments;
 
----Preview imported records
+-- Preview imported records
 
 SELECT * FROM customers
 LIMIT 5;
@@ -204,7 +175,7 @@ LIMIT 5;
 SELECT * FROM installments
 LIMIT 5;
 
----Verify missing values
+-- Verify missing values
 
 SELECT
     COUNT(*) - COUNT(bureau_score) AS missing_bureau_score,
@@ -225,3 +196,66 @@ SELECT
     COUNT(*) - COUNT(paid_date) AS missing_paid_date
 FROM installments;
 
+-- 5. Validate Record Counts
+
+SELECT 'customers' AS table_name, COUNT(*) AS total_records
+FROM customers
+
+UNION ALL
+
+SELECT 'applications', COUNT(*)
+FROM applications
+
+UNION ALL
+
+SELECT 'loans', COUNT(*)
+FROM loans
+
+UNION ALL
+
+SELECT 'installments', COUNT(*)
+FROM installments;
+
+-- 6. Validate Application-Loan Relationship
+
+SELECT COUNT(*) AS invalid_loan_references
+FROM applications AS a
+LEFT JOIN loans AS l
+    ON a.loan_id = l.loan_id
+WHERE a.loan_id IS NOT NULL
+    AND l.loan_id IS NULL;
+
+-- 7. Add Application-Loan Foreign Key
+
+ALTER TABLE applications
+ADD CONSTRAINT fk_application_loan
+FOREIGN KEY (loan_id)
+REFERENCES loans(loan_id);
+
+-- 8. Validate Missing Values
+
+SELECT
+    COUNT(*) - COUNT(bureau_score)
+        AS missing_bureau_score,
+    COUNT(*) - COUNT(credit_utilisation_pct)
+        AS missing_credit_utilisation
+FROM customers;
+
+SELECT
+    COUNT(*) - COUNT(reject_reason)
+        AS missing_reject_reason,
+    COUNT(*) - COUNT(bureau_score)
+        AS missing_bureau_score,
+    COUNT(*) - COUNT(loan_id)
+        AS missing_loan_id
+FROM applications;
+
+SELECT
+    COUNT(*) - COUNT(closed_date)
+        AS missing_closed_date
+FROM loans;
+
+SELECT
+    COUNT(*) - COUNT(paid_date)
+        AS missing_paid_date
+FROM installments;
