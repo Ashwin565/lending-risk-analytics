@@ -1,0 +1,6 @@
+validation_category,total_checks,passed_checks,failed_checks,pass_rate_pct,status
+Record Count,4,4,0,100.0,PASS
+Missing Values,46,46,0,100.0,PASS
+Loan Principal,1,1,0,100.0,PASS
+Application Approval Rate,1,1,0,100.0,PASS
+Repayment Amount,3,3,0,100.0,PASS

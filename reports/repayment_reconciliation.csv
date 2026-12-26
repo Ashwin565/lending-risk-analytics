@@ -1,0 +1,4 @@
+metric,csv_value,mysql_value,difference,status
+Total Principal Paid,245594240.37,245594240.37,0.0,PASS
+Total Interest Paid,26616486.0,26616486.0,0.0,PASS
+Total Repayment,272210726.37,272210726.37,0.0,PASS

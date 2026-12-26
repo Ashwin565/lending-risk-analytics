@@ -1,0 +1,5 @@
+table_name,csv_count,mysql_count,difference,status
+customers,12000,12000,0,PASS
+applications,23174,23174,0,PASS
+loans,9831,9831,0,PASS
+installments,34656,34656,0,PASS
