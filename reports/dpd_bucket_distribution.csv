@@ -1,0 +1,6 @@
+dpd_bucket,installment_count,percentage,total_principal_due
+0 DPD,22175,72.84,186075603.58
+1-30 DPD,6064,19.92,49852765.4
+31-60 DPD,877,2.88,7522021.93
+61-90 DPD,478,1.57,3846068.8
+90+ DPD,851,2.8,7343141.76
