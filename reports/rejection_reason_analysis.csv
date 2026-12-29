@@ -1,0 +1,6 @@
+reject_reason,rejected_applications,total_requested_amount,avg_requested_amount,rejection_share_pct,cumulative_share_pct
+Policy / other,10170,532405000.0,52350.54,76.27,76.27
+Low income,1694,33844000.0,19978.75,12.7,88.98
+Low bureau score,727,37208000.0,51180.19,5.45,94.43
+KYC failure,378,17726000.0,46894.18,2.83,97.26
+High enquiries,365,18348000.0,50268.49,2.74,100.0

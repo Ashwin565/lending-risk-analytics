@@ -1,0 +1,17 @@
+metric,value,unit
+Total Applications,23174.0,Count
+Approved Applications,9840.0,Count
+Rejected Applications,13334.0,Count
+Disbursed Applications,9831.0,Count
+Approval Rate,42.46,%
+Rejection Rate,57.54,%
+Disbursement Conversion Rate,99.91,%
+Application to Disbursement Rate,42.42,%
+Total Requested Amount,1154579000.0,INR
+Average Requested Amount,49822.17,INR
+NTC Applications,1825.0,Count
+NTC Approved Applications,207.0,Count
+NTC Application Share,7.88,%
+NTC Approval Rate,11.34,%
+New Borrower Approval Rate,36.06,%
+Repeat Borrower Approval Rate,62.51,%

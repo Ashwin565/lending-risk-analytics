@@ -1,0 +1,5 @@
+source_channel,total_applications,approved_applications,rejected_applications,disbursed_applications,total_requested_amount,avg_requested_amount,approval_rate,rejection_rate,disbursement_conversion_rate,application_share_pct
+Paid Marketing,6607,2830,3777,2829,326864000.0,49472.38,42.83,57.17,99.96,28.51
+Partner,5731,2431,3300,2429,285223000.0,49768.45,42.42,57.58,99.92,24.73
+Organic,8040,3405,4635,3401,401399000.0,49925.25,42.35,57.65,99.88,34.69
+Referral,2796,1174,1622,1172,141093000.0,50462.45,41.99,58.01,99.83,12.07

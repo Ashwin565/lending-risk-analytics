@@ -1,0 +1,6 @@
+income_band,total_applications,approved_applications,rejected_applications,disbursed_applications,total_requested_amount,avg_requested_amount,approval_rate,rejection_rate,disbursement_conversion_rate,application_share_pct
+Below 25K,10330,3990,6340,3986,302466000.0,29280.35,38.63,61.37,99.9,44.58
+25K-50K,10302,4590,5712,4585,585818000.0,56864.49,44.55,55.45,99.89,44.45
+50K-75K,2075,1017,1058,1017,200392000.0,96574.46,49.01,50.99,100.0,8.95
+75K-100K,352,186,166,186,48033000.0,136457.39,52.84,47.16,100.0,1.52
+100K+,115,57,58,57,17870000.0,155391.3,49.57,50.43,100.0,0.5

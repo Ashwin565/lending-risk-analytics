@@ -1,0 +1,4 @@
+employment_type,total_applications,approved_applications,rejected_applications,disbursed_applications,total_requested_amount,avg_requested_amount,approval_rate,rejection_rate,disbursement_conversion_rate,application_share_pct
+Other,2801,1250,1551,1248,140999000.0,50338.81,44.63,55.37,99.84,12.09
+Self-employed,6852,2923,3929,2920,338264000.0,49367.19,42.66,57.34,99.9,29.57
+Salaried,13521,5667,7854,5663,675316000.0,49945.71,41.91,58.09,99.93,58.35
