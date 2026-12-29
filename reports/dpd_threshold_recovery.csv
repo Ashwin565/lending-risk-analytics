@@ -1,0 +1,4 @@
+dpd_threshold,recovered_installments,principal_recovered,recovery_share_pct
+1-30 DPD,5816,47754791.64,80.69
+31+ DPD,1378,11427236.58,19.31
+90+ DPD,161,1334285.72,2.25

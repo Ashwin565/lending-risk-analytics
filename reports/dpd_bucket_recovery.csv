@@ -1,0 +1,5 @@
+recovery_bucket,recovered_installments,principal_recovered,interest_recovered,total_recovered,recovery_share_pct
+1-30 DPD,5816,47754791.64,5237795.66,52992587.3,80.69
+31-60 DPD,795,6804088.85,731026.71,7535115.56,11.5
+61-90 DPD,422,3288862.01,349088.2,3637950.21,5.56
+90+ DPD,161,1334285.72,116678.84,1450964.56,2.25

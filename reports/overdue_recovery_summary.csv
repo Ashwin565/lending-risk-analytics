@@ -1,0 +1,8 @@
+metric,value,unit
+Total Paid Installments,29350.0,Count
+Late Paid Installments,7194.0,Count
+Total Principal Collected,245068720.27,INR
+Overdue Principal Recovered,59182028.22,INR
+Overdue Interest Recovered,6434589.41,INR
+Total Overdue Amount Recovered,65616617.63,INR
+Overdue Recovery Share,24.15,%
