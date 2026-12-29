@@ -1,0 +1,14 @@
+metric,value,unit
+Total Paid Installments,29414.0,Count
+Prepaid Installments,18452.0,Count
+Prepaid Principal,154535904.93,INR
+Prepaid Interest,16737035.9,INR
+Prepayment Count Share,62.73,%
+Prepayment Principal Share,62.92,%
+Average Days Paid Early,2.99,Days
+Penalized Installments,8270.0,Count
+Penalty Incidence Rate,27.16,%
+Total Penalty Levied,5670874.0,INR
+Total Penalty Collected,3234183.0,INR
+Total Uncollected Penalty,2436691.0,INR
+Penalty Collection Efficiency,57.03,%

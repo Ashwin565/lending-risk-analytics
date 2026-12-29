@@ -1,0 +1,6 @@
+credit_band,total_installments,penalized_installments,penalty_levied,penalty_collected,uncollected_penalty,penalty_incidence_rate,penalty_collection_efficiency
+A,14492,3345,1760971,1223566,537405,23.08,69.48
+B,8538,2324,1483653,907876,575777,27.22,61.19
+C,4969,1569,1241571,646099,595472,31.58,52.04
+D,2157,879,931547,367158,564389,40.75,39.41
+E,289,153,253132,89484,163648,52.94,35.35

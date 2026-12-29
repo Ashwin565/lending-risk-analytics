@@ -1,0 +1,4 @@
+payment_type,installment_count,principal_collected,interest_collected,count_share_pct,principal_share_pct
+Late Payment,7194,59182028.22,6434589.41,24.46,24.1
+On-time Payment,3768,31876307.22,3444860.69,12.81,12.98
+Prepayment,18452,154535904.93,16737035.9,62.73,62.92
