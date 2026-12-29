@@ -1,0 +1,16 @@
+analysis,segment,metric,python_value,sql_value,difference,tolerance,status
+Overall Roll-Rate Metrics,Overall,total_roll_loans,1740.0,1740.0,0.0,0.0,PASS
+Overall Roll-Rate Metrics,Overall,previous_delinquent_loans,577.0,577.0,0.0,0.0,PASS
+Overall Roll-Rate Metrics,Overall,previous_current_loans,1163.0,1163.0,0.0,0.0,PASS
+Overall Roll-Rate Metrics,Overall,cured_loans,65.0,65.0,0.0,0.0,PASS
+Overall Roll-Rate Metrics,Overall,improved_loans,2.0,2.0,0.0,0.0,PASS
+Overall Roll-Rate Metrics,Overall,deteriorated_loans,288.0,288.0,0.0,0.0,PASS
+Overall Roll-Rate Metrics,Overall,stable_loans,1024.0,1024.0,0.0,0.0,PASS
+Overall Roll-Rate Metrics,Overall,closed_loans,361.0,361.0,0.0,0.0,PASS
+Overall Roll-Rate Metrics,Overall,new_delinquent_loans,201.0,201.0,0.0,0.0,PASS
+Overall Roll-Rate Metrics,Overall,cure_rate,11.27,11.27,0.0,0.01,PASS
+Overall Roll-Rate Metrics,Overall,improvement_rate,0.35,0.35,0.0,0.01,PASS
+Overall Roll-Rate Metrics,Overall,deterioration_rate,16.55,16.55,0.0,0.01,PASS
+Overall Roll-Rate Metrics,Overall,stabilization_rate,58.85,58.85,0.0,0.01,PASS
+Overall Roll-Rate Metrics,Overall,closure_rate,20.75,20.75,0.0,0.01,PASS
+Overall Roll-Rate Metrics,Overall,new_delinquency_rate,17.28,17.28,0.0,0.01,PASS

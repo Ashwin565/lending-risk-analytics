@@ -1,0 +1,1741 @@
+loan_id,current_dpd_previous_python,current_dpd_current_python,dpd_bucket_previous_python,dpd_bucket_current_python,transition_type_python,current_dpd_previous_sql,current_dpd_current_sql,dpd_bucket_previous_sql,dpd_bucket_current_sql,transition_type_sql,_merge,status
+9,0,7,0 DPD,1-30 DPD,Deteriorated,0,7,0 DPD,1-30 DPD,Deteriorated,both,PASS
+14,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+20,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+28,39,69,31-60 DPD,61-90 DPD,Deteriorated,39,69,31-60 DPD,61-90 DPD,Deteriorated,both,PASS
+31,0,4,0 DPD,1-30 DPD,Deteriorated,0,4,0 DPD,1-30 DPD,Deteriorated,both,PASS
+32,438,468,90+ DPD,90+ DPD,Stable,438,468,90+ DPD,90+ DPD,Stable,both,PASS
+35,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+36,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+37,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+40,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+41,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+45,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+54,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+64,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+69,17,47,1-30 DPD,31-60 DPD,Deteriorated,17,47,1-30 DPD,31-60 DPD,Deteriorated,both,PASS
+70,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+75,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+80,100,130,90+ DPD,90+ DPD,Stable,100,130,90+ DPD,90+ DPD,Stable,both,PASS
+83,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+87,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+101,53,83,31-60 DPD,61-90 DPD,Deteriorated,53,83,31-60 DPD,61-90 DPD,Deteriorated,both,PASS
+106,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+118,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+121,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+122,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+134,0,9,0 DPD,1-30 DPD,Deteriorated,0,9,0 DPD,1-30 DPD,Deteriorated,both,PASS
+139,371,401,90+ DPD,90+ DPD,Stable,371,401,90+ DPD,90+ DPD,Stable,both,PASS
+144,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+166,0,14,0 DPD,1-30 DPD,Deteriorated,0,14,0 DPD,1-30 DPD,Deteriorated,both,PASS
+175,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+176,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+191,50,0,31-60 DPD,Closed,Closed,50,0,31-60 DPD,Closed,Closed,both,PASS
+199,218,248,90+ DPD,90+ DPD,Stable,218,248,90+ DPD,90+ DPD,Stable,both,PASS
+208,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+209,65,0,61-90 DPD,0 DPD,Cured,65,0,61-90 DPD,0 DPD,Cured,both,PASS
+213,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+215,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+221,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+226,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+227,0,15,0 DPD,1-30 DPD,Deteriorated,0,15,0 DPD,1-30 DPD,Deteriorated,both,PASS
+241,192,222,90+ DPD,90+ DPD,Stable,192,222,90+ DPD,90+ DPD,Stable,both,PASS
+242,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+243,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+264,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+274,0,16,0 DPD,1-30 DPD,Deteriorated,0,16,0 DPD,1-30 DPD,Deteriorated,both,PASS
+286,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+287,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+294,2,0,1-30 DPD,0 DPD,Cured,2,0,1-30 DPD,0 DPD,Cured,both,PASS
+296,0,29,0 DPD,1-30 DPD,Deteriorated,0,29,0 DPD,1-30 DPD,Deteriorated,both,PASS
+298,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+301,66,96,61-90 DPD,90+ DPD,Deteriorated,66,96,61-90 DPD,90+ DPD,Deteriorated,both,PASS
+302,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+310,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+321,581,611,90+ DPD,90+ DPD,Stable,581,611,90+ DPD,90+ DPD,Stable,both,PASS
+326,174,204,90+ DPD,90+ DPD,Stable,174,204,90+ DPD,90+ DPD,Stable,both,PASS
+336,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+351,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+354,13,0,1-30 DPD,0 DPD,Cured,13,0,1-30 DPD,0 DPD,Cured,both,PASS
+357,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+360,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+362,0,25,0 DPD,1-30 DPD,Deteriorated,0,25,0 DPD,1-30 DPD,Deteriorated,both,PASS
+369,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+374,764,794,90+ DPD,90+ DPD,Stable,764,794,90+ DPD,90+ DPD,Stable,both,PASS
+376,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+385,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+415,66,0,61-90 DPD,Closed,Closed,66,0,61-90 DPD,Closed,Closed,both,PASS
+416,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+429,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+430,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+436,11,41,1-30 DPD,31-60 DPD,Deteriorated,11,41,1-30 DPD,31-60 DPD,Deteriorated,both,PASS
+480,117,147,90+ DPD,90+ DPD,Stable,117,147,90+ DPD,90+ DPD,Stable,both,PASS
+482,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+488,25,0,1-30 DPD,0 DPD,Cured,25,0,1-30 DPD,0 DPD,Cured,both,PASS
+492,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+497,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+500,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+520,0,1,0 DPD,1-30 DPD,Deteriorated,0,1,0 DPD,1-30 DPD,Deteriorated,both,PASS
+522,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+526,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+532,23,0,1-30 DPD,Closed,Closed,23,0,1-30 DPD,Closed,Closed,both,PASS
+533,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+548,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+553,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+562,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+578,20,50,1-30 DPD,31-60 DPD,Deteriorated,20,50,1-30 DPD,31-60 DPD,Deteriorated,both,PASS
+579,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+590,13,0,1-30 DPD,0 DPD,Cured,13,0,1-30 DPD,0 DPD,Cured,both,PASS
+595,0,6,0 DPD,1-30 DPD,Deteriorated,0,6,0 DPD,1-30 DPD,Deteriorated,both,PASS
+599,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+603,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+606,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+609,202,232,90+ DPD,90+ DPD,Stable,202,232,90+ DPD,90+ DPD,Stable,both,PASS
+610,545,575,90+ DPD,90+ DPD,Stable,545,575,90+ DPD,90+ DPD,Stable,both,PASS
+612,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+618,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+630,0,18,0 DPD,1-30 DPD,Deteriorated,0,18,0 DPD,1-30 DPD,Deteriorated,both,PASS
+633,678,708,90+ DPD,90+ DPD,Stable,678,708,90+ DPD,90+ DPD,Stable,both,PASS
+647,0,13,0 DPD,1-30 DPD,Deteriorated,0,13,0 DPD,1-30 DPD,Deteriorated,both,PASS
+657,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+660,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+661,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+666,618,648,90+ DPD,90+ DPD,Stable,618,648,90+ DPD,90+ DPD,Stable,both,PASS
+669,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+670,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+671,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+672,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+674,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+692,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+701,34,0,31-60 DPD,0 DPD,Cured,34,0,31-60 DPD,0 DPD,Cured,both,PASS
+702,505,535,90+ DPD,90+ DPD,Stable,505,535,90+ DPD,90+ DPD,Stable,both,PASS
+708,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+719,10,9,1-30 DPD,1-30 DPD,Stable,10,9,1-30 DPD,1-30 DPD,Stable,both,PASS
+730,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+732,766,796,90+ DPD,90+ DPD,Stable,766,796,90+ DPD,90+ DPD,Stable,both,PASS
+739,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+744,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+746,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+747,0,18,0 DPD,1-30 DPD,Deteriorated,0,18,0 DPD,1-30 DPD,Deteriorated,both,PASS
+748,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+753,0,14,0 DPD,1-30 DPD,Deteriorated,0,14,0 DPD,1-30 DPD,Deteriorated,both,PASS
+771,0,7,0 DPD,1-30 DPD,Deteriorated,0,7,0 DPD,1-30 DPD,Deteriorated,both,PASS
+773,0,12,0 DPD,1-30 DPD,Deteriorated,0,12,0 DPD,1-30 DPD,Deteriorated,both,PASS
+781,25,0,1-30 DPD,Closed,Closed,25,0,1-30 DPD,Closed,Closed,both,PASS
+790,1,0,1-30 DPD,0 DPD,Cured,1,0,1-30 DPD,0 DPD,Cured,both,PASS
+791,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+796,724,754,90+ DPD,90+ DPD,Stable,724,754,90+ DPD,90+ DPD,Stable,both,PASS
+797,0,14,0 DPD,1-30 DPD,Deteriorated,0,14,0 DPD,1-30 DPD,Deteriorated,both,PASS
+799,7,0,1-30 DPD,Closed,Closed,7,0,1-30 DPD,Closed,Closed,both,PASS
+807,0,8,0 DPD,1-30 DPD,Deteriorated,0,8,0 DPD,1-30 DPD,Deteriorated,both,PASS
+810,857,887,90+ DPD,90+ DPD,Stable,857,887,90+ DPD,90+ DPD,Stable,both,PASS
+826,693,723,90+ DPD,90+ DPD,Stable,693,723,90+ DPD,90+ DPD,Stable,both,PASS
+828,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+830,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+831,0,15,0 DPD,1-30 DPD,Deteriorated,0,15,0 DPD,1-30 DPD,Deteriorated,both,PASS
+834,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+837,328,358,90+ DPD,90+ DPD,Stable,328,358,90+ DPD,90+ DPD,Stable,both,PASS
+858,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+864,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+865,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+876,926,956,90+ DPD,90+ DPD,Stable,926,956,90+ DPD,90+ DPD,Stable,both,PASS
+886,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+894,2,0,1-30 DPD,Closed,Closed,2,0,1-30 DPD,Closed,Closed,both,PASS
+896,23,0,1-30 DPD,0 DPD,Cured,23,0,1-30 DPD,0 DPD,Cured,both,PASS
+899,11,0,1-30 DPD,Closed,Closed,11,0,1-30 DPD,Closed,Closed,both,PASS
+901,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+906,0,2,0 DPD,1-30 DPD,Deteriorated,0,2,0 DPD,1-30 DPD,Deteriorated,both,PASS
+907,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+913,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+914,0,17,0 DPD,1-30 DPD,Deteriorated,0,17,0 DPD,1-30 DPD,Deteriorated,both,PASS
+917,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+919,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+920,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+923,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+933,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+935,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+940,678,708,90+ DPD,90+ DPD,Stable,678,708,90+ DPD,90+ DPD,Stable,both,PASS
+943,70,100,61-90 DPD,90+ DPD,Deteriorated,70,100,61-90 DPD,90+ DPD,Deteriorated,both,PASS
+960,4,34,1-30 DPD,31-60 DPD,Deteriorated,4,34,1-30 DPD,31-60 DPD,Deteriorated,both,PASS
+974,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+978,0,4,0 DPD,1-30 DPD,Deteriorated,0,4,0 DPD,1-30 DPD,Deteriorated,both,PASS
+979,0,5,0 DPD,1-30 DPD,Deteriorated,0,5,0 DPD,1-30 DPD,Deteriorated,both,PASS
+987,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+988,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+998,378,408,90+ DPD,90+ DPD,Stable,378,408,90+ DPD,90+ DPD,Stable,both,PASS
+1000,48,0,31-60 DPD,Closed,Closed,48,0,31-60 DPD,Closed,Closed,both,PASS
+1002,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+1003,0,7,0 DPD,1-30 DPD,Deteriorated,0,7,0 DPD,1-30 DPD,Deteriorated,both,PASS
+1005,0,3,0 DPD,1-30 DPD,Deteriorated,0,3,0 DPD,1-30 DPD,Deteriorated,both,PASS
+1015,0,15,0 DPD,1-30 DPD,Deteriorated,0,15,0 DPD,1-30 DPD,Deteriorated,both,PASS
+1020,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+1024,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+1030,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+1041,0,14,0 DPD,1-30 DPD,Deteriorated,0,14,0 DPD,1-30 DPD,Deteriorated,both,PASS
+1042,0,1,0 DPD,1-30 DPD,Deteriorated,0,1,0 DPD,1-30 DPD,Deteriorated,both,PASS
+1046,110,140,90+ DPD,90+ DPD,Stable,110,140,90+ DPD,90+ DPD,Stable,both,PASS
+1047,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+1051,674,704,90+ DPD,90+ DPD,Stable,674,704,90+ DPD,90+ DPD,Stable,both,PASS
+1054,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+1060,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+1066,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+1071,835,865,90+ DPD,90+ DPD,Stable,835,865,90+ DPD,90+ DPD,Stable,both,PASS
+1072,490,520,90+ DPD,90+ DPD,Stable,490,520,90+ DPD,90+ DPD,Stable,both,PASS
+1078,9,8,1-30 DPD,1-30 DPD,Stable,9,8,1-30 DPD,1-30 DPD,Stable,both,PASS
+1082,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+1090,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+1092,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+1093,816,846,90+ DPD,90+ DPD,Stable,816,846,90+ DPD,90+ DPD,Stable,both,PASS
+1095,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+1096,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+1098,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+1101,816,846,90+ DPD,90+ DPD,Stable,816,846,90+ DPD,90+ DPD,Stable,both,PASS
+1107,12,0,1-30 DPD,Closed,Closed,12,0,1-30 DPD,Closed,Closed,both,PASS
+1109,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+1110,1,0,1-30 DPD,0 DPD,Cured,1,0,1-30 DPD,0 DPD,Cured,both,PASS
+1111,135,165,90+ DPD,90+ DPD,Stable,135,165,90+ DPD,90+ DPD,Stable,both,PASS
+1115,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+1116,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+1117,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+1121,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+1122,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+1131,71,0,61-90 DPD,Closed,Closed,71,0,61-90 DPD,Closed,Closed,both,PASS
+1136,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+1137,53,0,31-60 DPD,Closed,Closed,53,0,31-60 DPD,Closed,Closed,both,PASS
+1139,79,109,61-90 DPD,90+ DPD,Deteriorated,79,109,61-90 DPD,90+ DPD,Deteriorated,both,PASS
+1148,26,0,1-30 DPD,0 DPD,Cured,26,0,1-30 DPD,0 DPD,Cured,both,PASS
+1150,6,5,1-30 DPD,1-30 DPD,Stable,6,5,1-30 DPD,1-30 DPD,Stable,both,PASS
+1152,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+1154,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+1155,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+1156,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+1165,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+1170,3,0,1-30 DPD,Closed,Closed,3,0,1-30 DPD,Closed,Closed,both,PASS
+1171,346,376,90+ DPD,90+ DPD,Stable,346,376,90+ DPD,90+ DPD,Stable,both,PASS
+1174,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+1175,0,17,0 DPD,1-30 DPD,Deteriorated,0,17,0 DPD,1-30 DPD,Deteriorated,both,PASS
+1177,131,161,90+ DPD,90+ DPD,Stable,131,161,90+ DPD,90+ DPD,Stable,both,PASS
+1178,11,0,1-30 DPD,Closed,Closed,11,0,1-30 DPD,Closed,Closed,both,PASS
+1188,203,233,90+ DPD,90+ DPD,Stable,203,233,90+ DPD,90+ DPD,Stable,both,PASS
+1191,778,808,90+ DPD,90+ DPD,Stable,778,808,90+ DPD,90+ DPD,Stable,both,PASS
+1192,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+1193,155,185,90+ DPD,90+ DPD,Stable,155,185,90+ DPD,90+ DPD,Stable,both,PASS
+1203,0,1,0 DPD,1-30 DPD,Deteriorated,0,1,0 DPD,1-30 DPD,Deteriorated,both,PASS
+1205,299,329,90+ DPD,90+ DPD,Stable,299,329,90+ DPD,90+ DPD,Stable,both,PASS
+1209,8,38,1-30 DPD,31-60 DPD,Deteriorated,8,38,1-30 DPD,31-60 DPD,Deteriorated,both,PASS
+1212,392,422,90+ DPD,90+ DPD,Stable,392,422,90+ DPD,90+ DPD,Stable,both,PASS
+1215,207,237,90+ DPD,90+ DPD,Stable,207,237,90+ DPD,90+ DPD,Stable,both,PASS
+1216,323,353,90+ DPD,90+ DPD,Stable,323,353,90+ DPD,90+ DPD,Stable,both,PASS
+1219,455,485,90+ DPD,90+ DPD,Stable,455,485,90+ DPD,90+ DPD,Stable,both,PASS
+1228,13,0,1-30 DPD,Closed,Closed,13,0,1-30 DPD,Closed,Closed,both,PASS
+1231,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+1239,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+1244,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+1247,315,345,90+ DPD,90+ DPD,Stable,315,345,90+ DPD,90+ DPD,Stable,both,PASS
+1251,774,804,90+ DPD,90+ DPD,Stable,774,804,90+ DPD,90+ DPD,Stable,both,PASS
+1257,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+1264,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+1268,0,20,0 DPD,1-30 DPD,Deteriorated,0,20,0 DPD,1-30 DPD,Deteriorated,both,PASS
+1282,582,612,90+ DPD,90+ DPD,Stable,582,612,90+ DPD,90+ DPD,Stable,both,PASS
+1294,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+1300,56,0,31-60 DPD,Closed,Closed,56,0,31-60 DPD,Closed,Closed,both,PASS
+1309,0,2,0 DPD,1-30 DPD,Deteriorated,0,2,0 DPD,1-30 DPD,Deteriorated,both,PASS
+1312,110,140,90+ DPD,90+ DPD,Stable,110,140,90+ DPD,90+ DPD,Stable,both,PASS
+1313,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+1314,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+1317,662,692,90+ DPD,90+ DPD,Stable,662,692,90+ DPD,90+ DPD,Stable,both,PASS
+1322,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+1323,4,0,1-30 DPD,Closed,Closed,4,0,1-30 DPD,Closed,Closed,both,PASS
+1334,0,20,0 DPD,1-30 DPD,Deteriorated,0,20,0 DPD,1-30 DPD,Deteriorated,both,PASS
+1337,59,0,31-60 DPD,Closed,Closed,59,0,31-60 DPD,Closed,Closed,both,PASS
+1341,361,391,90+ DPD,90+ DPD,Stable,361,391,90+ DPD,90+ DPD,Stable,both,PASS
+1353,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+1354,490,520,90+ DPD,90+ DPD,Stable,490,520,90+ DPD,90+ DPD,Stable,both,PASS
+1359,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+1360,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+1372,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+1376,0,6,0 DPD,1-30 DPD,Deteriorated,0,6,0 DPD,1-30 DPD,Deteriorated,both,PASS
+1379,617,647,90+ DPD,90+ DPD,Stable,617,647,90+ DPD,90+ DPD,Stable,both,PASS
+1380,334,364,90+ DPD,90+ DPD,Stable,334,364,90+ DPD,90+ DPD,Stable,both,PASS
+1385,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+1398,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+1399,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+1400,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+1412,573,603,90+ DPD,90+ DPD,Stable,573,603,90+ DPD,90+ DPD,Stable,both,PASS
+1431,562,592,90+ DPD,90+ DPD,Stable,562,592,90+ DPD,90+ DPD,Stable,both,PASS
+1434,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+1441,21,0,1-30 DPD,Closed,Closed,21,0,1-30 DPD,Closed,Closed,both,PASS
+1442,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+1444,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+1446,207,237,90+ DPD,90+ DPD,Stable,207,237,90+ DPD,90+ DPD,Stable,both,PASS
+1458,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+1463,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+1464,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+1467,566,596,90+ DPD,90+ DPD,Stable,566,596,90+ DPD,90+ DPD,Stable,both,PASS
+1471,93,123,90+ DPD,90+ DPD,Stable,93,123,90+ DPD,90+ DPD,Stable,both,PASS
+1472,0,2,0 DPD,1-30 DPD,Deteriorated,0,2,0 DPD,1-30 DPD,Deteriorated,both,PASS
+1496,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+1502,478,508,90+ DPD,90+ DPD,Stable,478,508,90+ DPD,90+ DPD,Stable,both,PASS
+1506,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+1507,7,0,1-30 DPD,0 DPD,Cured,7,0,1-30 DPD,0 DPD,Cured,both,PASS
+1508,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+1509,0,2,0 DPD,1-30 DPD,Deteriorated,0,2,0 DPD,1-30 DPD,Deteriorated,both,PASS
+1520,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+1521,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+1522,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+1538,0,27,0 DPD,1-30 DPD,Deteriorated,0,27,0 DPD,1-30 DPD,Deteriorated,both,PASS
+1564,0,6,0 DPD,1-30 DPD,Deteriorated,0,6,0 DPD,1-30 DPD,Deteriorated,both,PASS
+1570,11,0,1-30 DPD,Closed,Closed,11,0,1-30 DPD,Closed,Closed,both,PASS
+1590,18,48,1-30 DPD,31-60 DPD,Deteriorated,18,48,1-30 DPD,31-60 DPD,Deteriorated,both,PASS
+1597,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+1607,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+1608,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+1610,7,0,1-30 DPD,Closed,Closed,7,0,1-30 DPD,Closed,Closed,both,PASS
+1611,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+1615,12,0,1-30 DPD,0 DPD,Cured,12,0,1-30 DPD,0 DPD,Cured,both,PASS
+1633,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+1644,455,485,90+ DPD,90+ DPD,Stable,455,485,90+ DPD,90+ DPD,Stable,both,PASS
+1657,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+1661,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+1670,0,14,0 DPD,1-30 DPD,Deteriorated,0,14,0 DPD,1-30 DPD,Deteriorated,both,PASS
+1674,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+1677,61,0,61-90 DPD,Closed,Closed,61,0,61-90 DPD,Closed,Closed,both,PASS
+1680,0,17,0 DPD,1-30 DPD,Deteriorated,0,17,0 DPD,1-30 DPD,Deteriorated,both,PASS
+1686,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+1692,84,114,61-90 DPD,90+ DPD,Deteriorated,84,114,61-90 DPD,90+ DPD,Deteriorated,both,PASS
+1698,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+1699,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+1701,0,28,0 DPD,1-30 DPD,Deteriorated,0,28,0 DPD,1-30 DPD,Deteriorated,both,PASS
+1704,23,53,1-30 DPD,31-60 DPD,Deteriorated,23,53,1-30 DPD,31-60 DPD,Deteriorated,both,PASS
+1705,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+1721,27,57,1-30 DPD,31-60 DPD,Deteriorated,27,57,1-30 DPD,31-60 DPD,Deteriorated,both,PASS
+1722,170,200,90+ DPD,90+ DPD,Stable,170,200,90+ DPD,90+ DPD,Stable,both,PASS
+1736,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+1749,80,110,61-90 DPD,90+ DPD,Deteriorated,80,110,61-90 DPD,90+ DPD,Deteriorated,both,PASS
+1750,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+1754,0,12,0 DPD,1-30 DPD,Deteriorated,0,12,0 DPD,1-30 DPD,Deteriorated,both,PASS
+1763,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+1766,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+1772,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+1775,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+1783,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+1784,0,5,0 DPD,1-30 DPD,Deteriorated,0,5,0 DPD,1-30 DPD,Deteriorated,both,PASS
+1791,13,43,1-30 DPD,31-60 DPD,Deteriorated,13,43,1-30 DPD,31-60 DPD,Deteriorated,both,PASS
+1793,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+1794,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+1808,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+1809,92,122,90+ DPD,90+ DPD,Stable,92,122,90+ DPD,90+ DPD,Stable,both,PASS
+1811,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+1812,0,2,0 DPD,1-30 DPD,Deteriorated,0,2,0 DPD,1-30 DPD,Deteriorated,both,PASS
+1815,708,738,90+ DPD,90+ DPD,Stable,708,738,90+ DPD,90+ DPD,Stable,both,PASS
+1818,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+1829,9,0,1-30 DPD,0 DPD,Cured,9,0,1-30 DPD,0 DPD,Cured,both,PASS
+1830,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+1840,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+1843,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+1848,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+1850,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+1882,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+1886,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+1887,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+1892,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+1895,44,0,31-60 DPD,0 DPD,Cured,44,0,31-60 DPD,0 DPD,Cured,both,PASS
+1901,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+1923,808,838,90+ DPD,90+ DPD,Stable,808,838,90+ DPD,90+ DPD,Stable,both,PASS
+1929,0,4,0 DPD,1-30 DPD,Deteriorated,0,4,0 DPD,1-30 DPD,Deteriorated,both,PASS
+1935,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+1952,370,400,90+ DPD,90+ DPD,Stable,370,400,90+ DPD,90+ DPD,Stable,both,PASS
+1955,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+1957,763,793,90+ DPD,90+ DPD,Stable,763,793,90+ DPD,90+ DPD,Stable,both,PASS
+1961,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+1967,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+1968,140,0,90+ DPD,Closed,Closed,140,0,90+ DPD,Closed,Closed,both,PASS
+1974,9,0,1-30 DPD,Closed,Closed,9,0,1-30 DPD,Closed,Closed,both,PASS
+1977,0,6,0 DPD,1-30 DPD,Deteriorated,0,6,0 DPD,1-30 DPD,Deteriorated,both,PASS
+1982,718,748,90+ DPD,90+ DPD,Stable,718,748,90+ DPD,90+ DPD,Stable,both,PASS
+1984,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+1985,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+2004,115,145,90+ DPD,90+ DPD,Stable,115,145,90+ DPD,90+ DPD,Stable,both,PASS
+2006,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+2029,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+2033,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+2036,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+2038,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+2040,365,395,90+ DPD,90+ DPD,Stable,365,395,90+ DPD,90+ DPD,Stable,both,PASS
+2044,406,436,90+ DPD,90+ DPD,Stable,406,436,90+ DPD,90+ DPD,Stable,both,PASS
+2061,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+2062,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+2064,260,290,90+ DPD,90+ DPD,Stable,260,290,90+ DPD,90+ DPD,Stable,both,PASS
+2071,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+2072,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+2073,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+2074,0,23,0 DPD,1-30 DPD,Deteriorated,0,23,0 DPD,1-30 DPD,Deteriorated,both,PASS
+2077,453,483,90+ DPD,90+ DPD,Stable,453,483,90+ DPD,90+ DPD,Stable,both,PASS
+2085,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+2087,0,3,0 DPD,1-30 DPD,Deteriorated,0,3,0 DPD,1-30 DPD,Deteriorated,both,PASS
+2090,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+2104,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+2105,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+2110,2,0,1-30 DPD,Closed,Closed,2,0,1-30 DPD,Closed,Closed,both,PASS
+2112,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+2122,392,422,90+ DPD,90+ DPD,Stable,392,422,90+ DPD,90+ DPD,Stable,both,PASS
+2133,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+2139,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+2152,441,471,90+ DPD,90+ DPD,Stable,441,471,90+ DPD,90+ DPD,Stable,both,PASS
+2154,0,9,0 DPD,1-30 DPD,Deteriorated,0,9,0 DPD,1-30 DPD,Deteriorated,both,PASS
+2155,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+2162,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+2192,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+2203,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+2205,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+2213,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+2215,9,0,1-30 DPD,Closed,Closed,9,0,1-30 DPD,Closed,Closed,both,PASS
+2217,508,538,90+ DPD,90+ DPD,Stable,508,538,90+ DPD,90+ DPD,Stable,both,PASS
+2220,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+2225,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+2226,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+2230,0,1,0 DPD,1-30 DPD,Deteriorated,0,1,0 DPD,1-30 DPD,Deteriorated,both,PASS
+2235,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+2236,0,1,0 DPD,1-30 DPD,Deteriorated,0,1,0 DPD,1-30 DPD,Deteriorated,both,PASS
+2238,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+2249,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+2261,5,35,1-30 DPD,31-60 DPD,Deteriorated,5,35,1-30 DPD,31-60 DPD,Deteriorated,both,PASS
+2271,160,190,90+ DPD,90+ DPD,Stable,160,190,90+ DPD,90+ DPD,Stable,both,PASS
+2279,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+2293,309,339,90+ DPD,90+ DPD,Stable,309,339,90+ DPD,90+ DPD,Stable,both,PASS
+2303,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+2310,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+2311,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+2321,0,6,0 DPD,1-30 DPD,Deteriorated,0,6,0 DPD,1-30 DPD,Deteriorated,both,PASS
+2322,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+2324,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+2327,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+2329,26,56,1-30 DPD,31-60 DPD,Deteriorated,26,56,1-30 DPD,31-60 DPD,Deteriorated,both,PASS
+2330,249,279,90+ DPD,90+ DPD,Stable,249,279,90+ DPD,90+ DPD,Stable,both,PASS
+2337,21,0,1-30 DPD,Closed,Closed,21,0,1-30 DPD,Closed,Closed,both,PASS
+2338,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+2342,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+2345,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+2357,794,824,90+ DPD,90+ DPD,Stable,794,824,90+ DPD,90+ DPD,Stable,both,PASS
+2362,630,660,90+ DPD,90+ DPD,Stable,630,660,90+ DPD,90+ DPD,Stable,both,PASS
+2384,448,478,90+ DPD,90+ DPD,Stable,448,478,90+ DPD,90+ DPD,Stable,both,PASS
+2400,51,81,31-60 DPD,61-90 DPD,Deteriorated,51,81,31-60 DPD,61-90 DPD,Deteriorated,both,PASS
+2408,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+2423,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+2433,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+2435,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+2455,131,161,90+ DPD,90+ DPD,Stable,131,161,90+ DPD,90+ DPD,Stable,both,PASS
+2458,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+2470,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+2472,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+2480,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+2481,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+2490,12,42,1-30 DPD,31-60 DPD,Deteriorated,12,42,1-30 DPD,31-60 DPD,Deteriorated,both,PASS
+2493,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+2494,209,239,90+ DPD,90+ DPD,Stable,209,239,90+ DPD,90+ DPD,Stable,both,PASS
+2497,353,383,90+ DPD,90+ DPD,Stable,353,383,90+ DPD,90+ DPD,Stable,both,PASS
+2505,239,269,90+ DPD,90+ DPD,Stable,239,269,90+ DPD,90+ DPD,Stable,both,PASS
+2512,26,0,1-30 DPD,Closed,Closed,26,0,1-30 DPD,Closed,Closed,both,PASS
+2515,247,277,90+ DPD,90+ DPD,Stable,247,277,90+ DPD,90+ DPD,Stable,both,PASS
+2535,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+2536,21,0,1-30 DPD,0 DPD,Cured,21,0,1-30 DPD,0 DPD,Cured,both,PASS
+2537,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+2540,145,175,90+ DPD,90+ DPD,Stable,145,175,90+ DPD,90+ DPD,Stable,both,PASS
+2547,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+2550,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+2551,473,503,90+ DPD,90+ DPD,Stable,473,503,90+ DPD,90+ DPD,Stable,both,PASS
+2552,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+2555,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+2557,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+2559,690,720,90+ DPD,90+ DPD,Stable,690,720,90+ DPD,90+ DPD,Stable,both,PASS
+2563,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+2572,0,23,0 DPD,1-30 DPD,Deteriorated,0,23,0 DPD,1-30 DPD,Deteriorated,both,PASS
+2577,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+2578,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+2579,0,3,0 DPD,1-30 DPD,Deteriorated,0,3,0 DPD,1-30 DPD,Deteriorated,both,PASS
+2587,38,68,31-60 DPD,61-90 DPD,Deteriorated,38,68,31-60 DPD,61-90 DPD,Deteriorated,both,PASS
+2590,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+2591,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+2606,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+2614,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+2627,556,586,90+ DPD,90+ DPD,Stable,556,586,90+ DPD,90+ DPD,Stable,both,PASS
+2634,46,0,31-60 DPD,Closed,Closed,46,0,31-60 DPD,Closed,Closed,both,PASS
+2636,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+2637,164,194,90+ DPD,90+ DPD,Stable,164,194,90+ DPD,90+ DPD,Stable,both,PASS
+2638,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+2655,0,3,0 DPD,1-30 DPD,Deteriorated,0,3,0 DPD,1-30 DPD,Deteriorated,both,PASS
+2656,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+2664,7,0,1-30 DPD,Closed,Closed,7,0,1-30 DPD,Closed,Closed,both,PASS
+2670,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+2675,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+2677,28,0,1-30 DPD,0 DPD,Cured,28,0,1-30 DPD,0 DPD,Cured,both,PASS
+2678,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+2681,396,426,90+ DPD,90+ DPD,Stable,396,426,90+ DPD,90+ DPD,Stable,both,PASS
+2685,559,589,90+ DPD,90+ DPD,Stable,559,589,90+ DPD,90+ DPD,Stable,both,PASS
+2715,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+2725,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+2726,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+2740,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+2741,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+2752,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+2758,422,452,90+ DPD,90+ DPD,Stable,422,452,90+ DPD,90+ DPD,Stable,both,PASS
+2762,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+2770,19,0,1-30 DPD,0 DPD,Cured,19,0,1-30 DPD,0 DPD,Cured,both,PASS
+2777,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+2778,16,46,1-30 DPD,31-60 DPD,Deteriorated,16,46,1-30 DPD,31-60 DPD,Deteriorated,both,PASS
+2780,783,813,90+ DPD,90+ DPD,Stable,783,813,90+ DPD,90+ DPD,Stable,both,PASS
+2782,340,370,90+ DPD,90+ DPD,Stable,340,370,90+ DPD,90+ DPD,Stable,both,PASS
+2783,695,725,90+ DPD,90+ DPD,Stable,695,725,90+ DPD,90+ DPD,Stable,both,PASS
+2787,335,365,90+ DPD,90+ DPD,Stable,335,365,90+ DPD,90+ DPD,Stable,both,PASS
+2789,0,3,0 DPD,1-30 DPD,Deteriorated,0,3,0 DPD,1-30 DPD,Deteriorated,both,PASS
+2792,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+2793,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+2797,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+2806,0,10,0 DPD,1-30 DPD,Deteriorated,0,10,0 DPD,1-30 DPD,Deteriorated,both,PASS
+2818,642,672,90+ DPD,90+ DPD,Stable,642,672,90+ DPD,90+ DPD,Stable,both,PASS
+2820,0,11,0 DPD,1-30 DPD,Deteriorated,0,11,0 DPD,1-30 DPD,Deteriorated,both,PASS
+2841,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+2854,31,0,31-60 DPD,Closed,Closed,31,0,31-60 DPD,Closed,Closed,both,PASS
+2869,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+2873,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+2875,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+2876,25,0,1-30 DPD,0 DPD,Cured,25,0,1-30 DPD,0 DPD,Cured,both,PASS
+2877,151,181,90+ DPD,90+ DPD,Stable,151,181,90+ DPD,90+ DPD,Stable,both,PASS
+2880,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+2887,311,341,90+ DPD,90+ DPD,Stable,311,341,90+ DPD,90+ DPD,Stable,both,PASS
+2889,0,22,0 DPD,1-30 DPD,Deteriorated,0,22,0 DPD,1-30 DPD,Deteriorated,both,PASS
+2892,729,759,90+ DPD,90+ DPD,Stable,729,759,90+ DPD,90+ DPD,Stable,both,PASS
+2894,440,470,90+ DPD,90+ DPD,Stable,440,470,90+ DPD,90+ DPD,Stable,both,PASS
+2901,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+2910,0,26,0 DPD,1-30 DPD,Deteriorated,0,26,0 DPD,1-30 DPD,Deteriorated,both,PASS
+2912,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+2913,0,28,0 DPD,1-30 DPD,Deteriorated,0,28,0 DPD,1-30 DPD,Deteriorated,both,PASS
+2914,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+2915,17,0,1-30 DPD,0 DPD,Cured,17,0,1-30 DPD,0 DPD,Cured,both,PASS
+2916,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+2918,5,0,1-30 DPD,0 DPD,Cured,5,0,1-30 DPD,0 DPD,Cured,both,PASS
+2921,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+2930,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+2932,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+2933,63,0,61-90 DPD,Closed,Closed,63,0,61-90 DPD,Closed,Closed,both,PASS
+2940,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+2943,0,19,0 DPD,1-30 DPD,Deteriorated,0,19,0 DPD,1-30 DPD,Deteriorated,both,PASS
+2959,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+2961,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+2965,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+2966,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+2977,755,785,90+ DPD,90+ DPD,Stable,755,785,90+ DPD,90+ DPD,Stable,both,PASS
+2979,4,0,1-30 DPD,0 DPD,Cured,4,0,1-30 DPD,0 DPD,Cured,both,PASS
+2980,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+3001,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+3004,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+3005,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+3006,0,1,0 DPD,1-30 DPD,Deteriorated,0,1,0 DPD,1-30 DPD,Deteriorated,both,PASS
+3007,408,438,90+ DPD,90+ DPD,Stable,408,438,90+ DPD,90+ DPD,Stable,both,PASS
+3013,0,5,0 DPD,1-30 DPD,Deteriorated,0,5,0 DPD,1-30 DPD,Deteriorated,both,PASS
+3015,0,21,0 DPD,1-30 DPD,Deteriorated,0,21,0 DPD,1-30 DPD,Deteriorated,both,PASS
+3021,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+3026,0,13,0 DPD,1-30 DPD,Deteriorated,0,13,0 DPD,1-30 DPD,Deteriorated,both,PASS
+3034,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+3047,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+3051,0,3,0 DPD,1-30 DPD,Deteriorated,0,3,0 DPD,1-30 DPD,Deteriorated,both,PASS
+3055,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+3057,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+3061,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+3063,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+3065,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+3066,686,716,90+ DPD,90+ DPD,Stable,686,716,90+ DPD,90+ DPD,Stable,both,PASS
+3073,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+3074,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+3084,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+3091,26,56,1-30 DPD,31-60 DPD,Deteriorated,26,56,1-30 DPD,31-60 DPD,Deteriorated,both,PASS
+3093,0,4,0 DPD,1-30 DPD,Deteriorated,0,4,0 DPD,1-30 DPD,Deteriorated,both,PASS
+3094,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+3095,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+3109,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+3116,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+3118,566,596,90+ DPD,90+ DPD,Stable,566,596,90+ DPD,90+ DPD,Stable,both,PASS
+3120,467,497,90+ DPD,90+ DPD,Stable,467,497,90+ DPD,90+ DPD,Stable,both,PASS
+3130,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+3131,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+3133,839,869,90+ DPD,90+ DPD,Stable,839,869,90+ DPD,90+ DPD,Stable,both,PASS
+3138,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+3139,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+3140,0,17,0 DPD,1-30 DPD,Deteriorated,0,17,0 DPD,1-30 DPD,Deteriorated,both,PASS
+3158,21,0,1-30 DPD,Closed,Closed,21,0,1-30 DPD,Closed,Closed,both,PASS
+3159,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+3163,87,117,61-90 DPD,90+ DPD,Deteriorated,87,117,61-90 DPD,90+ DPD,Deteriorated,both,PASS
+3165,15,0,1-30 DPD,Closed,Closed,15,0,1-30 DPD,Closed,Closed,both,PASS
+3175,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+3180,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+3188,0,16,0 DPD,1-30 DPD,Deteriorated,0,16,0 DPD,1-30 DPD,Deteriorated,both,PASS
+3199,662,692,90+ DPD,90+ DPD,Stable,662,692,90+ DPD,90+ DPD,Stable,both,PASS
+3211,507,537,90+ DPD,90+ DPD,Stable,507,537,90+ DPD,90+ DPD,Stable,both,PASS
+3222,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+3226,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+3242,10,0,1-30 DPD,Closed,Closed,10,0,1-30 DPD,Closed,Closed,both,PASS
+3243,276,306,90+ DPD,90+ DPD,Stable,276,306,90+ DPD,90+ DPD,Stable,both,PASS
+3248,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+3251,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+3279,7,37,1-30 DPD,31-60 DPD,Deteriorated,7,37,1-30 DPD,31-60 DPD,Deteriorated,both,PASS
+3280,93,123,90+ DPD,90+ DPD,Stable,93,123,90+ DPD,90+ DPD,Stable,both,PASS
+3287,31,61,31-60 DPD,61-90 DPD,Deteriorated,31,61,31-60 DPD,61-90 DPD,Deteriorated,both,PASS
+3292,0,2,0 DPD,1-30 DPD,Deteriorated,0,2,0 DPD,1-30 DPD,Deteriorated,both,PASS
+3293,297,327,90+ DPD,90+ DPD,Stable,297,327,90+ DPD,90+ DPD,Stable,both,PASS
+3302,30,60,1-30 DPD,31-60 DPD,Deteriorated,30,60,1-30 DPD,31-60 DPD,Deteriorated,both,PASS
+3324,0,16,0 DPD,1-30 DPD,Deteriorated,0,16,0 DPD,1-30 DPD,Deteriorated,both,PASS
+3328,231,261,90+ DPD,90+ DPD,Stable,231,261,90+ DPD,90+ DPD,Stable,both,PASS
+3342,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+3345,381,411,90+ DPD,90+ DPD,Stable,381,411,90+ DPD,90+ DPD,Stable,both,PASS
+3349,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+3358,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+3366,0,23,0 DPD,1-30 DPD,Deteriorated,0,23,0 DPD,1-30 DPD,Deteriorated,both,PASS
+3372,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+3385,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+3412,390,420,90+ DPD,90+ DPD,Stable,390,420,90+ DPD,90+ DPD,Stable,both,PASS
+3413,1,0,1-30 DPD,0 DPD,Cured,1,0,1-30 DPD,0 DPD,Cured,both,PASS
+3422,701,731,90+ DPD,90+ DPD,Stable,701,731,90+ DPD,90+ DPD,Stable,both,PASS
+3425,0,2,0 DPD,1-30 DPD,Deteriorated,0,2,0 DPD,1-30 DPD,Deteriorated,both,PASS
+3428,0,19,0 DPD,1-30 DPD,Deteriorated,0,19,0 DPD,1-30 DPD,Deteriorated,both,PASS
+3449,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+3453,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+3466,2,0,1-30 DPD,0 DPD,Cured,2,0,1-30 DPD,0 DPD,Cured,both,PASS
+3468,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+3478,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+3502,789,819,90+ DPD,90+ DPD,Stable,789,819,90+ DPD,90+ DPD,Stable,both,PASS
+3505,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+3523,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+3539,0,10,0 DPD,1-30 DPD,Deteriorated,0,10,0 DPD,1-30 DPD,Deteriorated,both,PASS
+3554,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+3555,171,201,90+ DPD,90+ DPD,Stable,171,201,90+ DPD,90+ DPD,Stable,both,PASS
+3559,586,616,90+ DPD,90+ DPD,Stable,586,616,90+ DPD,90+ DPD,Stable,both,PASS
+3571,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+3576,8,0,1-30 DPD,Closed,Closed,8,0,1-30 DPD,Closed,Closed,both,PASS
+3579,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+3581,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+3583,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+3601,218,248,90+ DPD,90+ DPD,Stable,218,248,90+ DPD,90+ DPD,Stable,both,PASS
+3604,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+3622,0,5,0 DPD,1-30 DPD,Deteriorated,0,5,0 DPD,1-30 DPD,Deteriorated,both,PASS
+3638,622,652,90+ DPD,90+ DPD,Stable,622,652,90+ DPD,90+ DPD,Stable,both,PASS
+3641,0,11,0 DPD,1-30 DPD,Deteriorated,0,11,0 DPD,1-30 DPD,Deteriorated,both,PASS
+3642,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+3650,538,568,90+ DPD,90+ DPD,Stable,538,568,90+ DPD,90+ DPD,Stable,both,PASS
+3651,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+3658,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+3664,522,552,90+ DPD,90+ DPD,Stable,522,552,90+ DPD,90+ DPD,Stable,both,PASS
+3665,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+3675,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+3676,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+3679,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+3683,0,12,0 DPD,1-30 DPD,Deteriorated,0,12,0 DPD,1-30 DPD,Deteriorated,both,PASS
+3693,39,0,31-60 DPD,0 DPD,Cured,39,0,31-60 DPD,0 DPD,Cured,both,PASS
+3707,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+3712,0,22,0 DPD,1-30 DPD,Deteriorated,0,22,0 DPD,1-30 DPD,Deteriorated,both,PASS
+3716,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+3728,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+3732,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+3734,9,0,1-30 DPD,Closed,Closed,9,0,1-30 DPD,Closed,Closed,both,PASS
+3735,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+3739,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+3744,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+3748,296,326,90+ DPD,90+ DPD,Stable,296,326,90+ DPD,90+ DPD,Stable,both,PASS
+3749,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+3755,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+3757,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+3758,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+3760,17,0,1-30 DPD,0 DPD,Cured,17,0,1-30 DPD,0 DPD,Cured,both,PASS
+3761,0,14,0 DPD,1-30 DPD,Deteriorated,0,14,0 DPD,1-30 DPD,Deteriorated,both,PASS
+3765,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+3769,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+3770,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+3775,0,3,0 DPD,1-30 DPD,Deteriorated,0,3,0 DPD,1-30 DPD,Deteriorated,both,PASS
+3781,2,32,1-30 DPD,31-60 DPD,Deteriorated,2,32,1-30 DPD,31-60 DPD,Deteriorated,both,PASS
+3790,0,13,0 DPD,1-30 DPD,Deteriorated,0,13,0 DPD,1-30 DPD,Deteriorated,both,PASS
+3797,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+3799,441,471,90+ DPD,90+ DPD,Stable,441,471,90+ DPD,90+ DPD,Stable,both,PASS
+3804,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+3811,0,9,0 DPD,1-30 DPD,Deteriorated,0,9,0 DPD,1-30 DPD,Deteriorated,both,PASS
+3812,0,20,0 DPD,1-30 DPD,Deteriorated,0,20,0 DPD,1-30 DPD,Deteriorated,both,PASS
+3817,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+3827,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+3828,494,524,90+ DPD,90+ DPD,Stable,494,524,90+ DPD,90+ DPD,Stable,both,PASS
+3833,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+3843,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+3848,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+3849,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+3854,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+3855,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+3864,5,4,1-30 DPD,1-30 DPD,Stable,5,4,1-30 DPD,1-30 DPD,Stable,both,PASS
+3880,123,153,90+ DPD,90+ DPD,Stable,123,153,90+ DPD,90+ DPD,Stable,both,PASS
+3892,45,0,31-60 DPD,Closed,Closed,45,0,31-60 DPD,Closed,Closed,both,PASS
+3901,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+3905,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+3913,507,537,90+ DPD,90+ DPD,Stable,507,537,90+ DPD,90+ DPD,Stable,both,PASS
+3917,892,922,90+ DPD,90+ DPD,Stable,892,922,90+ DPD,90+ DPD,Stable,both,PASS
+3918,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+3929,0,4,0 DPD,1-30 DPD,Deteriorated,0,4,0 DPD,1-30 DPD,Deteriorated,both,PASS
+3932,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+3943,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+3946,0,29,0 DPD,1-30 DPD,Deteriorated,0,29,0 DPD,1-30 DPD,Deteriorated,both,PASS
+3948,627,657,90+ DPD,90+ DPD,Stable,627,657,90+ DPD,90+ DPD,Stable,both,PASS
+3960,8,38,1-30 DPD,31-60 DPD,Deteriorated,8,38,1-30 DPD,31-60 DPD,Deteriorated,both,PASS
+3962,0,7,0 DPD,1-30 DPD,Deteriorated,0,7,0 DPD,1-30 DPD,Deteriorated,both,PASS
+3963,0,5,0 DPD,1-30 DPD,Deteriorated,0,5,0 DPD,1-30 DPD,Deteriorated,both,PASS
+3965,121,151,90+ DPD,90+ DPD,Stable,121,151,90+ DPD,90+ DPD,Stable,both,PASS
+3970,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+3974,6,0,1-30 DPD,Closed,Closed,6,0,1-30 DPD,Closed,Closed,both,PASS
+3994,27,57,1-30 DPD,31-60 DPD,Deteriorated,27,57,1-30 DPD,31-60 DPD,Deteriorated,both,PASS
+3998,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+4012,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+4016,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+4024,54,84,31-60 DPD,61-90 DPD,Deteriorated,54,84,31-60 DPD,61-90 DPD,Deteriorated,both,PASS
+4025,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+4030,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+4031,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+4032,11,0,1-30 DPD,Closed,Closed,11,0,1-30 DPD,Closed,Closed,both,PASS
+4033,88,118,61-90 DPD,90+ DPD,Deteriorated,88,118,61-90 DPD,90+ DPD,Deteriorated,both,PASS
+4036,750,780,90+ DPD,90+ DPD,Stable,750,780,90+ DPD,90+ DPD,Stable,both,PASS
+4038,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+4039,0,14,0 DPD,1-30 DPD,Deteriorated,0,14,0 DPD,1-30 DPD,Deteriorated,both,PASS
+4042,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+4049,439,469,90+ DPD,90+ DPD,Stable,439,469,90+ DPD,90+ DPD,Stable,both,PASS
+4051,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+4052,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+4053,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+4060,711,741,90+ DPD,90+ DPD,Stable,711,741,90+ DPD,90+ DPD,Stable,both,PASS
+4062,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+4063,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+4064,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+4069,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+4070,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+4079,17,47,1-30 DPD,31-60 DPD,Deteriorated,17,47,1-30 DPD,31-60 DPD,Deteriorated,both,PASS
+4088,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+4089,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+4099,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+4101,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+4112,263,293,90+ DPD,90+ DPD,Stable,263,293,90+ DPD,90+ DPD,Stable,both,PASS
+4113,6,0,1-30 DPD,Closed,Closed,6,0,1-30 DPD,Closed,Closed,both,PASS
+4116,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+4128,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+4135,4,0,1-30 DPD,Closed,Closed,4,0,1-30 DPD,Closed,Closed,both,PASS
+4136,0,27,0 DPD,1-30 DPD,Deteriorated,0,27,0 DPD,1-30 DPD,Deteriorated,both,PASS
+4140,67,97,61-90 DPD,90+ DPD,Deteriorated,67,97,61-90 DPD,90+ DPD,Deteriorated,both,PASS
+4141,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+4145,923,953,90+ DPD,90+ DPD,Stable,923,953,90+ DPD,90+ DPD,Stable,both,PASS
+4151,0,13,0 DPD,1-30 DPD,Deteriorated,0,13,0 DPD,1-30 DPD,Deteriorated,both,PASS
+4152,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+4159,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+4160,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+4172,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+4173,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+4174,0,15,0 DPD,1-30 DPD,Deteriorated,0,15,0 DPD,1-30 DPD,Deteriorated,both,PASS
+4177,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+4188,193,223,90+ DPD,90+ DPD,Stable,193,223,90+ DPD,90+ DPD,Stable,both,PASS
+4190,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+4192,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+4193,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+4195,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+4201,394,424,90+ DPD,90+ DPD,Stable,394,424,90+ DPD,90+ DPD,Stable,both,PASS
+4214,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+4215,0,8,0 DPD,1-30 DPD,Deteriorated,0,8,0 DPD,1-30 DPD,Deteriorated,both,PASS
+4219,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+4220,599,629,90+ DPD,90+ DPD,Stable,599,629,90+ DPD,90+ DPD,Stable,both,PASS
+4221,0,3,0 DPD,1-30 DPD,Deteriorated,0,3,0 DPD,1-30 DPD,Deteriorated,both,PASS
+4222,0,12,0 DPD,1-30 DPD,Deteriorated,0,12,0 DPD,1-30 DPD,Deteriorated,both,PASS
+4229,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+4236,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+4246,11,0,1-30 DPD,0 DPD,Cured,11,0,1-30 DPD,0 DPD,Cured,both,PASS
+4247,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+4253,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+4268,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+4275,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+4276,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+4286,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+4287,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+4306,13,0,1-30 DPD,Closed,Closed,13,0,1-30 DPD,Closed,Closed,both,PASS
+4307,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+4320,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+4322,0,15,0 DPD,1-30 DPD,Deteriorated,0,15,0 DPD,1-30 DPD,Deteriorated,both,PASS
+4330,489,519,90+ DPD,90+ DPD,Stable,489,519,90+ DPD,90+ DPD,Stable,both,PASS
+4333,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+4336,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+4337,4,0,1-30 DPD,0 DPD,Cured,4,0,1-30 DPD,0 DPD,Cured,both,PASS
+4341,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+4342,222,252,90+ DPD,90+ DPD,Stable,222,252,90+ DPD,90+ DPD,Stable,both,PASS
+4343,0,19,0 DPD,1-30 DPD,Deteriorated,0,19,0 DPD,1-30 DPD,Deteriorated,both,PASS
+4344,154,184,90+ DPD,90+ DPD,Stable,154,184,90+ DPD,90+ DPD,Stable,both,PASS
+4347,223,253,90+ DPD,90+ DPD,Stable,223,253,90+ DPD,90+ DPD,Stable,both,PASS
+4355,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+4361,11,0,1-30 DPD,Closed,Closed,11,0,1-30 DPD,Closed,Closed,both,PASS
+4362,6,0,1-30 DPD,Closed,Closed,6,0,1-30 DPD,Closed,Closed,both,PASS
+4374,0,22,0 DPD,1-30 DPD,Deteriorated,0,22,0 DPD,1-30 DPD,Deteriorated,both,PASS
+4380,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+4385,49,0,31-60 DPD,Closed,Closed,49,0,31-60 DPD,Closed,Closed,both,PASS
+4388,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+4390,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+4394,0,12,0 DPD,1-30 DPD,Deteriorated,0,12,0 DPD,1-30 DPD,Deteriorated,both,PASS
+4397,65,95,61-90 DPD,90+ DPD,Deteriorated,65,95,61-90 DPD,90+ DPD,Deteriorated,both,PASS
+4398,474,504,90+ DPD,90+ DPD,Stable,474,504,90+ DPD,90+ DPD,Stable,both,PASS
+4401,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+4404,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+4405,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+4406,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+4432,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+4434,399,429,90+ DPD,90+ DPD,Stable,399,429,90+ DPD,90+ DPD,Stable,both,PASS
+4435,871,901,90+ DPD,90+ DPD,Stable,871,901,90+ DPD,90+ DPD,Stable,both,PASS
+4437,17,47,1-30 DPD,31-60 DPD,Deteriorated,17,47,1-30 DPD,31-60 DPD,Deteriorated,both,PASS
+4453,23,53,1-30 DPD,31-60 DPD,Deteriorated,23,53,1-30 DPD,31-60 DPD,Deteriorated,both,PASS
+4457,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+4460,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+4461,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+4463,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+4464,432,462,90+ DPD,90+ DPD,Stable,432,462,90+ DPD,90+ DPD,Stable,both,PASS
+4465,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+4466,669,699,90+ DPD,90+ DPD,Stable,669,699,90+ DPD,90+ DPD,Stable,both,PASS
+4490,761,791,90+ DPD,90+ DPD,Stable,761,791,90+ DPD,90+ DPD,Stable,both,PASS
+4494,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+4499,641,671,90+ DPD,90+ DPD,Stable,641,671,90+ DPD,90+ DPD,Stable,both,PASS
+4502,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+4503,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+4507,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+4508,246,276,90+ DPD,90+ DPD,Stable,246,276,90+ DPD,90+ DPD,Stable,both,PASS
+4509,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+4510,774,804,90+ DPD,90+ DPD,Stable,774,804,90+ DPD,90+ DPD,Stable,both,PASS
+4520,39,0,31-60 DPD,0 DPD,Cured,39,0,31-60 DPD,0 DPD,Cured,both,PASS
+4529,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+4548,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+4550,3,0,1-30 DPD,Closed,Closed,3,0,1-30 DPD,Closed,Closed,both,PASS
+4560,0,28,0 DPD,1-30 DPD,Deteriorated,0,28,0 DPD,1-30 DPD,Deteriorated,both,PASS
+4561,695,725,90+ DPD,90+ DPD,Stable,695,725,90+ DPD,90+ DPD,Stable,both,PASS
+4572,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+4576,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+4584,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+4589,0,14,0 DPD,1-30 DPD,Deteriorated,0,14,0 DPD,1-30 DPD,Deteriorated,both,PASS
+4601,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+4606,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+4617,2,32,1-30 DPD,31-60 DPD,Deteriorated,2,32,1-30 DPD,31-60 DPD,Deteriorated,both,PASS
+4622,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+4628,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+4632,164,194,90+ DPD,90+ DPD,Stable,164,194,90+ DPD,90+ DPD,Stable,both,PASS
+4643,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+4648,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+4649,180,210,90+ DPD,90+ DPD,Stable,180,210,90+ DPD,90+ DPD,Stable,both,PASS
+4651,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+4654,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+4667,0,12,0 DPD,1-30 DPD,Deteriorated,0,12,0 DPD,1-30 DPD,Deteriorated,both,PASS
+4681,190,220,90+ DPD,90+ DPD,Stable,190,220,90+ DPD,90+ DPD,Stable,both,PASS
+4688,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+4701,0,22,0 DPD,1-30 DPD,Deteriorated,0,22,0 DPD,1-30 DPD,Deteriorated,both,PASS
+4707,0,15,0 DPD,1-30 DPD,Deteriorated,0,15,0 DPD,1-30 DPD,Deteriorated,both,PASS
+4709,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+4715,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+4719,604,634,90+ DPD,90+ DPD,Stable,604,634,90+ DPD,90+ DPD,Stable,both,PASS
+4722,28,58,1-30 DPD,31-60 DPD,Deteriorated,28,58,1-30 DPD,31-60 DPD,Deteriorated,both,PASS
+4726,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+4730,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+4737,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+4742,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+4745,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+4765,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+4777,0,18,0 DPD,1-30 DPD,Deteriorated,0,18,0 DPD,1-30 DPD,Deteriorated,both,PASS
+4778,22,0,1-30 DPD,Closed,Closed,22,0,1-30 DPD,Closed,Closed,both,PASS
+4788,19,0,1-30 DPD,0 DPD,Cured,19,0,1-30 DPD,0 DPD,Cured,both,PASS
+4797,15,45,1-30 DPD,31-60 DPD,Deteriorated,15,45,1-30 DPD,31-60 DPD,Deteriorated,both,PASS
+4800,0,13,0 DPD,1-30 DPD,Deteriorated,0,13,0 DPD,1-30 DPD,Deteriorated,both,PASS
+4801,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+4814,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+4817,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+4819,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+4824,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+4825,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+4827,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+4839,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+4842,6,5,1-30 DPD,1-30 DPD,Stable,6,5,1-30 DPD,1-30 DPD,Stable,both,PASS
+4849,325,355,90+ DPD,90+ DPD,Stable,325,355,90+ DPD,90+ DPD,Stable,both,PASS
+4850,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+4855,651,681,90+ DPD,90+ DPD,Stable,651,681,90+ DPD,90+ DPD,Stable,both,PASS
+4871,166,196,90+ DPD,90+ DPD,Stable,166,196,90+ DPD,90+ DPD,Stable,both,PASS
+4873,2,0,1-30 DPD,0 DPD,Cured,2,0,1-30 DPD,0 DPD,Cured,both,PASS
+4874,0,4,0 DPD,1-30 DPD,Deteriorated,0,4,0 DPD,1-30 DPD,Deteriorated,both,PASS
+4882,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+4890,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+4891,562,592,90+ DPD,90+ DPD,Stable,562,592,90+ DPD,90+ DPD,Stable,both,PASS
+4892,269,299,90+ DPD,90+ DPD,Stable,269,299,90+ DPD,90+ DPD,Stable,both,PASS
+4894,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+4896,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+4897,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+4898,47,77,31-60 DPD,61-90 DPD,Deteriorated,47,77,31-60 DPD,61-90 DPD,Deteriorated,both,PASS
+4902,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+4921,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+4923,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+4935,28,58,1-30 DPD,31-60 DPD,Deteriorated,28,58,1-30 DPD,31-60 DPD,Deteriorated,both,PASS
+4938,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+4957,0,14,0 DPD,1-30 DPD,Deteriorated,0,14,0 DPD,1-30 DPD,Deteriorated,both,PASS
+4961,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+4962,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+4975,21,51,1-30 DPD,31-60 DPD,Deteriorated,21,51,1-30 DPD,31-60 DPD,Deteriorated,both,PASS
+4982,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+4992,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+5003,274,304,90+ DPD,90+ DPD,Stable,274,304,90+ DPD,90+ DPD,Stable,both,PASS
+5013,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+5014,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+5017,461,491,90+ DPD,90+ DPD,Stable,461,491,90+ DPD,90+ DPD,Stable,both,PASS
+5040,12,11,1-30 DPD,1-30 DPD,Stable,12,11,1-30 DPD,1-30 DPD,Stable,both,PASS
+5044,14,0,1-30 DPD,Closed,Closed,14,0,1-30 DPD,Closed,Closed,both,PASS
+5047,65,95,61-90 DPD,90+ DPD,Deteriorated,65,95,61-90 DPD,90+ DPD,Deteriorated,both,PASS
+5067,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+5068,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+5074,0,20,0 DPD,1-30 DPD,Deteriorated,0,20,0 DPD,1-30 DPD,Deteriorated,both,PASS
+5078,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+5081,110,140,90+ DPD,90+ DPD,Stable,110,140,90+ DPD,90+ DPD,Stable,both,PASS
+5083,31,0,31-60 DPD,0 DPD,Cured,31,0,31-60 DPD,0 DPD,Cured,both,PASS
+5132,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+5141,201,231,90+ DPD,90+ DPD,Stable,201,231,90+ DPD,90+ DPD,Stable,both,PASS
+5145,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+5146,33,0,31-60 DPD,Closed,Closed,33,0,31-60 DPD,Closed,Closed,both,PASS
+5147,0,7,0 DPD,1-30 DPD,Deteriorated,0,7,0 DPD,1-30 DPD,Deteriorated,both,PASS
+5149,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+5151,19,49,1-30 DPD,31-60 DPD,Deteriorated,19,49,1-30 DPD,31-60 DPD,Deteriorated,both,PASS
+5153,48,0,31-60 DPD,Closed,Closed,48,0,31-60 DPD,Closed,Closed,both,PASS
+5160,211,241,90+ DPD,90+ DPD,Stable,211,241,90+ DPD,90+ DPD,Stable,both,PASS
+5174,0,2,0 DPD,1-30 DPD,Deteriorated,0,2,0 DPD,1-30 DPD,Deteriorated,both,PASS
+5180,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+5181,0,21,0 DPD,1-30 DPD,Deteriorated,0,21,0 DPD,1-30 DPD,Deteriorated,both,PASS
+5182,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+5183,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+5185,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+5189,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+5191,9,0,1-30 DPD,Closed,Closed,9,0,1-30 DPD,Closed,Closed,both,PASS
+5193,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+5194,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+5195,307,337,90+ DPD,90+ DPD,Stable,307,337,90+ DPD,90+ DPD,Stable,both,PASS
+5197,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+5199,2,0,1-30 DPD,Closed,Closed,2,0,1-30 DPD,Closed,Closed,both,PASS
+5203,13,0,1-30 DPD,Closed,Closed,13,0,1-30 DPD,Closed,Closed,both,PASS
+5205,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+5207,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+5217,0,8,0 DPD,1-30 DPD,Deteriorated,0,8,0 DPD,1-30 DPD,Deteriorated,both,PASS
+5218,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+5220,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+5233,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+5235,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+5236,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+5247,103,133,90+ DPD,90+ DPD,Stable,103,133,90+ DPD,90+ DPD,Stable,both,PASS
+5259,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+5262,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+5263,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+5265,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+5278,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+5280,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+5282,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+5284,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+5292,158,188,90+ DPD,90+ DPD,Stable,158,188,90+ DPD,90+ DPD,Stable,both,PASS
+5308,0,7,0 DPD,1-30 DPD,Deteriorated,0,7,0 DPD,1-30 DPD,Deteriorated,both,PASS
+5310,713,743,90+ DPD,90+ DPD,Stable,713,743,90+ DPD,90+ DPD,Stable,both,PASS
+5312,318,348,90+ DPD,90+ DPD,Stable,318,348,90+ DPD,90+ DPD,Stable,both,PASS
+5319,0,27,0 DPD,1-30 DPD,Deteriorated,0,27,0 DPD,1-30 DPD,Deteriorated,both,PASS
+5320,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+5323,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+5325,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+5334,0,2,0 DPD,1-30 DPD,Deteriorated,0,2,0 DPD,1-30 DPD,Deteriorated,both,PASS
+5335,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+5337,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+5341,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+5342,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+5343,0,1,0 DPD,1-30 DPD,Deteriorated,0,1,0 DPD,1-30 DPD,Deteriorated,both,PASS
+5350,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+5353,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+5356,0,8,0 DPD,1-30 DPD,Deteriorated,0,8,0 DPD,1-30 DPD,Deteriorated,both,PASS
+5357,0,19,0 DPD,1-30 DPD,Deteriorated,0,19,0 DPD,1-30 DPD,Deteriorated,both,PASS
+5361,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+5362,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+5363,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+5367,32,0,31-60 DPD,0 DPD,Cured,32,0,31-60 DPD,0 DPD,Cured,both,PASS
+5368,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+5372,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+5383,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+5392,450,480,90+ DPD,90+ DPD,Stable,450,480,90+ DPD,90+ DPD,Stable,both,PASS
+5395,0,7,0 DPD,1-30 DPD,Deteriorated,0,7,0 DPD,1-30 DPD,Deteriorated,both,PASS
+5401,18,17,1-30 DPD,1-30 DPD,Stable,18,17,1-30 DPD,1-30 DPD,Stable,both,PASS
+5410,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+5417,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+5435,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+5441,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+5446,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+5450,2,32,1-30 DPD,31-60 DPD,Deteriorated,2,32,1-30 DPD,31-60 DPD,Deteriorated,both,PASS
+5454,855,885,90+ DPD,90+ DPD,Stable,855,885,90+ DPD,90+ DPD,Stable,both,PASS
+5457,12,0,1-30 DPD,Closed,Closed,12,0,1-30 DPD,Closed,Closed,both,PASS
+5460,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+5461,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+5466,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+5473,2,32,1-30 DPD,31-60 DPD,Deteriorated,2,32,1-30 DPD,31-60 DPD,Deteriorated,both,PASS
+5479,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+5481,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+5482,0,9,0 DPD,1-30 DPD,Deteriorated,0,9,0 DPD,1-30 DPD,Deteriorated,both,PASS
+5488,121,120,90+ DPD,90+ DPD,Stable,121,120,90+ DPD,90+ DPD,Stable,both,PASS
+5491,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+5495,0,15,0 DPD,1-30 DPD,Deteriorated,0,15,0 DPD,1-30 DPD,Deteriorated,both,PASS
+5513,860,890,90+ DPD,90+ DPD,Stable,860,890,90+ DPD,90+ DPD,Stable,both,PASS
+5517,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+5520,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+5522,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+5526,33,0,31-60 DPD,Closed,Closed,33,0,31-60 DPD,Closed,Closed,both,PASS
+5535,130,160,90+ DPD,90+ DPD,Stable,130,160,90+ DPD,90+ DPD,Stable,both,PASS
+5536,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+5542,2,0,1-30 DPD,0 DPD,Cured,2,0,1-30 DPD,0 DPD,Cured,both,PASS
+5558,114,144,90+ DPD,90+ DPD,Stable,114,144,90+ DPD,90+ DPD,Stable,both,PASS
+5560,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+5561,141,171,90+ DPD,90+ DPD,Stable,141,171,90+ DPD,90+ DPD,Stable,both,PASS
+5566,285,315,90+ DPD,90+ DPD,Stable,285,315,90+ DPD,90+ DPD,Stable,both,PASS
+5567,19,0,1-30 DPD,Closed,Closed,19,0,1-30 DPD,Closed,Closed,both,PASS
+5571,0,23,0 DPD,1-30 DPD,Deteriorated,0,23,0 DPD,1-30 DPD,Deteriorated,both,PASS
+5579,77,76,61-90 DPD,61-90 DPD,Stable,77,76,61-90 DPD,61-90 DPD,Stable,both,PASS
+5581,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+5582,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+5585,0,8,0 DPD,1-30 DPD,Deteriorated,0,8,0 DPD,1-30 DPD,Deteriorated,both,PASS
+5591,48,78,31-60 DPD,61-90 DPD,Deteriorated,48,78,31-60 DPD,61-90 DPD,Deteriorated,both,PASS
+5597,73,103,61-90 DPD,90+ DPD,Deteriorated,73,103,61-90 DPD,90+ DPD,Deteriorated,both,PASS
+5607,94,124,90+ DPD,90+ DPD,Stable,94,124,90+ DPD,90+ DPD,Stable,both,PASS
+5611,500,530,90+ DPD,90+ DPD,Stable,500,530,90+ DPD,90+ DPD,Stable,both,PASS
+5620,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+5624,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+5626,0,22,0 DPD,1-30 DPD,Deteriorated,0,22,0 DPD,1-30 DPD,Deteriorated,both,PASS
+5631,28,0,1-30 DPD,Closed,Closed,28,0,1-30 DPD,Closed,Closed,both,PASS
+5635,448,478,90+ DPD,90+ DPD,Stable,448,478,90+ DPD,90+ DPD,Stable,both,PASS
+5643,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+5644,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+5654,62,92,61-90 DPD,90+ DPD,Deteriorated,62,92,61-90 DPD,90+ DPD,Deteriorated,both,PASS
+5668,186,216,90+ DPD,90+ DPD,Stable,186,216,90+ DPD,90+ DPD,Stable,both,PASS
+5669,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+5670,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+5672,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+5684,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+5687,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+5697,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+5703,273,303,90+ DPD,90+ DPD,Stable,273,303,90+ DPD,90+ DPD,Stable,both,PASS
+5706,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+5714,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+5724,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+5736,41,41,31-60 DPD,31-60 DPD,Stable,41,41,31-60 DPD,31-60 DPD,Stable,both,PASS
+5737,5,0,1-30 DPD,Closed,Closed,5,0,1-30 DPD,Closed,Closed,both,PASS
+5745,0,26,0 DPD,1-30 DPD,Deteriorated,0,26,0 DPD,1-30 DPD,Deteriorated,both,PASS
+5747,1,0,1-30 DPD,0 DPD,Cured,1,0,1-30 DPD,0 DPD,Cured,both,PASS
+5759,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+5768,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+5770,512,542,90+ DPD,90+ DPD,Stable,512,542,90+ DPD,90+ DPD,Stable,both,PASS
+5772,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+5776,322,352,90+ DPD,90+ DPD,Stable,322,352,90+ DPD,90+ DPD,Stable,both,PASS
+5786,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+5800,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+5804,583,613,90+ DPD,90+ DPD,Stable,583,613,90+ DPD,90+ DPD,Stable,both,PASS
+5805,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+5815,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+5820,612,642,90+ DPD,90+ DPD,Stable,612,642,90+ DPD,90+ DPD,Stable,both,PASS
+5844,373,403,90+ DPD,90+ DPD,Stable,373,403,90+ DPD,90+ DPD,Stable,both,PASS
+5845,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+5848,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+5852,94,124,90+ DPD,90+ DPD,Stable,94,124,90+ DPD,90+ DPD,Stable,both,PASS
+5863,39,0,31-60 DPD,0 DPD,Cured,39,0,31-60 DPD,0 DPD,Cured,both,PASS
+5864,106,136,90+ DPD,90+ DPD,Stable,106,136,90+ DPD,90+ DPD,Stable,both,PASS
+5870,7,0,1-30 DPD,Closed,Closed,7,0,1-30 DPD,Closed,Closed,both,PASS
+5881,125,155,90+ DPD,90+ DPD,Stable,125,155,90+ DPD,90+ DPD,Stable,both,PASS
+5882,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+5887,2,0,1-30 DPD,0 DPD,Cured,2,0,1-30 DPD,0 DPD,Cured,both,PASS
+5892,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+5893,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+5894,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+5895,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+5906,0,4,0 DPD,1-30 DPD,Deteriorated,0,4,0 DPD,1-30 DPD,Deteriorated,both,PASS
+5908,0,15,0 DPD,1-30 DPD,Deteriorated,0,15,0 DPD,1-30 DPD,Deteriorated,both,PASS
+5918,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+5920,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+5923,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+5924,24,0,1-30 DPD,Closed,Closed,24,0,1-30 DPD,Closed,Closed,both,PASS
+5931,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+5934,202,232,90+ DPD,90+ DPD,Stable,202,232,90+ DPD,90+ DPD,Stable,both,PASS
+5937,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+5938,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+5941,0,18,0 DPD,1-30 DPD,Deteriorated,0,18,0 DPD,1-30 DPD,Deteriorated,both,PASS
+5947,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+5950,382,412,90+ DPD,90+ DPD,Stable,382,412,90+ DPD,90+ DPD,Stable,both,PASS
+5953,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+5961,9,0,1-30 DPD,0 DPD,Cured,9,0,1-30 DPD,0 DPD,Cured,both,PASS
+5962,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+5969,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+5972,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+5975,0,22,0 DPD,1-30 DPD,Deteriorated,0,22,0 DPD,1-30 DPD,Deteriorated,both,PASS
+5977,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+5982,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+5983,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+5990,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+5991,850,880,90+ DPD,90+ DPD,Stable,850,880,90+ DPD,90+ DPD,Stable,both,PASS
+5993,19,0,1-30 DPD,0 DPD,Cured,19,0,1-30 DPD,0 DPD,Cured,both,PASS
+5994,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+6003,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+6008,0,17,0 DPD,1-30 DPD,Deteriorated,0,17,0 DPD,1-30 DPD,Deteriorated,both,PASS
+6013,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+6016,621,651,90+ DPD,90+ DPD,Stable,621,651,90+ DPD,90+ DPD,Stable,both,PASS
+6021,406,436,90+ DPD,90+ DPD,Stable,406,436,90+ DPD,90+ DPD,Stable,both,PASS
+6024,472,502,90+ DPD,90+ DPD,Stable,472,502,90+ DPD,90+ DPD,Stable,both,PASS
+6029,3,0,1-30 DPD,Closed,Closed,3,0,1-30 DPD,Closed,Closed,both,PASS
+6033,129,159,90+ DPD,90+ DPD,Stable,129,159,90+ DPD,90+ DPD,Stable,both,PASS
+6048,36,66,31-60 DPD,61-90 DPD,Deteriorated,36,66,31-60 DPD,61-90 DPD,Deteriorated,both,PASS
+6055,4,0,1-30 DPD,0 DPD,Cured,4,0,1-30 DPD,0 DPD,Cured,both,PASS
+6065,764,794,90+ DPD,90+ DPD,Stable,764,794,90+ DPD,90+ DPD,Stable,both,PASS
+6071,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+6083,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+6086,28,27,1-30 DPD,1-30 DPD,Stable,28,27,1-30 DPD,1-30 DPD,Stable,both,PASS
+6088,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+6093,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+6097,382,412,90+ DPD,90+ DPD,Stable,382,412,90+ DPD,90+ DPD,Stable,both,PASS
+6107,332,362,90+ DPD,90+ DPD,Stable,332,362,90+ DPD,90+ DPD,Stable,both,PASS
+6121,12,42,1-30 DPD,31-60 DPD,Deteriorated,12,42,1-30 DPD,31-60 DPD,Deteriorated,both,PASS
+6122,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+6138,0,7,0 DPD,1-30 DPD,Deteriorated,0,7,0 DPD,1-30 DPD,Deteriorated,both,PASS
+6143,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+6160,131,161,90+ DPD,90+ DPD,Stable,131,161,90+ DPD,90+ DPD,Stable,both,PASS
+6161,206,236,90+ DPD,90+ DPD,Stable,206,236,90+ DPD,90+ DPD,Stable,both,PASS
+6176,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+6188,34,34,31-60 DPD,31-60 DPD,Stable,34,34,31-60 DPD,31-60 DPD,Stable,both,PASS
+6190,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+6193,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+6194,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+6198,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+6209,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+6217,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+6218,0,1,0 DPD,1-30 DPD,Deteriorated,0,1,0 DPD,1-30 DPD,Deteriorated,both,PASS
+6222,118,148,90+ DPD,90+ DPD,Stable,118,148,90+ DPD,90+ DPD,Stable,both,PASS
+6223,190,220,90+ DPD,90+ DPD,Stable,190,220,90+ DPD,90+ DPD,Stable,both,PASS
+6225,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+6226,25,0,1-30 DPD,0 DPD,Cured,25,0,1-30 DPD,0 DPD,Cured,both,PASS
+6227,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+6228,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+6233,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+6235,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+6246,128,158,90+ DPD,90+ DPD,Stable,128,158,90+ DPD,90+ DPD,Stable,both,PASS
+6256,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+6267,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+6268,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+6269,17,0,1-30 DPD,0 DPD,Cured,17,0,1-30 DPD,0 DPD,Cured,both,PASS
+6274,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+6276,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+6294,15,0,1-30 DPD,Closed,Closed,15,0,1-30 DPD,Closed,Closed,both,PASS
+6295,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+6298,0,11,0 DPD,1-30 DPD,Deteriorated,0,11,0 DPD,1-30 DPD,Deteriorated,both,PASS
+6299,150,180,90+ DPD,90+ DPD,Stable,150,180,90+ DPD,90+ DPD,Stable,both,PASS
+6324,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+6330,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+6342,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+6350,711,741,90+ DPD,90+ DPD,Stable,711,741,90+ DPD,90+ DPD,Stable,both,PASS
+6355,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+6362,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+6363,305,335,90+ DPD,90+ DPD,Stable,305,335,90+ DPD,90+ DPD,Stable,both,PASS
+6365,55,85,31-60 DPD,61-90 DPD,Deteriorated,55,85,31-60 DPD,61-90 DPD,Deteriorated,both,PASS
+6367,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+6370,2,0,1-30 DPD,Closed,Closed,2,0,1-30 DPD,Closed,Closed,both,PASS
+6379,0,8,0 DPD,1-30 DPD,Deteriorated,0,8,0 DPD,1-30 DPD,Deteriorated,both,PASS
+6382,616,646,90+ DPD,90+ DPD,Stable,616,646,90+ DPD,90+ DPD,Stable,both,PASS
+6388,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+6390,129,159,90+ DPD,90+ DPD,Stable,129,159,90+ DPD,90+ DPD,Stable,both,PASS
+6391,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+6395,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+6398,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+6402,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+6403,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+6404,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+6405,114,144,90+ DPD,90+ DPD,Stable,114,144,90+ DPD,90+ DPD,Stable,both,PASS
+6414,52,0,31-60 DPD,0 DPD,Cured,52,0,31-60 DPD,0 DPD,Cured,both,PASS
+6416,985,1015,90+ DPD,90+ DPD,Stable,985,1015,90+ DPD,90+ DPD,Stable,both,PASS
+6417,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+6428,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+6429,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+6435,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+6445,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+6450,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+6455,603,633,90+ DPD,90+ DPD,Stable,603,633,90+ DPD,90+ DPD,Stable,both,PASS
+6467,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+6468,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+6470,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+6486,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+6497,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+6499,43,0,31-60 DPD,Closed,Closed,43,0,31-60 DPD,Closed,Closed,both,PASS
+6510,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+6511,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+6514,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+6516,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+6517,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+6525,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+6533,10,0,1-30 DPD,0 DPD,Cured,10,0,1-30 DPD,0 DPD,Cured,both,PASS
+6537,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+6543,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+6544,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+6568,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+6579,0,5,0 DPD,1-30 DPD,Deteriorated,0,5,0 DPD,1-30 DPD,Deteriorated,both,PASS
+6585,1,0,1-30 DPD,Closed,Closed,1,0,1-30 DPD,Closed,Closed,both,PASS
+6590,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+6591,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+6592,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+6597,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+6606,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+6613,0,2,0 DPD,1-30 DPD,Deteriorated,0,2,0 DPD,1-30 DPD,Deteriorated,both,PASS
+6614,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+6621,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+6631,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+6643,0,15,0 DPD,1-30 DPD,Deteriorated,0,15,0 DPD,1-30 DPD,Deteriorated,both,PASS
+6645,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+6646,440,470,90+ DPD,90+ DPD,Stable,440,470,90+ DPD,90+ DPD,Stable,both,PASS
+6658,0,4,0 DPD,1-30 DPD,Deteriorated,0,4,0 DPD,1-30 DPD,Deteriorated,both,PASS
+6660,0,15,0 DPD,1-30 DPD,Deteriorated,0,15,0 DPD,1-30 DPD,Deteriorated,both,PASS
+6663,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+6668,15,14,1-30 DPD,1-30 DPD,Stable,15,14,1-30 DPD,1-30 DPD,Stable,both,PASS
+6676,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+6679,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+6683,15,45,1-30 DPD,31-60 DPD,Deteriorated,15,45,1-30 DPD,31-60 DPD,Deteriorated,both,PASS
+6692,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+6702,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+6708,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+6716,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+6717,650,680,90+ DPD,90+ DPD,Stable,650,680,90+ DPD,90+ DPD,Stable,both,PASS
+6719,307,337,90+ DPD,90+ DPD,Stable,307,337,90+ DPD,90+ DPD,Stable,both,PASS
+6727,785,815,90+ DPD,90+ DPD,Stable,785,815,90+ DPD,90+ DPD,Stable,both,PASS
+6733,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+6734,0,15,0 DPD,1-30 DPD,Deteriorated,0,15,0 DPD,1-30 DPD,Deteriorated,both,PASS
+6738,4,0,1-30 DPD,0 DPD,Cured,4,0,1-30 DPD,0 DPD,Cured,both,PASS
+6742,257,287,90+ DPD,90+ DPD,Stable,257,287,90+ DPD,90+ DPD,Stable,both,PASS
+6743,31,61,31-60 DPD,61-90 DPD,Deteriorated,31,61,31-60 DPD,61-90 DPD,Deteriorated,both,PASS
+6746,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+6761,5,0,1-30 DPD,0 DPD,Cured,5,0,1-30 DPD,0 DPD,Cured,both,PASS
+6772,9,0,1-30 DPD,Closed,Closed,9,0,1-30 DPD,Closed,Closed,both,PASS
+6777,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+6796,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+6802,2,0,1-30 DPD,Closed,Closed,2,0,1-30 DPD,Closed,Closed,both,PASS
+6807,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+6811,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+6823,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+6824,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+6827,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+6832,0,19,0 DPD,1-30 DPD,Deteriorated,0,19,0 DPD,1-30 DPD,Deteriorated,both,PASS
+6837,0,6,0 DPD,1-30 DPD,Deteriorated,0,6,0 DPD,1-30 DPD,Deteriorated,both,PASS
+6838,76,106,61-90 DPD,90+ DPD,Deteriorated,76,106,61-90 DPD,90+ DPD,Deteriorated,both,PASS
+6839,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+6840,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+6847,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+6850,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+6859,288,318,90+ DPD,90+ DPD,Stable,288,318,90+ DPD,90+ DPD,Stable,both,PASS
+6866,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+6869,602,632,90+ DPD,90+ DPD,Stable,602,632,90+ DPD,90+ DPD,Stable,both,PASS
+6871,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+6874,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+6888,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+6903,830,860,90+ DPD,90+ DPD,Stable,830,860,90+ DPD,90+ DPD,Stable,both,PASS
+6904,501,531,90+ DPD,90+ DPD,Stable,501,531,90+ DPD,90+ DPD,Stable,both,PASS
+6905,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+6914,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+6915,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+6929,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+6930,527,557,90+ DPD,90+ DPD,Stable,527,557,90+ DPD,90+ DPD,Stable,both,PASS
+6940,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+6945,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+6947,689,719,90+ DPD,90+ DPD,Stable,689,719,90+ DPD,90+ DPD,Stable,both,PASS
+6958,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+6959,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+6960,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+6961,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+6967,0,16,0 DPD,1-30 DPD,Deteriorated,0,16,0 DPD,1-30 DPD,Deteriorated,both,PASS
+6983,316,346,90+ DPD,90+ DPD,Stable,316,346,90+ DPD,90+ DPD,Stable,both,PASS
+6987,0,11,0 DPD,1-30 DPD,Deteriorated,0,11,0 DPD,1-30 DPD,Deteriorated,both,PASS
+6990,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+6991,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+6995,0,8,0 DPD,1-30 DPD,Deteriorated,0,8,0 DPD,1-30 DPD,Deteriorated,both,PASS
+6998,0,12,0 DPD,1-30 DPD,Deteriorated,0,12,0 DPD,1-30 DPD,Deteriorated,both,PASS
+6999,789,819,90+ DPD,90+ DPD,Stable,789,819,90+ DPD,90+ DPD,Stable,both,PASS
+7011,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+7012,22,52,1-30 DPD,31-60 DPD,Deteriorated,22,52,1-30 DPD,31-60 DPD,Deteriorated,both,PASS
+7014,116,146,90+ DPD,90+ DPD,Stable,116,146,90+ DPD,90+ DPD,Stable,both,PASS
+7015,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+7016,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+7019,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+7020,25,0,1-30 DPD,0 DPD,Cured,25,0,1-30 DPD,0 DPD,Cured,both,PASS
+7032,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+7042,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+7050,649,679,90+ DPD,90+ DPD,Stable,649,679,90+ DPD,90+ DPD,Stable,both,PASS
+7061,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+7062,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+7066,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+7068,31,0,31-60 DPD,Closed,Closed,31,0,31-60 DPD,Closed,Closed,both,PASS
+7069,985,1015,90+ DPD,90+ DPD,Stable,985,1015,90+ DPD,90+ DPD,Stable,both,PASS
+7074,613,643,90+ DPD,90+ DPD,Stable,613,643,90+ DPD,90+ DPD,Stable,both,PASS
+7101,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+7103,103,133,90+ DPD,90+ DPD,Stable,103,133,90+ DPD,90+ DPD,Stable,both,PASS
+7109,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+7120,3,0,1-30 DPD,Closed,Closed,3,0,1-30 DPD,Closed,Closed,both,PASS
+7135,557,587,90+ DPD,90+ DPD,Stable,557,587,90+ DPD,90+ DPD,Stable,both,PASS
+7159,211,241,90+ DPD,90+ DPD,Stable,211,241,90+ DPD,90+ DPD,Stable,both,PASS
+7183,554,584,90+ DPD,90+ DPD,Stable,554,584,90+ DPD,90+ DPD,Stable,both,PASS
+7189,0,7,0 DPD,1-30 DPD,Deteriorated,0,7,0 DPD,1-30 DPD,Deteriorated,both,PASS
+7195,0,13,0 DPD,1-30 DPD,Deteriorated,0,13,0 DPD,1-30 DPD,Deteriorated,both,PASS
+7196,277,307,90+ DPD,90+ DPD,Stable,277,307,90+ DPD,90+ DPD,Stable,both,PASS
+7201,4,34,1-30 DPD,31-60 DPD,Deteriorated,4,34,1-30 DPD,31-60 DPD,Deteriorated,both,PASS
+7202,0,23,0 DPD,1-30 DPD,Deteriorated,0,23,0 DPD,1-30 DPD,Deteriorated,both,PASS
+7219,0,14,0 DPD,1-30 DPD,Deteriorated,0,14,0 DPD,1-30 DPD,Deteriorated,both,PASS
+7225,0,24,0 DPD,1-30 DPD,Deteriorated,0,24,0 DPD,1-30 DPD,Deteriorated,both,PASS
+7229,911,941,90+ DPD,90+ DPD,Stable,911,941,90+ DPD,90+ DPD,Stable,both,PASS
+7236,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+7239,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+7253,0,13,0 DPD,1-30 DPD,Deteriorated,0,13,0 DPD,1-30 DPD,Deteriorated,both,PASS
+7254,0,9,0 DPD,1-30 DPD,Deteriorated,0,9,0 DPD,1-30 DPD,Deteriorated,both,PASS
+7257,298,328,90+ DPD,90+ DPD,Stable,298,328,90+ DPD,90+ DPD,Stable,both,PASS
+7259,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+7261,4,0,1-30 DPD,0 DPD,Cured,4,0,1-30 DPD,0 DPD,Cured,both,PASS
+7272,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+7277,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+7281,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+7285,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+7286,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+7293,405,435,90+ DPD,90+ DPD,Stable,405,435,90+ DPD,90+ DPD,Stable,both,PASS
+7296,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+7302,18,48,1-30 DPD,31-60 DPD,Deteriorated,18,48,1-30 DPD,31-60 DPD,Deteriorated,both,PASS
+7303,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+7304,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+7312,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+7317,556,586,90+ DPD,90+ DPD,Stable,556,586,90+ DPD,90+ DPD,Stable,both,PASS
+7324,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+7337,0,3,0 DPD,1-30 DPD,Deteriorated,0,3,0 DPD,1-30 DPD,Deteriorated,both,PASS
+7339,684,714,90+ DPD,90+ DPD,Stable,684,714,90+ DPD,90+ DPD,Stable,both,PASS
+7346,19,18,1-30 DPD,1-30 DPD,Stable,19,18,1-30 DPD,1-30 DPD,Stable,both,PASS
+7353,541,571,90+ DPD,90+ DPD,Stable,541,571,90+ DPD,90+ DPD,Stable,both,PASS
+7355,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+7358,0,7,0 DPD,1-30 DPD,Deteriorated,0,7,0 DPD,1-30 DPD,Deteriorated,both,PASS
+7359,922,952,90+ DPD,90+ DPD,Stable,922,952,90+ DPD,90+ DPD,Stable,both,PASS
+7375,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+7379,283,313,90+ DPD,90+ DPD,Stable,283,313,90+ DPD,90+ DPD,Stable,both,PASS
+7383,176,206,90+ DPD,90+ DPD,Stable,176,206,90+ DPD,90+ DPD,Stable,both,PASS
+7387,113,143,90+ DPD,90+ DPD,Stable,113,143,90+ DPD,90+ DPD,Stable,both,PASS
+7388,25,55,1-30 DPD,31-60 DPD,Deteriorated,25,55,1-30 DPD,31-60 DPD,Deteriorated,both,PASS
+7400,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+7401,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+7408,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+7414,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+7423,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+7429,0,6,0 DPD,1-30 DPD,Deteriorated,0,6,0 DPD,1-30 DPD,Deteriorated,both,PASS
+7434,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+7452,8,0,1-30 DPD,0 DPD,Cured,8,0,1-30 DPD,0 DPD,Cured,both,PASS
+7453,0,5,0 DPD,1-30 DPD,Deteriorated,0,5,0 DPD,1-30 DPD,Deteriorated,both,PASS
+7467,896,926,90+ DPD,90+ DPD,Stable,896,926,90+ DPD,90+ DPD,Stable,both,PASS
+7468,2,0,1-30 DPD,Closed,Closed,2,0,1-30 DPD,Closed,Closed,both,PASS
+7472,933,963,90+ DPD,90+ DPD,Stable,933,963,90+ DPD,90+ DPD,Stable,both,PASS
+7480,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+7481,0,4,0 DPD,1-30 DPD,Deteriorated,0,4,0 DPD,1-30 DPD,Deteriorated,both,PASS
+7483,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+7485,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+7488,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+7489,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+7492,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+7496,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+7497,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+7502,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+7503,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+7504,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+7505,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+7514,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+7523,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+7526,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+7533,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+7536,18,0,1-30 DPD,0 DPD,Cured,18,0,1-30 DPD,0 DPD,Cured,both,PASS
+7538,263,293,90+ DPD,90+ DPD,Stable,263,293,90+ DPD,90+ DPD,Stable,both,PASS
+7539,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+7541,264,294,90+ DPD,90+ DPD,Stable,264,294,90+ DPD,90+ DPD,Stable,both,PASS
+7546,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+7552,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+7557,614,644,90+ DPD,90+ DPD,Stable,614,644,90+ DPD,90+ DPD,Stable,both,PASS
+7565,77,107,61-90 DPD,90+ DPD,Deteriorated,77,107,61-90 DPD,90+ DPD,Deteriorated,both,PASS
+7568,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+7572,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+7579,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+7580,233,263,90+ DPD,90+ DPD,Stable,233,263,90+ DPD,90+ DPD,Stable,both,PASS
+7581,0,8,0 DPD,1-30 DPD,Deteriorated,0,8,0 DPD,1-30 DPD,Deteriorated,both,PASS
+7586,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+7588,6,0,1-30 DPD,Closed,Closed,6,0,1-30 DPD,Closed,Closed,both,PASS
+7590,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+7591,15,45,1-30 DPD,31-60 DPD,Deteriorated,15,45,1-30 DPD,31-60 DPD,Deteriorated,both,PASS
+7595,0,8,0 DPD,1-30 DPD,Deteriorated,0,8,0 DPD,1-30 DPD,Deteriorated,both,PASS
+7596,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+7605,37,6,31-60 DPD,1-30 DPD,Improved,37,6,31-60 DPD,1-30 DPD,Improved,both,PASS
+7610,277,307,90+ DPD,90+ DPD,Stable,277,307,90+ DPD,90+ DPD,Stable,both,PASS
+7611,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+7612,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+7614,33,63,31-60 DPD,61-90 DPD,Deteriorated,33,63,31-60 DPD,61-90 DPD,Deteriorated,both,PASS
+7621,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+7641,867,897,90+ DPD,90+ DPD,Stable,867,897,90+ DPD,90+ DPD,Stable,both,PASS
+7644,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+7646,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+7651,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+7661,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+7662,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+7667,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+7678,0,6,0 DPD,1-30 DPD,Deteriorated,0,6,0 DPD,1-30 DPD,Deteriorated,both,PASS
+7682,9,39,1-30 DPD,31-60 DPD,Deteriorated,9,39,1-30 DPD,31-60 DPD,Deteriorated,both,PASS
+7690,10,9,1-30 DPD,1-30 DPD,Stable,10,9,1-30 DPD,1-30 DPD,Stable,both,PASS
+7691,0,17,0 DPD,1-30 DPD,Deteriorated,0,17,0 DPD,1-30 DPD,Deteriorated,both,PASS
+7703,275,305,90+ DPD,90+ DPD,Stable,275,305,90+ DPD,90+ DPD,Stable,both,PASS
+7714,394,424,90+ DPD,90+ DPD,Stable,394,424,90+ DPD,90+ DPD,Stable,both,PASS
+7735,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+7736,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+7745,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+7754,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+7759,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+7764,0,19,0 DPD,1-30 DPD,Deteriorated,0,19,0 DPD,1-30 DPD,Deteriorated,both,PASS
+7780,9,0,1-30 DPD,Closed,Closed,9,0,1-30 DPD,Closed,Closed,both,PASS
+7781,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+7782,52,82,31-60 DPD,61-90 DPD,Deteriorated,52,82,31-60 DPD,61-90 DPD,Deteriorated,both,PASS
+7790,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+7791,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+7795,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+7796,0,10,0 DPD,1-30 DPD,Deteriorated,0,10,0 DPD,1-30 DPD,Deteriorated,both,PASS
+7799,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+7805,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+7819,566,596,90+ DPD,90+ DPD,Stable,566,596,90+ DPD,90+ DPD,Stable,both,PASS
+7842,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+7853,0,26,0 DPD,1-30 DPD,Deteriorated,0,26,0 DPD,1-30 DPD,Deteriorated,both,PASS
+7867,28,0,1-30 DPD,0 DPD,Cured,28,0,1-30 DPD,0 DPD,Cured,both,PASS
+7877,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+7878,0,9,0 DPD,1-30 DPD,Deteriorated,0,9,0 DPD,1-30 DPD,Deteriorated,both,PASS
+7884,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+7887,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+7888,28,58,1-30 DPD,31-60 DPD,Deteriorated,28,58,1-30 DPD,31-60 DPD,Deteriorated,both,PASS
+7890,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+7896,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+7898,3,33,1-30 DPD,31-60 DPD,Deteriorated,3,33,1-30 DPD,31-60 DPD,Deteriorated,both,PASS
+7905,531,561,90+ DPD,90+ DPD,Stable,531,561,90+ DPD,90+ DPD,Stable,both,PASS
+7907,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+7908,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+7912,0,11,0 DPD,1-30 DPD,Deteriorated,0,11,0 DPD,1-30 DPD,Deteriorated,both,PASS
+7913,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+7914,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+7920,41,0,31-60 DPD,Closed,Closed,41,0,31-60 DPD,Closed,Closed,both,PASS
+7929,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+7930,17,0,1-30 DPD,0 DPD,Cured,17,0,1-30 DPD,0 DPD,Cured,both,PASS
+7949,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+7956,0,23,0 DPD,1-30 DPD,Deteriorated,0,23,0 DPD,1-30 DPD,Deteriorated,both,PASS
+7958,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+7959,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+7960,49,0,31-60 DPD,Closed,Closed,49,0,31-60 DPD,Closed,Closed,both,PASS
+7961,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+7962,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+7987,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+7989,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+8008,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+8009,47,77,31-60 DPD,61-90 DPD,Deteriorated,47,77,31-60 DPD,61-90 DPD,Deteriorated,both,PASS
+8010,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+8012,307,337,90+ DPD,90+ DPD,Stable,307,337,90+ DPD,90+ DPD,Stable,both,PASS
+8019,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+8023,3,33,1-30 DPD,31-60 DPD,Deteriorated,3,33,1-30 DPD,31-60 DPD,Deteriorated,both,PASS
+8028,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+8036,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+8062,37,67,31-60 DPD,61-90 DPD,Deteriorated,37,67,31-60 DPD,61-90 DPD,Deteriorated,both,PASS
+8089,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+8090,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+8091,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+8099,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+8111,314,344,90+ DPD,90+ DPD,Stable,314,344,90+ DPD,90+ DPD,Stable,both,PASS
+8124,69,99,61-90 DPD,90+ DPD,Deteriorated,69,99,61-90 DPD,90+ DPD,Deteriorated,both,PASS
+8125,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+8135,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+8136,488,518,90+ DPD,90+ DPD,Stable,488,518,90+ DPD,90+ DPD,Stable,both,PASS
+8141,585,615,90+ DPD,90+ DPD,Stable,585,615,90+ DPD,90+ DPD,Stable,both,PASS
+8146,46,0,31-60 DPD,Closed,Closed,46,0,31-60 DPD,Closed,Closed,both,PASS
+8149,9,0,1-30 DPD,0 DPD,Cured,9,0,1-30 DPD,0 DPD,Cured,both,PASS
+8152,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+8157,0,3,0 DPD,1-30 DPD,Deteriorated,0,3,0 DPD,1-30 DPD,Deteriorated,both,PASS
+8159,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+8162,0,26,0 DPD,1-30 DPD,Deteriorated,0,26,0 DPD,1-30 DPD,Deteriorated,both,PASS
+8167,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+8170,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+8171,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+8174,155,185,90+ DPD,90+ DPD,Stable,155,185,90+ DPD,90+ DPD,Stable,both,PASS
+8177,334,364,90+ DPD,90+ DPD,Stable,334,364,90+ DPD,90+ DPD,Stable,both,PASS
+8178,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+8180,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+8185,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+8193,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+8205,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+8206,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+8210,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+8211,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+8212,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+8219,16,0,1-30 DPD,Closed,Closed,16,0,1-30 DPD,Closed,Closed,both,PASS
+8220,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+8221,0,5,0 DPD,1-30 DPD,Deteriorated,0,5,0 DPD,1-30 DPD,Deteriorated,both,PASS
+8240,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+8249,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+8256,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+8263,0,9,0 DPD,1-30 DPD,Deteriorated,0,9,0 DPD,1-30 DPD,Deteriorated,both,PASS
+8264,39,0,31-60 DPD,0 DPD,Cured,39,0,31-60 DPD,0 DPD,Cured,both,PASS
+8265,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+8267,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+8269,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+8275,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+8278,26,0,1-30 DPD,0 DPD,Cured,26,0,1-30 DPD,0 DPD,Cured,both,PASS
+8286,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+8289,56,86,31-60 DPD,61-90 DPD,Deteriorated,56,86,31-60 DPD,61-90 DPD,Deteriorated,both,PASS
+8290,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+8291,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+8293,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+8297,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+8298,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+8303,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+8307,11,0,1-30 DPD,Closed,Closed,11,0,1-30 DPD,Closed,Closed,both,PASS
+8308,623,653,90+ DPD,90+ DPD,Stable,623,653,90+ DPD,90+ DPD,Stable,both,PASS
+8310,4,0,1-30 DPD,Closed,Closed,4,0,1-30 DPD,Closed,Closed,both,PASS
+8318,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+8331,0,1,0 DPD,1-30 DPD,Deteriorated,0,1,0 DPD,1-30 DPD,Deteriorated,both,PASS
+8332,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+8335,292,322,90+ DPD,90+ DPD,Stable,292,322,90+ DPD,90+ DPD,Stable,both,PASS
+8339,11,41,1-30 DPD,31-60 DPD,Deteriorated,11,41,1-30 DPD,31-60 DPD,Deteriorated,both,PASS
+8344,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+8346,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+8353,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+8361,24,0,1-30 DPD,0 DPD,Cured,24,0,1-30 DPD,0 DPD,Cured,both,PASS
+8368,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+8369,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+8373,484,514,90+ DPD,90+ DPD,Stable,484,514,90+ DPD,90+ DPD,Stable,both,PASS
+8384,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+8385,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+8386,0,15,0 DPD,1-30 DPD,Deteriorated,0,15,0 DPD,1-30 DPD,Deteriorated,both,PASS
+8393,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+8406,34,64,31-60 DPD,61-90 DPD,Deteriorated,34,64,31-60 DPD,61-90 DPD,Deteriorated,both,PASS
+8415,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+8422,13,43,1-30 DPD,31-60 DPD,Deteriorated,13,43,1-30 DPD,31-60 DPD,Deteriorated,both,PASS
+8431,0,5,0 DPD,1-30 DPD,Deteriorated,0,5,0 DPD,1-30 DPD,Deteriorated,both,PASS
+8432,0,21,0 DPD,1-30 DPD,Deteriorated,0,21,0 DPD,1-30 DPD,Deteriorated,both,PASS
+8442,48,0,31-60 DPD,0 DPD,Cured,48,0,31-60 DPD,0 DPD,Cured,both,PASS
+8443,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+8447,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+8451,334,364,90+ DPD,90+ DPD,Stable,334,364,90+ DPD,90+ DPD,Stable,both,PASS
+8455,0,15,0 DPD,1-30 DPD,Deteriorated,0,15,0 DPD,1-30 DPD,Deteriorated,both,PASS
+8459,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+8488,0,16,0 DPD,1-30 DPD,Deteriorated,0,16,0 DPD,1-30 DPD,Deteriorated,both,PASS
+8491,585,615,90+ DPD,90+ DPD,Stable,585,615,90+ DPD,90+ DPD,Stable,both,PASS
+8500,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+8501,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+8504,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+8505,414,444,90+ DPD,90+ DPD,Stable,414,444,90+ DPD,90+ DPD,Stable,both,PASS
+8519,379,409,90+ DPD,90+ DPD,Stable,379,409,90+ DPD,90+ DPD,Stable,both,PASS
+8520,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+8524,632,662,90+ DPD,90+ DPD,Stable,632,662,90+ DPD,90+ DPD,Stable,both,PASS
+8539,846,876,90+ DPD,90+ DPD,Stable,846,876,90+ DPD,90+ DPD,Stable,both,PASS
+8553,819,849,90+ DPD,90+ DPD,Stable,819,849,90+ DPD,90+ DPD,Stable,both,PASS
+8560,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+8562,286,316,90+ DPD,90+ DPD,Stable,286,316,90+ DPD,90+ DPD,Stable,both,PASS
+8566,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+8571,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+8597,466,496,90+ DPD,90+ DPD,Stable,466,496,90+ DPD,90+ DPD,Stable,both,PASS
+8604,532,562,90+ DPD,90+ DPD,Stable,532,562,90+ DPD,90+ DPD,Stable,both,PASS
+8623,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+8630,748,778,90+ DPD,90+ DPD,Stable,748,778,90+ DPD,90+ DPD,Stable,both,PASS
+8635,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+8646,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+8650,330,360,90+ DPD,90+ DPD,Stable,330,360,90+ DPD,90+ DPD,Stable,both,PASS
+8652,10,0,1-30 DPD,Closed,Closed,10,0,1-30 DPD,Closed,Closed,both,PASS
+8657,0,9,0 DPD,1-30 DPD,Deteriorated,0,9,0 DPD,1-30 DPD,Deteriorated,both,PASS
+8662,43,0,31-60 DPD,Closed,Closed,43,0,31-60 DPD,Closed,Closed,both,PASS
+8664,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+8666,259,289,90+ DPD,90+ DPD,Stable,259,289,90+ DPD,90+ DPD,Stable,both,PASS
+8678,0,12,0 DPD,1-30 DPD,Deteriorated,0,12,0 DPD,1-30 DPD,Deteriorated,both,PASS
+8716,735,765,90+ DPD,90+ DPD,Stable,735,765,90+ DPD,90+ DPD,Stable,both,PASS
+8718,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+8719,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+8730,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+8738,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+8740,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+8741,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+8743,702,732,90+ DPD,90+ DPD,Stable,702,732,90+ DPD,90+ DPD,Stable,both,PASS
+8746,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+8748,387,417,90+ DPD,90+ DPD,Stable,387,417,90+ DPD,90+ DPD,Stable,both,PASS
+8749,507,537,90+ DPD,90+ DPD,Stable,507,537,90+ DPD,90+ DPD,Stable,both,PASS
+8752,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+8753,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+8755,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+8761,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+8762,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+8770,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+8774,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+8777,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+8778,8,0,1-30 DPD,Closed,Closed,8,0,1-30 DPD,Closed,Closed,both,PASS
+8788,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+8795,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+8796,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+8806,0,24,0 DPD,1-30 DPD,Deteriorated,0,24,0 DPD,1-30 DPD,Deteriorated,both,PASS
+8807,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+8811,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+8817,14,44,1-30 DPD,31-60 DPD,Deteriorated,14,44,1-30 DPD,31-60 DPD,Deteriorated,both,PASS
+8818,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+8825,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+8826,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+8832,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+8836,75,105,61-90 DPD,90+ DPD,Deteriorated,75,105,61-90 DPD,90+ DPD,Deteriorated,both,PASS
+8842,327,357,90+ DPD,90+ DPD,Stable,327,357,90+ DPD,90+ DPD,Stable,both,PASS
+8844,377,407,90+ DPD,90+ DPD,Stable,377,407,90+ DPD,90+ DPD,Stable,both,PASS
+8845,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+8874,103,133,90+ DPD,90+ DPD,Stable,103,133,90+ DPD,90+ DPD,Stable,both,PASS
+8887,54,0,31-60 DPD,Closed,Closed,54,0,31-60 DPD,Closed,Closed,both,PASS
+8894,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+8895,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+8898,0,2,0 DPD,1-30 DPD,Deteriorated,0,2,0 DPD,1-30 DPD,Deteriorated,both,PASS
+8899,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+8906,0,3,0 DPD,1-30 DPD,Deteriorated,0,3,0 DPD,1-30 DPD,Deteriorated,both,PASS
+8909,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+8912,38,0,31-60 DPD,Closed,Closed,38,0,31-60 DPD,Closed,Closed,both,PASS
+8913,10,40,1-30 DPD,31-60 DPD,Deteriorated,10,40,1-30 DPD,31-60 DPD,Deteriorated,both,PASS
+8915,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+8917,15,0,1-30 DPD,Closed,Closed,15,0,1-30 DPD,Closed,Closed,both,PASS
+8922,315,345,90+ DPD,90+ DPD,Stable,315,345,90+ DPD,90+ DPD,Stable,both,PASS
+8930,0,3,0 DPD,1-30 DPD,Deteriorated,0,3,0 DPD,1-30 DPD,Deteriorated,both,PASS
+8931,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+8936,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+8939,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+8944,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+8945,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+8948,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+8957,44,0,31-60 DPD,0 DPD,Cured,44,0,31-60 DPD,0 DPD,Cured,both,PASS
+8963,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+8964,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+8994,53,0,31-60 DPD,Closed,Closed,53,0,31-60 DPD,Closed,Closed,both,PASS
+8996,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+8998,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+8999,36,5,31-60 DPD,1-30 DPD,Improved,36,5,31-60 DPD,1-30 DPD,Improved,both,PASS
+9003,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+9005,396,426,90+ DPD,90+ DPD,Stable,396,426,90+ DPD,90+ DPD,Stable,both,PASS
+9012,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+9021,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+9024,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+9025,335,365,90+ DPD,90+ DPD,Stable,335,365,90+ DPD,90+ DPD,Stable,both,PASS
+9026,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+9029,459,489,90+ DPD,90+ DPD,Stable,459,489,90+ DPD,90+ DPD,Stable,both,PASS
+9040,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+9046,3,0,1-30 DPD,Closed,Closed,3,0,1-30 DPD,Closed,Closed,both,PASS
+9048,33,63,31-60 DPD,61-90 DPD,Deteriorated,33,63,31-60 DPD,61-90 DPD,Deteriorated,both,PASS
+9049,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+9050,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+9058,0,17,0 DPD,1-30 DPD,Deteriorated,0,17,0 DPD,1-30 DPD,Deteriorated,both,PASS
+9061,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+9065,0,14,0 DPD,1-30 DPD,Deteriorated,0,14,0 DPD,1-30 DPD,Deteriorated,both,PASS
+9068,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+9076,497,527,90+ DPD,90+ DPD,Stable,497,527,90+ DPD,90+ DPD,Stable,both,PASS
+9078,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+9079,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+9083,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+9085,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+9110,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+9115,85,115,61-90 DPD,90+ DPD,Deteriorated,85,115,61-90 DPD,90+ DPD,Deteriorated,both,PASS
+9127,290,320,90+ DPD,90+ DPD,Stable,290,320,90+ DPD,90+ DPD,Stable,both,PASS
+9128,700,730,90+ DPD,90+ DPD,Stable,700,730,90+ DPD,90+ DPD,Stable,both,PASS
+9129,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+9130,15,0,1-30 DPD,0 DPD,Cured,15,0,1-30 DPD,0 DPD,Cured,both,PASS
+9131,12,11,1-30 DPD,1-30 DPD,Stable,12,11,1-30 DPD,1-30 DPD,Stable,both,PASS
+9138,34,0,31-60 DPD,0 DPD,Cured,34,0,31-60 DPD,0 DPD,Cured,both,PASS
+9143,0,15,0 DPD,1-30 DPD,Deteriorated,0,15,0 DPD,1-30 DPD,Deteriorated,both,PASS
+9145,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+9146,1,0,1-30 DPD,Closed,Closed,1,0,1-30 DPD,Closed,Closed,both,PASS
+9166,0,23,0 DPD,1-30 DPD,Deteriorated,0,23,0 DPD,1-30 DPD,Deteriorated,both,PASS
+9167,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+9187,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+9190,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+9200,56,86,31-60 DPD,61-90 DPD,Deteriorated,56,86,31-60 DPD,61-90 DPD,Deteriorated,both,PASS
+9208,232,262,90+ DPD,90+ DPD,Stable,232,262,90+ DPD,90+ DPD,Stable,both,PASS
+9212,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+9231,0,18,0 DPD,1-30 DPD,Deteriorated,0,18,0 DPD,1-30 DPD,Deteriorated,both,PASS
+9242,0,23,0 DPD,1-30 DPD,Deteriorated,0,23,0 DPD,1-30 DPD,Deteriorated,both,PASS
+9244,302,332,90+ DPD,90+ DPD,Stable,302,332,90+ DPD,90+ DPD,Stable,both,PASS
+9256,10,0,1-30 DPD,0 DPD,Cured,10,0,1-30 DPD,0 DPD,Cured,both,PASS
+9258,0,12,0 DPD,1-30 DPD,Deteriorated,0,12,0 DPD,1-30 DPD,Deteriorated,both,PASS
+9270,736,766,90+ DPD,90+ DPD,Stable,736,766,90+ DPD,90+ DPD,Stable,both,PASS
+9284,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+9285,124,154,90+ DPD,90+ DPD,Stable,124,154,90+ DPD,90+ DPD,Stable,both,PASS
+9287,29,0,1-30 DPD,0 DPD,Cured,29,0,1-30 DPD,0 DPD,Cured,both,PASS
+9293,0,9,0 DPD,1-30 DPD,Deteriorated,0,9,0 DPD,1-30 DPD,Deteriorated,both,PASS
+9300,0,20,0 DPD,1-30 DPD,Deteriorated,0,20,0 DPD,1-30 DPD,Deteriorated,both,PASS
+9302,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+9303,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+9313,20,0,1-30 DPD,0 DPD,Cured,20,0,1-30 DPD,0 DPD,Cured,both,PASS
+9314,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+9320,33,63,31-60 DPD,61-90 DPD,Deteriorated,33,63,31-60 DPD,61-90 DPD,Deteriorated,both,PASS
+9331,246,276,90+ DPD,90+ DPD,Stable,246,276,90+ DPD,90+ DPD,Stable,both,PASS
+9332,29,59,1-30 DPD,31-60 DPD,Deteriorated,29,59,1-30 DPD,31-60 DPD,Deteriorated,both,PASS
+9351,101,131,90+ DPD,90+ DPD,Stable,101,131,90+ DPD,90+ DPD,Stable,both,PASS
+9353,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+9355,72,102,61-90 DPD,90+ DPD,Deteriorated,72,102,61-90 DPD,90+ DPD,Deteriorated,both,PASS
+9376,0,3,0 DPD,1-30 DPD,Deteriorated,0,3,0 DPD,1-30 DPD,Deteriorated,both,PASS
+9383,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+9431,749,779,90+ DPD,90+ DPD,Stable,749,779,90+ DPD,90+ DPD,Stable,both,PASS
+9443,403,433,90+ DPD,90+ DPD,Stable,403,433,90+ DPD,90+ DPD,Stable,both,PASS
+9450,694,724,90+ DPD,90+ DPD,Stable,694,724,90+ DPD,90+ DPD,Stable,both,PASS
+9458,437,467,90+ DPD,90+ DPD,Stable,437,467,90+ DPD,90+ DPD,Stable,both,PASS
+9460,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+9462,757,787,90+ DPD,90+ DPD,Stable,757,787,90+ DPD,90+ DPD,Stable,both,PASS
+9477,0,3,0 DPD,1-30 DPD,Deteriorated,0,3,0 DPD,1-30 DPD,Deteriorated,both,PASS
+9484,81,111,61-90 DPD,90+ DPD,Deteriorated,81,111,61-90 DPD,90+ DPD,Deteriorated,both,PASS
+9485,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+9510,400,430,90+ DPD,90+ DPD,Stable,400,430,90+ DPD,90+ DPD,Stable,both,PASS
+9527,188,218,90+ DPD,90+ DPD,Stable,188,218,90+ DPD,90+ DPD,Stable,both,PASS
+9528,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+9545,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+9547,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+9548,176,206,90+ DPD,90+ DPD,Stable,176,206,90+ DPD,90+ DPD,Stable,both,PASS
+9555,34,0,31-60 DPD,Closed,Closed,34,0,31-60 DPD,Closed,Closed,both,PASS
+9560,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+9561,21,0,1-30 DPD,0 DPD,Cured,21,0,1-30 DPD,0 DPD,Cured,both,PASS
+9568,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+9570,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+9571,256,286,90+ DPD,90+ DPD,Stable,256,286,90+ DPD,90+ DPD,Stable,both,PASS
+9584,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+9585,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+9590,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+9600,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+9604,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+9607,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+9614,0,25,0 DPD,1-30 DPD,Deteriorated,0,25,0 DPD,1-30 DPD,Deteriorated,both,PASS
+9616,109,139,90+ DPD,90+ DPD,Stable,109,139,90+ DPD,90+ DPD,Stable,both,PASS
+9618,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+9621,526,556,90+ DPD,90+ DPD,Stable,526,556,90+ DPD,90+ DPD,Stable,both,PASS
+9623,17,0,1-30 DPD,Closed,Closed,17,0,1-30 DPD,Closed,Closed,both,PASS
+9625,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+9635,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+9636,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+9638,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+9639,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+9640,13,0,1-30 DPD,0 DPD,Cured,13,0,1-30 DPD,0 DPD,Cured,both,PASS
+9641,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+9644,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+9645,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+9646,730,760,90+ DPD,90+ DPD,Stable,730,760,90+ DPD,90+ DPD,Stable,both,PASS
+9647,131,161,90+ DPD,90+ DPD,Stable,131,161,90+ DPD,90+ DPD,Stable,both,PASS
+9661,0,7,0 DPD,1-30 DPD,Deteriorated,0,7,0 DPD,1-30 DPD,Deteriorated,both,PASS
+9667,0,16,0 DPD,1-30 DPD,Deteriorated,0,16,0 DPD,1-30 DPD,Deteriorated,both,PASS
+9668,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+9679,4,0,1-30 DPD,0 DPD,Cured,4,0,1-30 DPD,0 DPD,Cured,both,PASS
+9684,593,623,90+ DPD,90+ DPD,Stable,593,623,90+ DPD,90+ DPD,Stable,both,PASS
+9688,26,56,1-30 DPD,31-60 DPD,Deteriorated,26,56,1-30 DPD,31-60 DPD,Deteriorated,both,PASS
+9689,27,0,1-30 DPD,Closed,Closed,27,0,1-30 DPD,Closed,Closed,both,PASS
+9698,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+9708,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+9709,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+9713,73,103,61-90 DPD,90+ DPD,Deteriorated,73,103,61-90 DPD,90+ DPD,Deteriorated,both,PASS
+9715,132,162,90+ DPD,90+ DPD,Stable,132,162,90+ DPD,90+ DPD,Stable,both,PASS
+9723,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+9733,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+9742,360,390,90+ DPD,90+ DPD,Stable,360,390,90+ DPD,90+ DPD,Stable,both,PASS
+9746,0,9,0 DPD,1-30 DPD,Deteriorated,0,9,0 DPD,1-30 DPD,Deteriorated,both,PASS
+9748,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+9751,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+9756,156,186,90+ DPD,90+ DPD,Stable,156,186,90+ DPD,90+ DPD,Stable,both,PASS
+9769,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+9772,649,679,90+ DPD,90+ DPD,Stable,649,679,90+ DPD,90+ DPD,Stable,both,PASS
+9777,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+9780,367,397,90+ DPD,90+ DPD,Stable,367,397,90+ DPD,90+ DPD,Stable,both,PASS
+9794,0,0,0 DPD,Closed,Closed,0,0,0 DPD,Closed,Closed,both,PASS
+9795,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+9796,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+9807,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS
+9827,0,0,0 DPD,0 DPD,Stable,0,0,0 DPD,0 DPD,Stable,both,PASS

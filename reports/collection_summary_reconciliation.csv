@@ -1,0 +1,8 @@
+analysis,segment,metric,python_value,sql_value,difference,tolerance,status
+Overall Collection,Overall,total_due_installments,30445.0,30445.0,0.0,0.0,PASS
+Overall Collection,Overall,paid_installments,29350.0,29350.0,0.0,0.0,PASS
+Overall Collection,Overall,unpaid_installments,1095.0,1095.0,0.0,0.0,PASS
+Overall Collection,Overall,total_amount_due,282096305.62,282096305.62,0.0,0.01,PASS
+Overall Collection,Overall,total_amount_collected,271624372.41,271624372.41,0.0,0.01,PASS
+Overall Collection,Overall,total_uncollected_amount,10471933.21,10471933.21,0.0,0.01,PASS
+Overall Collection,Overall,collection_efficiency,96.29,96.29,0.0,0.01,PASS

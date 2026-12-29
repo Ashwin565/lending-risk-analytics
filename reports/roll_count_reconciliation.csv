@@ -1,0 +1,31 @@
+analysis,segment,metric,python_value,sql_value,difference,tolerance,status
+Roll-Rate Count Matrix,0 DPD,0 DPD,691,691.0,0.0,0,PASS
+Roll-Rate Count Matrix,1-30 DPD,0 DPD,52,52.0,0.0,0,PASS
+Roll-Rate Count Matrix,31-60 DPD,0 DPD,12,12.0,0.0,0,PASS
+Roll-Rate Count Matrix,61-90 DPD,0 DPD,1,1.0,0.0,0,PASS
+Roll-Rate Count Matrix,90+ DPD,0 DPD,0,0.0,0.0,0,PASS
+Roll-Rate Count Matrix,0 DPD,1-30 DPD,201,201.0,0.0,0,PASS
+Roll-Rate Count Matrix,1-30 DPD,1-30 DPD,12,12.0,0.0,0,PASS
+Roll-Rate Count Matrix,31-60 DPD,1-30 DPD,2,2.0,0.0,0,PASS
+Roll-Rate Count Matrix,61-90 DPD,1-30 DPD,0,0.0,0.0,0,PASS
+Roll-Rate Count Matrix,90+ DPD,1-30 DPD,0,0.0,0.0,0,PASS
+Roll-Rate Count Matrix,0 DPD,31-60 DPD,0,0.0,0.0,0,PASS
+Roll-Rate Count Matrix,1-30 DPD,31-60 DPD,47,47.0,0.0,0,PASS
+Roll-Rate Count Matrix,31-60 DPD,31-60 DPD,2,2.0,0.0,0,PASS
+Roll-Rate Count Matrix,61-90 DPD,31-60 DPD,0,0.0,0.0,0,PASS
+Roll-Rate Count Matrix,90+ DPD,31-60 DPD,0,0.0,0.0,0,PASS
+Roll-Rate Count Matrix,0 DPD,61-90 DPD,0,0.0,0.0,0,PASS
+Roll-Rate Count Matrix,1-30 DPD,61-90 DPD,0,0.0,0.0,0,PASS
+Roll-Rate Count Matrix,31-60 DPD,61-90 DPD,20,20.0,0.0,0,PASS
+Roll-Rate Count Matrix,61-90 DPD,61-90 DPD,1,1.0,0.0,0,PASS
+Roll-Rate Count Matrix,90+ DPD,61-90 DPD,0,0.0,0.0,0,PASS
+Roll-Rate Count Matrix,0 DPD,90+ DPD,0,0.0,0.0,0,PASS
+Roll-Rate Count Matrix,1-30 DPD,90+ DPD,0,0.0,0.0,0,PASS
+Roll-Rate Count Matrix,31-60 DPD,90+ DPD,0,0.0,0.0,0,PASS
+Roll-Rate Count Matrix,61-90 DPD,90+ DPD,20,20.0,0.0,0,PASS
+Roll-Rate Count Matrix,90+ DPD,90+ DPD,318,318.0,0.0,0,PASS
+Roll-Rate Count Matrix,0 DPD,Closed,271,271.0,0.0,0,PASS
+Roll-Rate Count Matrix,1-30 DPD,Closed,63,63.0,0.0,0,PASS
+Roll-Rate Count Matrix,31-60 DPD,Closed,22,22.0,0.0,0,PASS
+Roll-Rate Count Matrix,61-90 DPD,Closed,4,4.0,0.0,0,PASS
+Roll-Rate Count Matrix,90+ DPD,Closed,1,1.0,0.0,0,PASS

@@ -1,0 +1,26 @@
+analysis,segment,metric,python_value,sql_value,difference,tolerance,status
+Loan Transition Summary,Closed,loan_count,361.0,361.0,0.0,0.0,PASS
+Loan Transition Summary,Cured,loan_count,65.0,65.0,0.0,0.0,PASS
+Loan Transition Summary,Deteriorated,loan_count,288.0,288.0,0.0,0.0,PASS
+Loan Transition Summary,Improved,loan_count,2.0,2.0,0.0,0.0,PASS
+Loan Transition Summary,Stable,loan_count,1024.0,1024.0,0.0,0.0,PASS
+Loan Transition Summary,Closed,original_principal,10635700.0,10635700.0,0.0,0.01,PASS
+Loan Transition Summary,Cured,original_principal,5307900.0,5307900.0,0.0,0.01,PASS
+Loan Transition Summary,Deteriorated,original_principal,15083700.0,15083700.0,0.0,0.01,PASS
+Loan Transition Summary,Improved,original_principal,71400.0,71400.0,0.0,0.01,PASS
+Loan Transition Summary,Stable,original_principal,64190700.0,64190700.0,0.0,0.01,PASS
+Loan Transition Summary,Closed,previous_overdue_principal,756799.66,756799.66,0.0,0.01,PASS
+Loan Transition Summary,Cured,previous_overdue_principal,596419.88,596419.88,0.0,0.01,PASS
+Loan Transition Summary,Deteriorated,previous_overdue_principal,908741.89,908741.89,0.0,0.01,PASS
+Loan Transition Summary,Improved,previous_overdue_principal,12238.27,12238.27,0.0,0.01,PASS
+Loan Transition Summary,Stable,previous_overdue_principal,6714525.16,6714525.16,0.0,0.01,PASS
+Loan Transition Summary,Closed,current_overdue_principal,0.0,0.0,0.0,0.01,PASS
+Loan Transition Summary,Cured,current_overdue_principal,30574.1,30574.1,0.0,0.01,PASS
+Loan Transition Summary,Deteriorated,current_overdue_principal,2730878.22,2730878.22,0.0,0.01,PASS
+Loan Transition Summary,Improved,current_overdue_principal,7834.47,7834.47,0.0,0.01,PASS
+Loan Transition Summary,Stable,current_overdue_principal,6801594.41,6801594.41,0.0,0.01,PASS
+Loan Transition Summary,Closed,loan_share_pct,20.75,20.75,0.0,0.01,PASS
+Loan Transition Summary,Cured,loan_share_pct,3.74,3.74,0.0,0.01,PASS
+Loan Transition Summary,Deteriorated,loan_share_pct,16.55,16.55,0.0,0.01,PASS
+Loan Transition Summary,Improved,loan_share_pct,0.11,0.11,0.0,0.01,PASS
+Loan Transition Summary,Stable,loan_share_pct,58.85,58.85,0.0,0.01,PASS

@@ -1,0 +1,25 @@
+analysis,segment,metric,python_value,sql_value,difference,tolerance,status
+Product Collection,Personal Loan,total_installments,15699.0,15699.0,0.0,0.0,PASS
+Product Collection,Short Term Loan,total_installments,14746.0,14746.0,0.0,0.0,PASS
+Product Collection,Personal Loan,paid_installments,15111.0,15111.0,0.0,0.0,PASS
+Product Collection,Short Term Loan,paid_installments,14239.0,14239.0,0.0,0.0,PASS
+Product Collection,Personal Loan,unpaid_installments,588.0,588.0,0.0,0.0,PASS
+Product Collection,Short Term Loan,unpaid_installments,507.0,507.0,0.0,0.0,PASS
+Product Collection,Personal Loan,principal_due,178729189.35,178729189.35,0.0,0.01,PASS
+Product Collection,Short Term Loan,principal_due,75910412.12,75910412.12,0.0,0.01,PASS
+Product Collection,Personal Loan,interest_due,23722414.27,23722414.27,0.0,0.01,PASS
+Product Collection,Short Term Loan,interest_due,3734289.88,3734289.88,0.0,0.01,PASS
+Product Collection,Personal Loan,principal_collected,171740568.13,171740568.13,0.0,0.01,PASS
+Product Collection,Short Term Loan,principal_collected,73328152.14,73328152.14,0.0,0.01,PASS
+Product Collection,Personal Loan,interest_collected,22932238.93,22932238.93,0.0,0.01,PASS
+Product Collection,Short Term Loan,interest_collected,3623413.21,3623413.21,0.0,0.01,PASS
+Product Collection,Personal Loan,amount_due,202451603.62,202451603.62,0.0,0.01,PASS
+Product Collection,Short Term Loan,amount_due,79644702.0,79644702.0,0.0,0.01,PASS
+Product Collection,Personal Loan,amount_collected,194672807.06,194672807.06,0.0,0.01,PASS
+Product Collection,Short Term Loan,amount_collected,76951565.35,76951565.35,0.0,0.01,PASS
+Product Collection,Personal Loan,uncollected_amount,7778796.56,7778796.56,0.0,0.01,PASS
+Product Collection,Short Term Loan,uncollected_amount,2693136.65,2693136.65,0.0,0.01,PASS
+Product Collection,Personal Loan,collection_efficiency,96.16,96.16,0.0,0.01,PASS
+Product Collection,Short Term Loan,collection_efficiency,96.62,96.62,0.0,0.01,PASS
+Product Collection,Personal Loan,payment_rate,96.25,96.25,0.0,0.01,PASS
+Product Collection,Short Term Loan,payment_rate,96.56,96.56,0.0,0.01,PASS

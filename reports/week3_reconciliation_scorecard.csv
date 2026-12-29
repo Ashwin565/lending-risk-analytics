@@ -1,0 +1,10 @@
+analysis,total_checks,passed_checks,failed_checks,pass_rate
+Loan Transition Summary,25,25,0,100.0
+Monthly Collection,408,408,0,100.0
+Monthly Product Collection,816,816,0,100.0
+Overall Collection,7,7,0,100.0
+Overall Roll-Rate Metrics,15,15,0,100.0
+Product Collection,24,24,0,100.0
+Roll-Rate Count Matrix,30,30,0,100.0
+Roll-Rate Percentage Matrix,30,30,0,100.0
+Loan-Level Transitions,1740,1740,0,100.0

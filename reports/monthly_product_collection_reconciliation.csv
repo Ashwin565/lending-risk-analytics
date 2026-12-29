@@ -1,0 +1,817 @@
+analysis,segment,metric,python_value,sql_value,difference,tolerance,status
+Monthly Product Collection,2024-02 | Personal Loan,total_installments,10.0,10.0,0.0,0.0,PASS
+Monthly Product Collection,2024-02 | Short Term Loan,total_installments,42.0,42.0,0.0,0.0,PASS
+Monthly Product Collection,2024-03 | Personal Loan,total_installments,25.0,25.0,0.0,0.0,PASS
+Monthly Product Collection,2024-03 | Short Term Loan,total_installments,91.0,91.0,0.0,0.0,PASS
+Monthly Product Collection,2024-04 | Personal Loan,total_installments,47.0,47.0,0.0,0.0,PASS
+Monthly Product Collection,2024-04 | Short Term Loan,total_installments,142.0,142.0,0.0,0.0,PASS
+Monthly Product Collection,2024-05 | Personal Loan,total_installments,72.0,72.0,0.0,0.0,PASS
+Monthly Product Collection,2024-05 | Short Term Loan,total_installments,177.0,177.0,0.0,0.0,PASS
+Monthly Product Collection,2024-06 | Personal Loan,total_installments,108.0,108.0,0.0,0.0,PASS
+Monthly Product Collection,2024-06 | Short Term Loan,total_installments,205.0,205.0,0.0,0.0,PASS
+Monthly Product Collection,2024-07 | Personal Loan,total_installments,152.0,152.0,0.0,0.0,PASS
+Monthly Product Collection,2024-07 | Short Term Loan,total_installments,247.0,247.0,0.0,0.0,PASS
+Monthly Product Collection,2024-08 | Personal Loan,total_installments,180.0,180.0,0.0,0.0,PASS
+Monthly Product Collection,2024-08 | Short Term Loan,total_installments,290.0,290.0,0.0,0.0,PASS
+Monthly Product Collection,2024-09 | Personal Loan,total_installments,220.0,220.0,0.0,0.0,PASS
+Monthly Product Collection,2024-09 | Short Term Loan,total_installments,317.0,317.0,0.0,0.0,PASS
+Monthly Product Collection,2024-10 | Personal Loan,total_installments,254.0,254.0,0.0,0.0,PASS
+Monthly Product Collection,2024-10 | Short Term Loan,total_installments,344.0,344.0,0.0,0.0,PASS
+Monthly Product Collection,2024-11 | Personal Loan,total_installments,303.0,303.0,0.0,0.0,PASS
+Monthly Product Collection,2024-11 | Short Term Loan,total_installments,367.0,367.0,0.0,0.0,PASS
+Monthly Product Collection,2024-12 | Personal Loan,total_installments,343.0,343.0,0.0,0.0,PASS
+Monthly Product Collection,2024-12 | Short Term Loan,total_installments,371.0,371.0,0.0,0.0,PASS
+Monthly Product Collection,2025-01 | Personal Loan,total_installments,377.0,377.0,0.0,0.0,PASS
+Monthly Product Collection,2025-01 | Short Term Loan,total_installments,401.0,401.0,0.0,0.0,PASS
+Monthly Product Collection,2025-02 | Personal Loan,total_installments,401.0,401.0,0.0,0.0,PASS
+Monthly Product Collection,2025-02 | Short Term Loan,total_installments,403.0,403.0,0.0,0.0,PASS
+Monthly Product Collection,2025-03 | Personal Loan,total_installments,423.0,423.0,0.0,0.0,PASS
+Monthly Product Collection,2025-03 | Short Term Loan,total_installments,419.0,419.0,0.0,0.0,PASS
+Monthly Product Collection,2025-04 | Personal Loan,total_installments,454.0,454.0,0.0,0.0,PASS
+Monthly Product Collection,2025-04 | Short Term Loan,total_installments,447.0,447.0,0.0,0.0,PASS
+Monthly Product Collection,2025-05 | Personal Loan,total_installments,485.0,485.0,0.0,0.0,PASS
+Monthly Product Collection,2025-05 | Short Term Loan,total_installments,479.0,479.0,0.0,0.0,PASS
+Monthly Product Collection,2025-06 | Personal Loan,total_installments,504.0,504.0,0.0,0.0,PASS
+Monthly Product Collection,2025-06 | Short Term Loan,total_installments,487.0,487.0,0.0,0.0,PASS
+Monthly Product Collection,2025-07 | Personal Loan,total_installments,522.0,522.0,0.0,0.0,PASS
+Monthly Product Collection,2025-07 | Short Term Loan,total_installments,527.0,527.0,0.0,0.0,PASS
+Monthly Product Collection,2025-08 | Personal Loan,total_installments,553.0,553.0,0.0,0.0,PASS
+Monthly Product Collection,2025-08 | Short Term Loan,total_installments,547.0,547.0,0.0,0.0,PASS
+Monthly Product Collection,2025-09 | Personal Loan,total_installments,567.0,567.0,0.0,0.0,PASS
+Monthly Product Collection,2025-09 | Short Term Loan,total_installments,536.0,536.0,0.0,0.0,PASS
+Monthly Product Collection,2025-10 | Personal Loan,total_installments,590.0,590.0,0.0,0.0,PASS
+Monthly Product Collection,2025-10 | Short Term Loan,total_installments,532.0,532.0,0.0,0.0,PASS
+Monthly Product Collection,2025-11 | Personal Loan,total_installments,606.0,606.0,0.0,0.0,PASS
+Monthly Product Collection,2025-11 | Short Term Loan,total_installments,511.0,511.0,0.0,0.0,PASS
+Monthly Product Collection,2025-12 | Personal Loan,total_installments,624.0,624.0,0.0,0.0,PASS
+Monthly Product Collection,2025-12 | Short Term Loan,total_installments,535.0,535.0,0.0,0.0,PASS
+Monthly Product Collection,2026-01 | Personal Loan,total_installments,638.0,638.0,0.0,0.0,PASS
+Monthly Product Collection,2026-01 | Short Term Loan,total_installments,566.0,566.0,0.0,0.0,PASS
+Monthly Product Collection,2026-02 | Personal Loan,total_installments,685.0,685.0,0.0,0.0,PASS
+Monthly Product Collection,2026-02 | Short Term Loan,total_installments,573.0,573.0,0.0,0.0,PASS
+Monthly Product Collection,2026-03 | Personal Loan,total_installments,708.0,708.0,0.0,0.0,PASS
+Monthly Product Collection,2026-03 | Short Term Loan,total_installments,503.0,503.0,0.0,0.0,PASS
+Monthly Product Collection,2026-04 | Personal Loan,total_installments,706.0,706.0,0.0,0.0,PASS
+Monthly Product Collection,2026-04 | Short Term Loan,total_installments,496.0,496.0,0.0,0.0,PASS
+Monthly Product Collection,2026-05 | Personal Loan,total_installments,702.0,702.0,0.0,0.0,PASS
+Monthly Product Collection,2026-05 | Short Term Loan,total_installments,538.0,538.0,0.0,0.0,PASS
+Monthly Product Collection,2026-06 | Personal Loan,total_installments,721.0,721.0,0.0,0.0,PASS
+Monthly Product Collection,2026-06 | Short Term Loan,total_installments,606.0,606.0,0.0,0.0,PASS
+Monthly Product Collection,2026-07 | Personal Loan,total_installments,745.0,745.0,0.0,0.0,PASS
+Monthly Product Collection,2026-07 | Short Term Loan,total_installments,584.0,584.0,0.0,0.0,PASS
+Monthly Product Collection,2026-08 | Personal Loan,total_installments,735.0,735.0,0.0,0.0,PASS
+Monthly Product Collection,2026-08 | Short Term Loan,total_installments,631.0,631.0,0.0,0.0,PASS
+Monthly Product Collection,2026-09 | Personal Loan,total_installments,749.0,749.0,0.0,0.0,PASS
+Monthly Product Collection,2026-09 | Short Term Loan,total_installments,645.0,645.0,0.0,0.0,PASS
+Monthly Product Collection,2026-10 | Personal Loan,total_installments,749.0,749.0,0.0,0.0,PASS
+Monthly Product Collection,2026-10 | Short Term Loan,total_installments,584.0,584.0,0.0,0.0,PASS
+Monthly Product Collection,2026-11 | Personal Loan,total_installments,741.0,741.0,0.0,0.0,PASS
+Monthly Product Collection,2026-11 | Short Term Loan,total_installments,603.0,603.0,0.0,0.0,PASS
+Monthly Product Collection,2024-02 | Personal Loan,paid_installments,10.0,10.0,0.0,0.0,PASS
+Monthly Product Collection,2024-02 | Short Term Loan,paid_installments,40.0,40.0,0.0,0.0,PASS
+Monthly Product Collection,2024-03 | Personal Loan,paid_installments,25.0,25.0,0.0,0.0,PASS
+Monthly Product Collection,2024-03 | Short Term Loan,paid_installments,89.0,89.0,0.0,0.0,PASS
+Monthly Product Collection,2024-04 | Personal Loan,paid_installments,45.0,45.0,0.0,0.0,PASS
+Monthly Product Collection,2024-04 | Short Term Loan,paid_installments,140.0,140.0,0.0,0.0,PASS
+Monthly Product Collection,2024-05 | Personal Loan,paid_installments,70.0,70.0,0.0,0.0,PASS
+Monthly Product Collection,2024-05 | Short Term Loan,paid_installments,175.0,175.0,0.0,0.0,PASS
+Monthly Product Collection,2024-06 | Personal Loan,paid_installments,105.0,105.0,0.0,0.0,PASS
+Monthly Product Collection,2024-06 | Short Term Loan,paid_installments,199.0,199.0,0.0,0.0,PASS
+Monthly Product Collection,2024-07 | Personal Loan,paid_installments,149.0,149.0,0.0,0.0,PASS
+Monthly Product Collection,2024-07 | Short Term Loan,paid_installments,241.0,241.0,0.0,0.0,PASS
+Monthly Product Collection,2024-08 | Personal Loan,paid_installments,177.0,177.0,0.0,0.0,PASS
+Monthly Product Collection,2024-08 | Short Term Loan,paid_installments,283.0,283.0,0.0,0.0,PASS
+Monthly Product Collection,2024-09 | Personal Loan,paid_installments,214.0,214.0,0.0,0.0,PASS
+Monthly Product Collection,2024-09 | Short Term Loan,paid_installments,307.0,307.0,0.0,0.0,PASS
+Monthly Product Collection,2024-10 | Personal Loan,paid_installments,247.0,247.0,0.0,0.0,PASS
+Monthly Product Collection,2024-10 | Short Term Loan,paid_installments,335.0,335.0,0.0,0.0,PASS
+Monthly Product Collection,2024-11 | Personal Loan,paid_installments,295.0,295.0,0.0,0.0,PASS
+Monthly Product Collection,2024-11 | Short Term Loan,paid_installments,357.0,357.0,0.0,0.0,PASS
+Monthly Product Collection,2024-12 | Personal Loan,paid_installments,334.0,334.0,0.0,0.0,PASS
+Monthly Product Collection,2024-12 | Short Term Loan,paid_installments,360.0,360.0,0.0,0.0,PASS
+Monthly Product Collection,2025-01 | Personal Loan,paid_installments,364.0,364.0,0.0,0.0,PASS
+Monthly Product Collection,2025-01 | Short Term Loan,paid_installments,391.0,391.0,0.0,0.0,PASS
+Monthly Product Collection,2025-02 | Personal Loan,paid_installments,387.0,387.0,0.0,0.0,PASS
+Monthly Product Collection,2025-02 | Short Term Loan,paid_installments,390.0,390.0,0.0,0.0,PASS
+Monthly Product Collection,2025-03 | Personal Loan,paid_installments,410.0,410.0,0.0,0.0,PASS
+Monthly Product Collection,2025-03 | Short Term Loan,paid_installments,405.0,405.0,0.0,0.0,PASS
+Monthly Product Collection,2025-04 | Personal Loan,paid_installments,443.0,443.0,0.0,0.0,PASS
+Monthly Product Collection,2025-04 | Short Term Loan,paid_installments,431.0,431.0,0.0,0.0,PASS
+Monthly Product Collection,2025-05 | Personal Loan,paid_installments,474.0,474.0,0.0,0.0,PASS
+Monthly Product Collection,2025-05 | Short Term Loan,paid_installments,468.0,468.0,0.0,0.0,PASS
+Monthly Product Collection,2025-06 | Personal Loan,paid_installments,490.0,490.0,0.0,0.0,PASS
+Monthly Product Collection,2025-06 | Short Term Loan,paid_installments,475.0,475.0,0.0,0.0,PASS
+Monthly Product Collection,2025-07 | Personal Loan,paid_installments,511.0,511.0,0.0,0.0,PASS
+Monthly Product Collection,2025-07 | Short Term Loan,paid_installments,517.0,517.0,0.0,0.0,PASS
+Monthly Product Collection,2025-08 | Personal Loan,paid_installments,547.0,547.0,0.0,0.0,PASS
+Monthly Product Collection,2025-08 | Short Term Loan,paid_installments,531.0,531.0,0.0,0.0,PASS
+Monthly Product Collection,2025-09 | Personal Loan,paid_installments,557.0,557.0,0.0,0.0,PASS
+Monthly Product Collection,2025-09 | Short Term Loan,paid_installments,523.0,523.0,0.0,0.0,PASS
+Monthly Product Collection,2025-10 | Personal Loan,paid_installments,577.0,577.0,0.0,0.0,PASS
+Monthly Product Collection,2025-10 | Short Term Loan,paid_installments,517.0,517.0,0.0,0.0,PASS
+Monthly Product Collection,2025-11 | Personal Loan,paid_installments,594.0,594.0,0.0,0.0,PASS
+Monthly Product Collection,2025-11 | Short Term Loan,paid_installments,503.0,503.0,0.0,0.0,PASS
+Monthly Product Collection,2025-12 | Personal Loan,paid_installments,607.0,607.0,0.0,0.0,PASS
+Monthly Product Collection,2025-12 | Short Term Loan,paid_installments,521.0,521.0,0.0,0.0,PASS
+Monthly Product Collection,2026-01 | Personal Loan,paid_installments,620.0,620.0,0.0,0.0,PASS
+Monthly Product Collection,2026-01 | Short Term Loan,paid_installments,551.0,551.0,0.0,0.0,PASS
+Monthly Product Collection,2026-02 | Personal Loan,paid_installments,668.0,668.0,0.0,0.0,PASS
+Monthly Product Collection,2026-02 | Short Term Loan,paid_installments,563.0,563.0,0.0,0.0,PASS
+Monthly Product Collection,2026-03 | Personal Loan,paid_installments,695.0,695.0,0.0,0.0,PASS
+Monthly Product Collection,2026-03 | Short Term Loan,paid_installments,493.0,493.0,0.0,0.0,PASS
+Monthly Product Collection,2026-04 | Personal Loan,paid_installments,683.0,683.0,0.0,0.0,PASS
+Monthly Product Collection,2026-04 | Short Term Loan,paid_installments,483.0,483.0,0.0,0.0,PASS
+Monthly Product Collection,2026-05 | Personal Loan,paid_installments,680.0,680.0,0.0,0.0,PASS
+Monthly Product Collection,2026-05 | Short Term Loan,paid_installments,524.0,524.0,0.0,0.0,PASS
+Monthly Product Collection,2026-06 | Personal Loan,paid_installments,699.0,699.0,0.0,0.0,PASS
+Monthly Product Collection,2026-06 | Short Term Loan,paid_installments,592.0,592.0,0.0,0.0,PASS
+Monthly Product Collection,2026-07 | Personal Loan,paid_installments,718.0,718.0,0.0,0.0,PASS
+Monthly Product Collection,2026-07 | Short Term Loan,paid_installments,565.0,565.0,0.0,0.0,PASS
+Monthly Product Collection,2026-08 | Personal Loan,paid_installments,708.0,708.0,0.0,0.0,PASS
+Monthly Product Collection,2026-08 | Short Term Loan,paid_installments,612.0,612.0,0.0,0.0,PASS
+Monthly Product Collection,2026-09 | Personal Loan,paid_installments,716.0,716.0,0.0,0.0,PASS
+Monthly Product Collection,2026-09 | Short Term Loan,paid_installments,622.0,622.0,0.0,0.0,PASS
+Monthly Product Collection,2026-10 | Personal Loan,paid_installments,701.0,701.0,0.0,0.0,PASS
+Monthly Product Collection,2026-10 | Short Term Loan,paid_installments,549.0,549.0,0.0,0.0,PASS
+Monthly Product Collection,2026-11 | Personal Loan,paid_installments,591.0,591.0,0.0,0.0,PASS
+Monthly Product Collection,2026-11 | Short Term Loan,paid_installments,487.0,487.0,0.0,0.0,PASS
+Monthly Product Collection,2024-02 | Personal Loan,unpaid_installments,0.0,0.0,0.0,0.0,PASS
+Monthly Product Collection,2024-02 | Short Term Loan,unpaid_installments,2.0,2.0,0.0,0.0,PASS
+Monthly Product Collection,2024-03 | Personal Loan,unpaid_installments,0.0,0.0,0.0,0.0,PASS
+Monthly Product Collection,2024-03 | Short Term Loan,unpaid_installments,2.0,2.0,0.0,0.0,PASS
+Monthly Product Collection,2024-04 | Personal Loan,unpaid_installments,2.0,2.0,0.0,0.0,PASS
+Monthly Product Collection,2024-04 | Short Term Loan,unpaid_installments,2.0,2.0,0.0,0.0,PASS
+Monthly Product Collection,2024-05 | Personal Loan,unpaid_installments,2.0,2.0,0.0,0.0,PASS
+Monthly Product Collection,2024-05 | Short Term Loan,unpaid_installments,2.0,2.0,0.0,0.0,PASS
+Monthly Product Collection,2024-06 | Personal Loan,unpaid_installments,3.0,3.0,0.0,0.0,PASS
+Monthly Product Collection,2024-06 | Short Term Loan,unpaid_installments,6.0,6.0,0.0,0.0,PASS
+Monthly Product Collection,2024-07 | Personal Loan,unpaid_installments,3.0,3.0,0.0,0.0,PASS
+Monthly Product Collection,2024-07 | Short Term Loan,unpaid_installments,6.0,6.0,0.0,0.0,PASS
+Monthly Product Collection,2024-08 | Personal Loan,unpaid_installments,3.0,3.0,0.0,0.0,PASS
+Monthly Product Collection,2024-08 | Short Term Loan,unpaid_installments,7.0,7.0,0.0,0.0,PASS
+Monthly Product Collection,2024-09 | Personal Loan,unpaid_installments,6.0,6.0,0.0,0.0,PASS
+Monthly Product Collection,2024-09 | Short Term Loan,unpaid_installments,10.0,10.0,0.0,0.0,PASS
+Monthly Product Collection,2024-10 | Personal Loan,unpaid_installments,7.0,7.0,0.0,0.0,PASS
+Monthly Product Collection,2024-10 | Short Term Loan,unpaid_installments,9.0,9.0,0.0,0.0,PASS
+Monthly Product Collection,2024-11 | Personal Loan,unpaid_installments,8.0,8.0,0.0,0.0,PASS
+Monthly Product Collection,2024-11 | Short Term Loan,unpaid_installments,10.0,10.0,0.0,0.0,PASS
+Monthly Product Collection,2024-12 | Personal Loan,unpaid_installments,9.0,9.0,0.0,0.0,PASS
+Monthly Product Collection,2024-12 | Short Term Loan,unpaid_installments,11.0,11.0,0.0,0.0,PASS
+Monthly Product Collection,2025-01 | Personal Loan,unpaid_installments,13.0,13.0,0.0,0.0,PASS
+Monthly Product Collection,2025-01 | Short Term Loan,unpaid_installments,10.0,10.0,0.0,0.0,PASS
+Monthly Product Collection,2025-02 | Personal Loan,unpaid_installments,14.0,14.0,0.0,0.0,PASS
+Monthly Product Collection,2025-02 | Short Term Loan,unpaid_installments,13.0,13.0,0.0,0.0,PASS
+Monthly Product Collection,2025-03 | Personal Loan,unpaid_installments,13.0,13.0,0.0,0.0,PASS
+Monthly Product Collection,2025-03 | Short Term Loan,unpaid_installments,14.0,14.0,0.0,0.0,PASS
+Monthly Product Collection,2025-04 | Personal Loan,unpaid_installments,11.0,11.0,0.0,0.0,PASS
+Monthly Product Collection,2025-04 | Short Term Loan,unpaid_installments,16.0,16.0,0.0,0.0,PASS
+Monthly Product Collection,2025-05 | Personal Loan,unpaid_installments,11.0,11.0,0.0,0.0,PASS
+Monthly Product Collection,2025-05 | Short Term Loan,unpaid_installments,11.0,11.0,0.0,0.0,PASS
+Monthly Product Collection,2025-06 | Personal Loan,unpaid_installments,14.0,14.0,0.0,0.0,PASS
+Monthly Product Collection,2025-06 | Short Term Loan,unpaid_installments,12.0,12.0,0.0,0.0,PASS
+Monthly Product Collection,2025-07 | Personal Loan,unpaid_installments,11.0,11.0,0.0,0.0,PASS
+Monthly Product Collection,2025-07 | Short Term Loan,unpaid_installments,10.0,10.0,0.0,0.0,PASS
+Monthly Product Collection,2025-08 | Personal Loan,unpaid_installments,6.0,6.0,0.0,0.0,PASS
+Monthly Product Collection,2025-08 | Short Term Loan,unpaid_installments,16.0,16.0,0.0,0.0,PASS
+Monthly Product Collection,2025-09 | Personal Loan,unpaid_installments,10.0,10.0,0.0,0.0,PASS
+Monthly Product Collection,2025-09 | Short Term Loan,unpaid_installments,13.0,13.0,0.0,0.0,PASS
+Monthly Product Collection,2025-10 | Personal Loan,unpaid_installments,13.0,13.0,0.0,0.0,PASS
+Monthly Product Collection,2025-10 | Short Term Loan,unpaid_installments,15.0,15.0,0.0,0.0,PASS
+Monthly Product Collection,2025-11 | Personal Loan,unpaid_installments,12.0,12.0,0.0,0.0,PASS
+Monthly Product Collection,2025-11 | Short Term Loan,unpaid_installments,8.0,8.0,0.0,0.0,PASS
+Monthly Product Collection,2025-12 | Personal Loan,unpaid_installments,17.0,17.0,0.0,0.0,PASS
+Monthly Product Collection,2025-12 | Short Term Loan,unpaid_installments,14.0,14.0,0.0,0.0,PASS
+Monthly Product Collection,2026-01 | Personal Loan,unpaid_installments,18.0,18.0,0.0,0.0,PASS
+Monthly Product Collection,2026-01 | Short Term Loan,unpaid_installments,15.0,15.0,0.0,0.0,PASS
+Monthly Product Collection,2026-02 | Personal Loan,unpaid_installments,17.0,17.0,0.0,0.0,PASS
+Monthly Product Collection,2026-02 | Short Term Loan,unpaid_installments,10.0,10.0,0.0,0.0,PASS
+Monthly Product Collection,2026-03 | Personal Loan,unpaid_installments,13.0,13.0,0.0,0.0,PASS
+Monthly Product Collection,2026-03 | Short Term Loan,unpaid_installments,10.0,10.0,0.0,0.0,PASS
+Monthly Product Collection,2026-04 | Personal Loan,unpaid_installments,23.0,23.0,0.0,0.0,PASS
+Monthly Product Collection,2026-04 | Short Term Loan,unpaid_installments,13.0,13.0,0.0,0.0,PASS
+Monthly Product Collection,2026-05 | Personal Loan,unpaid_installments,22.0,22.0,0.0,0.0,PASS
+Monthly Product Collection,2026-05 | Short Term Loan,unpaid_installments,14.0,14.0,0.0,0.0,PASS
+Monthly Product Collection,2026-06 | Personal Loan,unpaid_installments,22.0,22.0,0.0,0.0,PASS
+Monthly Product Collection,2026-06 | Short Term Loan,unpaid_installments,14.0,14.0,0.0,0.0,PASS
+Monthly Product Collection,2026-07 | Personal Loan,unpaid_installments,27.0,27.0,0.0,0.0,PASS
+Monthly Product Collection,2026-07 | Short Term Loan,unpaid_installments,19.0,19.0,0.0,0.0,PASS
+Monthly Product Collection,2026-08 | Personal Loan,unpaid_installments,27.0,27.0,0.0,0.0,PASS
+Monthly Product Collection,2026-08 | Short Term Loan,unpaid_installments,19.0,19.0,0.0,0.0,PASS
+Monthly Product Collection,2026-09 | Personal Loan,unpaid_installments,33.0,33.0,0.0,0.0,PASS
+Monthly Product Collection,2026-09 | Short Term Loan,unpaid_installments,23.0,23.0,0.0,0.0,PASS
+Monthly Product Collection,2026-10 | Personal Loan,unpaid_installments,48.0,48.0,0.0,0.0,PASS
+Monthly Product Collection,2026-10 | Short Term Loan,unpaid_installments,35.0,35.0,0.0,0.0,PASS
+Monthly Product Collection,2026-11 | Personal Loan,unpaid_installments,150.0,150.0,0.0,0.0,PASS
+Monthly Product Collection,2026-11 | Short Term Loan,unpaid_installments,116.0,116.0,0.0,0.0,PASS
+Monthly Product Collection,2024-02 | Personal Loan,principal_due,93557.72,93557.72,0.0,0.01,PASS
+Monthly Product Collection,2024-02 | Short Term Loan,principal_due,259321.46,259321.46,0.0,0.01,PASS
+Monthly Product Collection,2024-03 | Personal Loan,principal_due,302117.91,302117.91,0.0,0.01,PASS
+Monthly Product Collection,2024-03 | Short Term Loan,principal_due,516122.97,516122.97,0.0,0.01,PASS
+Monthly Product Collection,2024-04 | Personal Loan,principal_due,549026.35,549026.35,0.0,0.01,PASS
+Monthly Product Collection,2024-04 | Short Term Loan,principal_due,753829.32,753829.32,0.0,0.01,PASS
+Monthly Product Collection,2024-05 | Personal Loan,principal_due,782560.67,782560.67,0.0,0.01,PASS
+Monthly Product Collection,2024-05 | Short Term Loan,principal_due,863911.7,863911.7,0.0,0.01,PASS
+Monthly Product Collection,2024-06 | Personal Loan,principal_due,1146736.01,1146736.01,0.0,0.01,PASS
+Monthly Product Collection,2024-06 | Short Term Loan,principal_due,1140015.2,1140015.2,0.0,0.01,PASS
+Monthly Product Collection,2024-07 | Personal Loan,principal_due,1628725.17,1628725.17,0.0,0.01,PASS
+Monthly Product Collection,2024-07 | Short Term Loan,principal_due,1332173.61,1332173.61,0.0,0.01,PASS
+Monthly Product Collection,2024-08 | Personal Loan,principal_due,1997564.92,1997564.92,0.0,0.01,PASS
+Monthly Product Collection,2024-08 | Short Term Loan,principal_due,1443056.6,1443056.6,0.0,0.01,PASS
+Monthly Product Collection,2024-09 | Personal Loan,principal_due,2400339.91,2400339.91,0.0,0.01,PASS
+Monthly Product Collection,2024-09 | Short Term Loan,principal_due,1469084.24,1469084.24,0.0,0.01,PASS
+Monthly Product Collection,2024-10 | Personal Loan,principal_due,2734678.24,2734678.24,0.0,0.01,PASS
+Monthly Product Collection,2024-10 | Short Term Loan,principal_due,1758421.58,1758421.58,0.0,0.01,PASS
+Monthly Product Collection,2024-11 | Personal Loan,principal_due,3336822.26,3336822.26,0.0,0.01,PASS
+Monthly Product Collection,2024-11 | Short Term Loan,principal_due,1724132.82,1724132.82,0.0,0.01,PASS
+Monthly Product Collection,2024-12 | Personal Loan,principal_due,3823358.55,3823358.55,0.0,0.01,PASS
+Monthly Product Collection,2024-12 | Short Term Loan,principal_due,1861352.07,1861352.07,0.0,0.01,PASS
+Monthly Product Collection,2025-01 | Personal Loan,principal_due,4267453.6,4267453.6,0.0,0.01,PASS
+Monthly Product Collection,2025-01 | Short Term Loan,principal_due,2202121.23,2202121.23,0.0,0.01,PASS
+Monthly Product Collection,2025-02 | Personal Loan,principal_due,4449039.73,4449039.73,0.0,0.01,PASS
+Monthly Product Collection,2025-02 | Short Term Loan,principal_due,2167686.16,2167686.16,0.0,0.01,PASS
+Monthly Product Collection,2025-03 | Personal Loan,principal_due,4717289.28,4717289.28,0.0,0.01,PASS
+Monthly Product Collection,2025-03 | Short Term Loan,principal_due,2217361.29,2217361.29,0.0,0.01,PASS
+Monthly Product Collection,2025-04 | Personal Loan,principal_due,5066110.77,5066110.77,0.0,0.01,PASS
+Monthly Product Collection,2025-04 | Short Term Loan,principal_due,2275569.25,2275569.25,0.0,0.01,PASS
+Monthly Product Collection,2025-05 | Personal Loan,principal_due,5382356.49,5382356.49,0.0,0.01,PASS
+Monthly Product Collection,2025-05 | Short Term Loan,principal_due,2469270.89,2469270.89,0.0,0.01,PASS
+Monthly Product Collection,2025-06 | Personal Loan,principal_due,5630841.18,5630841.18,0.0,0.01,PASS
+Monthly Product Collection,2025-06 | Short Term Loan,principal_due,2410667.47,2410667.47,0.0,0.01,PASS
+Monthly Product Collection,2025-07 | Personal Loan,principal_due,5757518.36,5757518.36,0.0,0.01,PASS
+Monthly Product Collection,2025-07 | Short Term Loan,principal_due,2662760.5,2662760.5,0.0,0.01,PASS
+Monthly Product Collection,2025-08 | Personal Loan,principal_due,6113690.61,6113690.61,0.0,0.01,PASS
+Monthly Product Collection,2025-08 | Short Term Loan,principal_due,2766835.19,2766835.19,0.0,0.01,PASS
+Monthly Product Collection,2025-09 | Personal Loan,principal_due,6238083.33,6238083.33,0.0,0.01,PASS
+Monthly Product Collection,2025-09 | Short Term Loan,principal_due,2667699.63,2667699.63,0.0,0.01,PASS
+Monthly Product Collection,2025-10 | Personal Loan,principal_due,6625224.98,6625224.98,0.0,0.01,PASS
+Monthly Product Collection,2025-10 | Short Term Loan,principal_due,2734692.92,2734692.92,0.0,0.01,PASS
+Monthly Product Collection,2025-11 | Personal Loan,principal_due,7013764.3,7013764.3,0.0,0.01,PASS
+Monthly Product Collection,2025-11 | Short Term Loan,principal_due,2675096.49,2675096.49,0.0,0.01,PASS
+Monthly Product Collection,2025-12 | Personal Loan,principal_due,7279727.23,7279727.23,0.0,0.01,PASS
+Monthly Product Collection,2025-12 | Short Term Loan,principal_due,2670156.3,2670156.3,0.0,0.01,PASS
+Monthly Product Collection,2026-01 | Personal Loan,principal_due,7357971.91,7357971.91,0.0,0.01,PASS
+Monthly Product Collection,2026-01 | Short Term Loan,principal_due,2900345.15,2900345.15,0.0,0.01,PASS
+Monthly Product Collection,2026-02 | Personal Loan,principal_due,7911698.4,7911698.4,0.0,0.01,PASS
+Monthly Product Collection,2026-02 | Short Term Loan,principal_due,2923046.29,2923046.29,0.0,0.01,PASS
+Monthly Product Collection,2026-03 | Personal Loan,principal_due,8265610.06,8265610.06,0.0,0.01,PASS
+Monthly Product Collection,2026-03 | Short Term Loan,principal_due,2625858.03,2625858.03,0.0,0.01,PASS
+Monthly Product Collection,2026-04 | Personal Loan,principal_due,8307907.47,8307907.47,0.0,0.01,PASS
+Monthly Product Collection,2026-04 | Short Term Loan,principal_due,2599305.14,2599305.14,0.0,0.01,PASS
+Monthly Product Collection,2026-05 | Personal Loan,principal_due,8085585.96,8085585.96,0.0,0.01,PASS
+Monthly Product Collection,2026-05 | Short Term Loan,principal_due,2780753.13,2780753.13,0.0,0.01,PASS
+Monthly Product Collection,2026-06 | Personal Loan,principal_due,8265795.07,8265795.07,0.0,0.01,PASS
+Monthly Product Collection,2026-06 | Short Term Loan,principal_due,3283384.7,3283384.7,0.0,0.01,PASS
+Monthly Product Collection,2026-07 | Personal Loan,principal_due,8660137.2,8660137.2,0.0,0.01,PASS
+Monthly Product Collection,2026-07 | Short Term Loan,principal_due,2898255.55,2898255.55,0.0,0.01,PASS
+Monthly Product Collection,2026-08 | Personal Loan,principal_due,8423777.24,8423777.24,0.0,0.01,PASS
+Monthly Product Collection,2026-08 | Short Term Loan,principal_due,3361357.89,3361357.89,0.0,0.01,PASS
+Monthly Product Collection,2026-09 | Personal Loan,principal_due,8735396.56,8735396.56,0.0,0.01,PASS
+Monthly Product Collection,2026-09 | Short Term Loan,principal_due,3440247.98,3440247.98,0.0,0.01,PASS
+Monthly Product Collection,2026-10 | Personal Loan,principal_due,8697734.46,8697734.46,0.0,0.01,PASS
+Monthly Product Collection,2026-10 | Short Term Loan,principal_due,2873850.72,2873850.72,0.0,0.01,PASS
+Monthly Product Collection,2026-11 | Personal Loan,principal_due,8680987.45,8680987.45,0.0,0.01,PASS
+Monthly Product Collection,2026-11 | Short Term Loan,principal_due,3182668.65,3182668.65,0.0,0.01,PASS
+Monthly Product Collection,2024-02 | Personal Loan,interest_due,18751.62,18751.62,0.0,0.01,PASS
+Monthly Product Collection,2024-02 | Short Term Loan,interest_due,13887.1,13887.1,0.0,0.01,PASS
+Monthly Product Collection,2024-03 | Personal Loan,interest_due,59276.41,59276.41,0.0,0.01,PASS
+Monthly Product Collection,2024-03 | Short Term Loan,interest_due,27146.71,27146.71,0.0,0.01,PASS
+Monthly Product Collection,2024-04 | Personal Loan,interest_due,106398.29,106398.29,0.0,0.01,PASS
+Monthly Product Collection,2024-04 | Short Term Loan,interest_due,36581.92,36581.92,0.0,0.01,PASS
+Monthly Product Collection,2024-05 | Personal Loan,interest_due,146241.91,146241.91,0.0,0.01,PASS
+Monthly Product Collection,2024-05 | Short Term Loan,interest_due,44133.91,44133.91,0.0,0.01,PASS
+Monthly Product Collection,2024-06 | Personal Loan,interest_due,207567.01,207567.01,0.0,0.01,PASS
+Monthly Product Collection,2024-06 | Short Term Loan,interest_due,55317.49,55317.49,0.0,0.01,PASS
+Monthly Product Collection,2024-07 | Personal Loan,interest_due,276385.29,276385.29,0.0,0.01,PASS
+Monthly Product Collection,2024-07 | Short Term Loan,interest_due,64852.18,64852.18,0.0,0.01,PASS
+Monthly Product Collection,2024-08 | Personal Loan,interest_due,317709.93,317709.93,0.0,0.01,PASS
+Monthly Product Collection,2024-08 | Short Term Loan,interest_due,70380.73,70380.73,0.0,0.01,PASS
+Monthly Product Collection,2024-09 | Personal Loan,interest_due,383997.48,383997.48,0.0,0.01,PASS
+Monthly Product Collection,2024-09 | Short Term Loan,interest_due,74214.75,74214.75,0.0,0.01,PASS
+Monthly Product Collection,2024-10 | Personal Loan,interest_due,422045.59,422045.59,0.0,0.01,PASS
+Monthly Product Collection,2024-10 | Short Term Loan,interest_due,84882.22,84882.22,0.0,0.01,PASS
+Monthly Product Collection,2024-11 | Personal Loan,interest_due,493674.41,493674.41,0.0,0.01,PASS
+Monthly Product Collection,2024-11 | Short Term Loan,interest_due,88975.67,88975.67,0.0,0.01,PASS
+Monthly Product Collection,2024-12 | Personal Loan,interest_due,537081.34,537081.34,0.0,0.01,PASS
+Monthly Product Collection,2024-12 | Short Term Loan,interest_due,94189.94,94189.94,0.0,0.01,PASS
+Monthly Product Collection,2025-01 | Personal Loan,interest_due,581689.48,581689.48,0.0,0.01,PASS
+Monthly Product Collection,2025-01 | Short Term Loan,interest_due,104969.55,104969.55,0.0,0.01,PASS
+Monthly Product Collection,2025-02 | Personal Loan,interest_due,596700.41,596700.41,0.0,0.01,PASS
+Monthly Product Collection,2025-02 | Short Term Loan,interest_due,106548.06,106548.06,0.0,0.01,PASS
+Monthly Product Collection,2025-03 | Personal Loan,interest_due,608428.09,608428.09,0.0,0.01,PASS
+Monthly Product Collection,2025-03 | Short Term Loan,interest_due,107984.34,107984.34,0.0,0.01,PASS
+Monthly Product Collection,2025-04 | Personal Loan,interest_due,664484.38,664484.38,0.0,0.01,PASS
+Monthly Product Collection,2025-04 | Short Term Loan,interest_due,113864.92,113864.92,0.0,0.01,PASS
+Monthly Product Collection,2025-05 | Personal Loan,interest_due,716587.95,716587.95,0.0,0.01,PASS
+Monthly Product Collection,2025-05 | Short Term Loan,interest_due,122354.17,122354.17,0.0,0.01,PASS
+Monthly Product Collection,2025-06 | Personal Loan,interest_due,760369.19,760369.19,0.0,0.01,PASS
+Monthly Product Collection,2025-06 | Short Term Loan,interest_due,124933.04,124933.04,0.0,0.01,PASS
+Monthly Product Collection,2025-07 | Personal Loan,interest_due,791931.68,791931.68,0.0,0.01,PASS
+Monthly Product Collection,2025-07 | Short Term Loan,interest_due,135464.59,135464.59,0.0,0.01,PASS
+Monthly Product Collection,2025-08 | Personal Loan,interest_due,817383.15,817383.15,0.0,0.01,PASS
+Monthly Product Collection,2025-08 | Short Term Loan,interest_due,136076.07,136076.07,0.0,0.01,PASS
+Monthly Product Collection,2025-09 | Personal Loan,interest_due,835207.32,835207.32,0.0,0.01,PASS
+Monthly Product Collection,2025-09 | Short Term Loan,interest_due,133127.17,133127.17,0.0,0.01,PASS
+Monthly Product Collection,2025-10 | Personal Loan,interest_due,866088.51,866088.51,0.0,0.01,PASS
+Monthly Product Collection,2025-10 | Short Term Loan,interest_due,135823.41,135823.41,0.0,0.01,PASS
+Monthly Product Collection,2025-11 | Personal Loan,interest_due,909380.76,909380.76,0.0,0.01,PASS
+Monthly Product Collection,2025-11 | Short Term Loan,interest_due,129196.57,129196.57,0.0,0.01,PASS
+Monthly Product Collection,2025-12 | Personal Loan,interest_due,962709.59,962709.59,0.0,0.01,PASS
+Monthly Product Collection,2025-12 | Short Term Loan,interest_due,135915.53,135915.53,0.0,0.01,PASS
+Monthly Product Collection,2026-01 | Personal Loan,interest_due,963021.53,963021.53,0.0,0.01,PASS
+Monthly Product Collection,2026-01 | Short Term Loan,interest_due,134662.85,134662.85,0.0,0.01,PASS
+Monthly Product Collection,2026-02 | Personal Loan,interest_due,1049191.22,1049191.22,0.0,0.01,PASS
+Monthly Product Collection,2026-02 | Short Term Loan,interest_due,143811.49,143811.49,0.0,0.01,PASS
+Monthly Product Collection,2026-03 | Personal Loan,interest_due,1046136.6,1046136.6,0.0,0.01,PASS
+Monthly Product Collection,2026-03 | Short Term Loan,interest_due,126295.26,126295.26,0.0,0.01,PASS
+Monthly Product Collection,2026-04 | Personal Loan,interest_due,1037352.85,1037352.85,0.0,0.01,PASS
+Monthly Product Collection,2026-04 | Short Term Loan,interest_due,128526.56,128526.56,0.0,0.01,PASS
+Monthly Product Collection,2026-05 | Personal Loan,interest_due,1012836.79,1012836.79,0.0,0.01,PASS
+Monthly Product Collection,2026-05 | Short Term Loan,interest_due,134812.29,134812.29,0.0,0.01,PASS
+Monthly Product Collection,2026-06 | Personal Loan,interest_due,1074634.8,1074634.8,0.0,0.01,PASS
+Monthly Product Collection,2026-06 | Short Term Loan,interest_due,157149.33,157149.33,0.0,0.01,PASS
+Monthly Product Collection,2026-07 | Personal Loan,interest_due,1110915.79,1110915.79,0.0,0.01,PASS
+Monthly Product Collection,2026-07 | Short Term Loan,interest_due,144878.88,144878.88,0.0,0.01,PASS
+Monthly Product Collection,2026-08 | Personal Loan,interest_due,1079713.18,1079713.18,0.0,0.01,PASS
+Monthly Product Collection,2026-08 | Short Term Loan,interest_due,163388.25,163388.25,0.0,0.01,PASS
+Monthly Product Collection,2026-09 | Personal Loan,interest_due,1122587.34,1122587.34,0.0,0.01,PASS
+Monthly Product Collection,2026-09 | Short Term Loan,interest_due,163337.71,163337.71,0.0,0.01,PASS
+Monthly Product Collection,2026-10 | Personal Loan,interest_due,1071550.66,1071550.66,0.0,0.01,PASS
+Monthly Product Collection,2026-10 | Short Term Loan,interest_due,142979.39,142979.39,0.0,0.01,PASS
+Monthly Product Collection,2026-11 | Personal Loan,interest_due,1074383.72,1074383.72,0.0,0.01,PASS
+Monthly Product Collection,2026-11 | Short Term Loan,interest_due,153627.83,153627.83,0.0,0.01,PASS
+Monthly Product Collection,2024-02 | Personal Loan,principal_collected,93557.72,93557.72,0.0,0.01,PASS
+Monthly Product Collection,2024-02 | Short Term Loan,principal_collected,253864.53,253864.53,0.0,0.01,PASS
+Monthly Product Collection,2024-03 | Personal Loan,principal_collected,302117.91,302117.91,0.0,0.01,PASS
+Monthly Product Collection,2024-03 | Short Term Loan,principal_collected,510479.9,510479.9,0.0,0.01,PASS
+Monthly Product Collection,2024-04 | Personal Loan,principal_collected,524785.76,524785.76,0.0,0.01,PASS
+Monthly Product Collection,2024-04 | Short Term Loan,principal_collected,730929.13,730929.13,0.0,0.01,PASS
+Monthly Product Collection,2024-05 | Personal Loan,principal_collected,756732.69,756732.69,0.0,0.01,PASS
+Monthly Product Collection,2024-05 | Short Term Loan,principal_collected,857519.36,857519.36,0.0,0.01,PASS
+Monthly Product Collection,2024-06 | Personal Loan,principal_collected,1112487.29,1112487.29,0.0,0.01,PASS
+Monthly Product Collection,2024-06 | Short Term Loan,principal_collected,1106769.23,1106769.23,0.0,0.01,PASS
+Monthly Product Collection,2024-07 | Personal Loan,principal_collected,1594544.5,1594544.5,0.0,0.01,PASS
+Monthly Product Collection,2024-07 | Short Term Loan,principal_collected,1303653.34,1303653.34,0.0,0.01,PASS
+Monthly Product Collection,2024-08 | Personal Loan,principal_collected,1967675.58,1967675.58,0.0,0.01,PASS
+Monthly Product Collection,2024-08 | Short Term Loan,principal_collected,1400341.96,1400341.96,0.0,0.01,PASS
+Monthly Product Collection,2024-09 | Personal Loan,principal_collected,2346282.65,2346282.65,0.0,0.01,PASS
+Monthly Product Collection,2024-09 | Short Term Loan,principal_collected,1426456.37,1426456.37,0.0,0.01,PASS
+Monthly Product Collection,2024-10 | Personal Loan,principal_collected,2664662.8,2664662.8,0.0,0.01,PASS
+Monthly Product Collection,2024-10 | Short Term Loan,principal_collected,1696740.9,1696740.9,0.0,0.01,PASS
+Monthly Product Collection,2024-11 | Personal Loan,principal_collected,3251205.95,3251205.95,0.0,0.01,PASS
+Monthly Product Collection,2024-11 | Short Term Loan,principal_collected,1676864.96,1676864.96,0.0,0.01,PASS
+Monthly Product Collection,2024-12 | Personal Loan,principal_collected,3728340.18,3728340.18,0.0,0.01,PASS
+Monthly Product Collection,2024-12 | Short Term Loan,principal_collected,1820512.67,1820512.67,0.0,0.01,PASS
+Monthly Product Collection,2025-01 | Personal Loan,principal_collected,4114867.26,4114867.26,0.0,0.01,PASS
+Monthly Product Collection,2025-01 | Short Term Loan,principal_collected,2168619.75,2168619.75,0.0,0.01,PASS
+Monthly Product Collection,2025-02 | Personal Loan,principal_collected,4292219.22,4292219.22,0.0,0.01,PASS
+Monthly Product Collection,2025-02 | Short Term Loan,principal_collected,2115384.31,2115384.31,0.0,0.01,PASS
+Monthly Product Collection,2025-03 | Personal Loan,principal_collected,4577854.07,4577854.07,0.0,0.01,PASS
+Monthly Product Collection,2025-03 | Short Term Loan,principal_collected,2145657.85,2145657.85,0.0,0.01,PASS
+Monthly Product Collection,2025-04 | Personal Loan,principal_collected,4966032.71,4966032.71,0.0,0.01,PASS
+Monthly Product Collection,2025-04 | Short Term Loan,principal_collected,2205476.07,2205476.07,0.0,0.01,PASS
+Monthly Product Collection,2025-05 | Personal Loan,principal_collected,5279610.18,5279610.18,0.0,0.01,PASS
+Monthly Product Collection,2025-05 | Short Term Loan,principal_collected,2424817.75,2424817.75,0.0,0.01,PASS
+Monthly Product Collection,2025-06 | Personal Loan,principal_collected,5458568.23,5458568.23,0.0,0.01,PASS
+Monthly Product Collection,2025-06 | Short Term Loan,principal_collected,2348129.38,2348129.38,0.0,0.01,PASS
+Monthly Product Collection,2025-07 | Personal Loan,principal_collected,5648087.64,5648087.64,0.0,0.01,PASS
+Monthly Product Collection,2025-07 | Short Term Loan,principal_collected,2618735.1,2618735.1,0.0,0.01,PASS
+Monthly Product Collection,2025-08 | Personal Loan,principal_collected,6059432.18,6059432.18,0.0,0.01,PASS
+Monthly Product Collection,2025-08 | Short Term Loan,principal_collected,2663990.09,2663990.09,0.0,0.01,PASS
+Monthly Product Collection,2025-09 | Personal Loan,principal_collected,6116541.74,6116541.74,0.0,0.01,PASS
+Monthly Product Collection,2025-09 | Short Term Loan,principal_collected,2594590.43,2594590.43,0.0,0.01,PASS
+Monthly Product Collection,2025-10 | Personal Loan,principal_collected,6472285.35,6472285.35,0.0,0.01,PASS
+Monthly Product Collection,2025-10 | Short Term Loan,principal_collected,2657995.07,2657995.07,0.0,0.01,PASS
+Monthly Product Collection,2025-11 | Personal Loan,principal_collected,6876652.74,6876652.74,0.0,0.01,PASS
+Monthly Product Collection,2025-11 | Short Term Loan,principal_collected,2627550.38,2627550.38,0.0,0.01,PASS
+Monthly Product Collection,2025-12 | Personal Loan,principal_collected,7056801.37,7056801.37,0.0,0.01,PASS
+Monthly Product Collection,2025-12 | Short Term Loan,principal_collected,2589400.02,2589400.02,0.0,0.01,PASS
+Monthly Product Collection,2026-01 | Personal Loan,principal_collected,7120933.94,7120933.94,0.0,0.01,PASS
+Monthly Product Collection,2026-01 | Short Term Loan,principal_collected,2809037.88,2809037.88,0.0,0.01,PASS
+Monthly Product Collection,2026-02 | Personal Loan,principal_collected,7682615.31,7682615.31,0.0,0.01,PASS
+Monthly Product Collection,2026-02 | Short Term Loan,principal_collected,2873897.7,2873897.7,0.0,0.01,PASS
+Monthly Product Collection,2026-03 | Personal Loan,principal_collected,8088615.0,8088615.0,0.0,0.01,PASS
+Monthly Product Collection,2026-03 | Short Term Loan,principal_collected,2577837.57,2577837.57,0.0,0.01,PASS
+Monthly Product Collection,2026-04 | Personal Loan,principal_collected,8003567.65,8003567.65,0.0,0.01,PASS
+Monthly Product Collection,2026-04 | Short Term Loan,principal_collected,2527034.94,2527034.94,0.0,0.01,PASS
+Monthly Product Collection,2026-05 | Personal Loan,principal_collected,7806025.64,7806025.64,0.0,0.01,PASS
+Monthly Product Collection,2026-05 | Short Term Loan,principal_collected,2707683.87,2707683.87,0.0,0.01,PASS
+Monthly Product Collection,2026-06 | Personal Loan,principal_collected,7963799.98,7963799.98,0.0,0.01,PASS
+Monthly Product Collection,2026-06 | Short Term Loan,principal_collected,3187273.25,3187273.25,0.0,0.01,PASS
+Monthly Product Collection,2026-07 | Personal Loan,principal_collected,8321539.85,8321539.85,0.0,0.01,PASS
+Monthly Product Collection,2026-07 | Short Term Loan,principal_collected,2799002.84,2799002.84,0.0,0.01,PASS
+Monthly Product Collection,2026-08 | Personal Loan,principal_collected,8102947.11,8102947.11,0.0,0.01,PASS
+Monthly Product Collection,2026-08 | Short Term Loan,principal_collected,3242222.81,3242222.81,0.0,0.01,PASS
+Monthly Product Collection,2026-09 | Personal Loan,principal_collected,8313687.7,8313687.7,0.0,0.01,PASS
+Monthly Product Collection,2026-09 | Short Term Loan,principal_collected,3304750.05,3304750.05,0.0,0.01,PASS
+Monthly Product Collection,2026-10 | Personal Loan,principal_collected,8127957.04,8127957.04,0.0,0.01,PASS
+Monthly Product Collection,2026-10 | Short Term Loan,principal_collected,2720007.0,2720007.0,0.0,0.01,PASS
+Monthly Product Collection,2026-11 | Personal Loan,principal_collected,6947533.19,6947533.19,0.0,0.01,PASS
+Monthly Product Collection,2026-11 | Short Term Loan,principal_collected,2634925.68,2634925.68,0.0,0.01,PASS
+Monthly Product Collection,2024-02 | Personal Loan,interest_collected,18751.62,18751.62,0.0,0.01,PASS
+Monthly Product Collection,2024-02 | Short Term Loan,interest_collected,13508.39,13508.39,0.0,0.01,PASS
+Monthly Product Collection,2024-03 | Personal Loan,interest_collected,59276.41,59276.41,0.0,0.01,PASS
+Monthly Product Collection,2024-03 | Short Term Loan,interest_collected,26954.15,26954.15,0.0,0.01,PASS
+Monthly Product Collection,2024-04 | Personal Loan,interest_collected,104367.88,104367.88,0.0,0.01,PASS
+Monthly Product Collection,2024-04 | Short Term Loan,interest_collected,35764.02,35764.02,0.0,0.01,PASS
+Monthly Product Collection,2024-05 | Personal Loan,interest_collected,142661.39,142661.39,0.0,0.01,PASS
+Monthly Product Collection,2024-05 | Short Term Loan,interest_collected,43752.35,43752.35,0.0,0.01,PASS
+Monthly Product Collection,2024-06 | Personal Loan,interest_collected,204231.72,204231.72,0.0,0.01,PASS
+Monthly Product Collection,2024-06 | Short Term Loan,interest_collected,53584.0,53584.0,0.0,0.01,PASS
+Monthly Product Collection,2024-07 | Personal Loan,interest_collected,270916.46,270916.46,0.0,0.01,PASS
+Monthly Product Collection,2024-07 | Short Term Loan,interest_collected,63298.43,63298.43,0.0,0.01,PASS
+Monthly Product Collection,2024-08 | Personal Loan,interest_collected,312162.0,312162.0,0.0,0.01,PASS
+Monthly Product Collection,2024-08 | Short Term Loan,interest_collected,68911.04,68911.04,0.0,0.01,PASS
+Monthly Product Collection,2024-09 | Personal Loan,interest_collected,374788.5,374788.5,0.0,0.01,PASS
+Monthly Product Collection,2024-09 | Short Term Loan,interest_collected,72510.04,72510.04,0.0,0.01,PASS
+Monthly Product Collection,2024-10 | Personal Loan,interest_collected,411384.97,411384.97,0.0,0.01,PASS
+Monthly Product Collection,2024-10 | Short Term Loan,interest_collected,82543.57,82543.57,0.0,0.01,PASS
+Monthly Product Collection,2024-11 | Personal Loan,interest_collected,482850.58,482850.58,0.0,0.01,PASS
+Monthly Product Collection,2024-11 | Short Term Loan,interest_collected,86790.11,86790.11,0.0,0.01,PASS
+Monthly Product Collection,2024-12 | Personal Loan,interest_collected,524561.95,524561.95,0.0,0.01,PASS
+Monthly Product Collection,2024-12 | Short Term Loan,interest_collected,92395.34,92395.34,0.0,0.01,PASS
+Monthly Product Collection,2025-01 | Personal Loan,interest_collected,564714.19,564714.19,0.0,0.01,PASS
+Monthly Product Collection,2025-01 | Short Term Loan,interest_collected,103729.14,103729.14,0.0,0.01,PASS
+Monthly Product Collection,2025-02 | Personal Loan,interest_collected,578664.02,578664.02,0.0,0.01,PASS
+Monthly Product Collection,2025-02 | Short Term Loan,interest_collected,104368.09,104368.09,0.0,0.01,PASS
+Monthly Product Collection,2025-03 | Personal Loan,interest_collected,594268.8,594268.8,0.0,0.01,PASS
+Monthly Product Collection,2025-03 | Short Term Loan,interest_collected,104778.66,104778.66,0.0,0.01,PASS
+Monthly Product Collection,2025-04 | Personal Loan,interest_collected,656111.22,656111.22,0.0,0.01,PASS
+Monthly Product Collection,2025-04 | Short Term Loan,interest_collected,111088.39,111088.39,0.0,0.01,PASS
+Monthly Product Collection,2025-05 | Personal Loan,interest_collected,707292.61,707292.61,0.0,0.01,PASS
+Monthly Product Collection,2025-05 | Short Term Loan,interest_collected,120547.64,120547.64,0.0,0.01,PASS
+Monthly Product Collection,2025-06 | Personal Loan,interest_collected,742873.24,742873.24,0.0,0.01,PASS
+Monthly Product Collection,2025-06 | Short Term Loan,interest_collected,122250.59,122250.59,0.0,0.01,PASS
+Monthly Product Collection,2025-07 | Personal Loan,interest_collected,779451.13,779451.13,0.0,0.01,PASS
+Monthly Product Collection,2025-07 | Short Term Loan,interest_collected,133776.17,133776.17,0.0,0.01,PASS
+Monthly Product Collection,2025-08 | Personal Loan,interest_collected,812743.61,812743.61,0.0,0.01,PASS
+Monthly Product Collection,2025-08 | Short Term Loan,interest_collected,132021.55,132021.55,0.0,0.01,PASS
+Monthly Product Collection,2025-09 | Personal Loan,interest_collected,826466.42,826466.42,0.0,0.01,PASS
+Monthly Product Collection,2025-09 | Short Term Loan,interest_collected,130533.55,130533.55,0.0,0.01,PASS
+Monthly Product Collection,2025-10 | Personal Loan,interest_collected,851867.55,851867.55,0.0,0.01,PASS
+Monthly Product Collection,2025-10 | Short Term Loan,interest_collected,132799.55,132799.55,0.0,0.01,PASS
+Monthly Product Collection,2025-11 | Personal Loan,interest_collected,893706.72,893706.72,0.0,0.01,PASS
+Monthly Product Collection,2025-11 | Short Term Loan,interest_collected,127033.14,127033.14,0.0,0.01,PASS
+Monthly Product Collection,2025-12 | Personal Loan,interest_collected,931285.91,931285.91,0.0,0.01,PASS
+Monthly Product Collection,2025-12 | Short Term Loan,interest_collected,132255.72,132255.72,0.0,0.01,PASS
+Monthly Product Collection,2026-01 | Personal Loan,interest_collected,934911.08,934911.08,0.0,0.01,PASS
+Monthly Product Collection,2026-01 | Short Term Loan,interest_collected,131096.51,131096.51,0.0,0.01,PASS
+Monthly Product Collection,2026-02 | Personal Loan,interest_collected,1019708.07,1019708.07,0.0,0.01,PASS
+Monthly Product Collection,2026-02 | Short Term Loan,interest_collected,141782.38,141782.38,0.0,0.01,PASS
+Monthly Product Collection,2026-03 | Personal Loan,interest_collected,1030924.28,1030924.28,0.0,0.01,PASS
+Monthly Product Collection,2026-03 | Short Term Loan,interest_collected,124770.57,124770.57,0.0,0.01,PASS
+Monthly Product Collection,2026-04 | Personal Loan,interest_collected,1009287.6,1009287.6,0.0,0.01,PASS
+Monthly Product Collection,2026-04 | Short Term Loan,interest_collected,125251.57,125251.57,0.0,0.01,PASS
+Monthly Product Collection,2026-05 | Personal Loan,interest_collected,982596.52,982596.52,0.0,0.01,PASS
+Monthly Product Collection,2026-05 | Short Term Loan,interest_collected,132369.75,132369.75,0.0,0.01,PASS
+Monthly Product Collection,2026-06 | Personal Loan,interest_collected,1038809.43,1038809.43,0.0,0.01,PASS
+Monthly Product Collection,2026-06 | Short Term Loan,interest_collected,153262.62,153262.62,0.0,0.01,PASS
+Monthly Product Collection,2026-07 | Personal Loan,interest_collected,1077452.7,1077452.7,0.0,0.01,PASS
+Monthly Product Collection,2026-07 | Short Term Loan,interest_collected,141023.38,141023.38,0.0,0.01,PASS
+Monthly Product Collection,2026-08 | Personal Loan,interest_collected,1048728.9,1048728.9,0.0,0.01,PASS
+Monthly Product Collection,2026-08 | Short Term Loan,interest_collected,157222.45,157222.45,0.0,0.01,PASS
+Monthly Product Collection,2026-09 | Personal Loan,interest_collected,1076098.85,1076098.85,0.0,0.01,PASS
+Monthly Product Collection,2026-09 | Short Term Loan,interest_collected,158205.12,158205.12,0.0,0.01,PASS
+Monthly Product Collection,2026-10 | Personal Loan,interest_collected,1012520.12,1012520.12,0.0,0.01,PASS
+Monthly Product Collection,2026-10 | Short Term Loan,interest_collected,136324.46,136324.46,0.0,0.01,PASS
+Monthly Product Collection,2026-11 | Personal Loan,interest_collected,855802.48,855802.48,0.0,0.01,PASS
+Monthly Product Collection,2026-11 | Short Term Loan,interest_collected,126910.77,126910.77,0.0,0.01,PASS
+Monthly Product Collection,2024-02 | Personal Loan,amount_due,112309.34,112309.34,0.0,0.01,PASS
+Monthly Product Collection,2024-02 | Short Term Loan,amount_due,273208.56,273208.56,0.0,0.01,PASS
+Monthly Product Collection,2024-03 | Personal Loan,amount_due,361394.32,361394.32,0.0,0.01,PASS
+Monthly Product Collection,2024-03 | Short Term Loan,amount_due,543269.68,543269.68,0.0,0.01,PASS
+Monthly Product Collection,2024-04 | Personal Loan,amount_due,655424.64,655424.64,0.0,0.01,PASS
+Monthly Product Collection,2024-04 | Short Term Loan,amount_due,790411.24,790411.24,0.0,0.01,PASS
+Monthly Product Collection,2024-05 | Personal Loan,amount_due,928802.58,928802.58,0.0,0.01,PASS
+Monthly Product Collection,2024-05 | Short Term Loan,amount_due,908045.61,908045.61,0.0,0.01,PASS
+Monthly Product Collection,2024-06 | Personal Loan,amount_due,1354303.02,1354303.02,0.0,0.01,PASS
+Monthly Product Collection,2024-06 | Short Term Loan,amount_due,1195332.69,1195332.69,0.0,0.01,PASS
+Monthly Product Collection,2024-07 | Personal Loan,amount_due,1905110.46,1905110.46,0.0,0.01,PASS
+Monthly Product Collection,2024-07 | Short Term Loan,amount_due,1397025.79,1397025.79,0.0,0.01,PASS
+Monthly Product Collection,2024-08 | Personal Loan,amount_due,2315274.85,2315274.85,0.0,0.01,PASS
+Monthly Product Collection,2024-08 | Short Term Loan,amount_due,1513437.33,1513437.33,0.0,0.01,PASS
+Monthly Product Collection,2024-09 | Personal Loan,amount_due,2784337.39,2784337.39,0.0,0.01,PASS
+Monthly Product Collection,2024-09 | Short Term Loan,amount_due,1543298.99,1543298.99,0.0,0.01,PASS
+Monthly Product Collection,2024-10 | Personal Loan,amount_due,3156723.83,3156723.83,0.0,0.01,PASS
+Monthly Product Collection,2024-10 | Short Term Loan,amount_due,1843303.8,1843303.8,0.0,0.01,PASS
+Monthly Product Collection,2024-11 | Personal Loan,amount_due,3830496.67,3830496.67,0.0,0.01,PASS
+Monthly Product Collection,2024-11 | Short Term Loan,amount_due,1813108.49,1813108.49,0.0,0.01,PASS
+Monthly Product Collection,2024-12 | Personal Loan,amount_due,4360439.89,4360439.89,0.0,0.01,PASS
+Monthly Product Collection,2024-12 | Short Term Loan,amount_due,1955542.01,1955542.01,0.0,0.01,PASS
+Monthly Product Collection,2025-01 | Personal Loan,amount_due,4849143.08,4849143.08,0.0,0.01,PASS
+Monthly Product Collection,2025-01 | Short Term Loan,amount_due,2307090.78,2307090.78,0.0,0.01,PASS
+Monthly Product Collection,2025-02 | Personal Loan,amount_due,5045740.14,5045740.14,0.0,0.01,PASS
+Monthly Product Collection,2025-02 | Short Term Loan,amount_due,2274234.22,2274234.22,0.0,0.01,PASS
+Monthly Product Collection,2025-03 | Personal Loan,amount_due,5325717.37,5325717.37,0.0,0.01,PASS
+Monthly Product Collection,2025-03 | Short Term Loan,amount_due,2325345.63,2325345.63,0.0,0.01,PASS
+Monthly Product Collection,2025-04 | Personal Loan,amount_due,5730595.15,5730595.15,0.0,0.01,PASS
+Monthly Product Collection,2025-04 | Short Term Loan,amount_due,2389434.17,2389434.17,0.0,0.01,PASS
+Monthly Product Collection,2025-05 | Personal Loan,amount_due,6098944.44,6098944.44,0.0,0.01,PASS
+Monthly Product Collection,2025-05 | Short Term Loan,amount_due,2591625.06,2591625.06,0.0,0.01,PASS
+Monthly Product Collection,2025-06 | Personal Loan,amount_due,6391210.37,6391210.37,0.0,0.01,PASS
+Monthly Product Collection,2025-06 | Short Term Loan,amount_due,2535600.51,2535600.51,0.0,0.01,PASS
+Monthly Product Collection,2025-07 | Personal Loan,amount_due,6549450.04,6549450.04,0.0,0.01,PASS
+Monthly Product Collection,2025-07 | Short Term Loan,amount_due,2798225.09,2798225.09,0.0,0.01,PASS
+Monthly Product Collection,2025-08 | Personal Loan,amount_due,6931073.76,6931073.76,0.0,0.01,PASS
+Monthly Product Collection,2025-08 | Short Term Loan,amount_due,2902911.26,2902911.26,0.0,0.01,PASS
+Monthly Product Collection,2025-09 | Personal Loan,amount_due,7073290.65,7073290.65,0.0,0.01,PASS
+Monthly Product Collection,2025-09 | Short Term Loan,amount_due,2800826.8,2800826.8,0.0,0.01,PASS
+Monthly Product Collection,2025-10 | Personal Loan,amount_due,7491313.49,7491313.49,0.0,0.01,PASS
+Monthly Product Collection,2025-10 | Short Term Loan,amount_due,2870516.33,2870516.33,0.0,0.01,PASS
+Monthly Product Collection,2025-11 | Personal Loan,amount_due,7923145.06,7923145.06,0.0,0.01,PASS
+Monthly Product Collection,2025-11 | Short Term Loan,amount_due,2804293.06,2804293.06,0.0,0.01,PASS
+Monthly Product Collection,2025-12 | Personal Loan,amount_due,8242436.82,8242436.82,0.0,0.01,PASS
+Monthly Product Collection,2025-12 | Short Term Loan,amount_due,2806071.83,2806071.83,0.0,0.01,PASS
+Monthly Product Collection,2026-01 | Personal Loan,amount_due,8320993.44,8320993.44,0.0,0.01,PASS
+Monthly Product Collection,2026-01 | Short Term Loan,amount_due,3035008.0,3035008.0,0.0,0.01,PASS
+Monthly Product Collection,2026-02 | Personal Loan,amount_due,8960889.62,8960889.62,0.0,0.01,PASS
+Monthly Product Collection,2026-02 | Short Term Loan,amount_due,3066857.78,3066857.78,0.0,0.01,PASS
+Monthly Product Collection,2026-03 | Personal Loan,amount_due,9311746.66,9311746.66,0.0,0.01,PASS
+Monthly Product Collection,2026-03 | Short Term Loan,amount_due,2752153.29,2752153.29,0.0,0.01,PASS
+Monthly Product Collection,2026-04 | Personal Loan,amount_due,9345260.32,9345260.32,0.0,0.01,PASS
+Monthly Product Collection,2026-04 | Short Term Loan,amount_due,2727831.7,2727831.7,0.0,0.01,PASS
+Monthly Product Collection,2026-05 | Personal Loan,amount_due,9098422.75,9098422.75,0.0,0.01,PASS
+Monthly Product Collection,2026-05 | Short Term Loan,amount_due,2915565.42,2915565.42,0.0,0.01,PASS
+Monthly Product Collection,2026-06 | Personal Loan,amount_due,9340429.87,9340429.87,0.0,0.01,PASS
+Monthly Product Collection,2026-06 | Short Term Loan,amount_due,3440534.03,3440534.03,0.0,0.01,PASS
+Monthly Product Collection,2026-07 | Personal Loan,amount_due,9771052.99,9771052.99,0.0,0.01,PASS
+Monthly Product Collection,2026-07 | Short Term Loan,amount_due,3043134.43,3043134.43,0.0,0.01,PASS
+Monthly Product Collection,2026-08 | Personal Loan,amount_due,9503490.42,9503490.42,0.0,0.01,PASS
+Monthly Product Collection,2026-08 | Short Term Loan,amount_due,3524746.14,3524746.14,0.0,0.01,PASS
+Monthly Product Collection,2026-09 | Personal Loan,amount_due,9857983.9,9857983.9,0.0,0.01,PASS
+Monthly Product Collection,2026-09 | Short Term Loan,amount_due,3603585.69,3603585.69,0.0,0.01,PASS
+Monthly Product Collection,2026-10 | Personal Loan,amount_due,9769285.12,9769285.12,0.0,0.01,PASS
+Monthly Product Collection,2026-10 | Short Term Loan,amount_due,3016830.11,3016830.11,0.0,0.01,PASS
+Monthly Product Collection,2026-11 | Personal Loan,amount_due,9755371.17,9755371.17,0.0,0.01,PASS
+Monthly Product Collection,2026-11 | Short Term Loan,amount_due,3336296.48,3336296.48,0.0,0.01,PASS
+Monthly Product Collection,2024-02 | Personal Loan,amount_collected,112309.34,112309.34,0.0,0.01,PASS
+Monthly Product Collection,2024-02 | Short Term Loan,amount_collected,267372.92,267372.92,0.0,0.01,PASS
+Monthly Product Collection,2024-03 | Personal Loan,amount_collected,361394.32,361394.32,0.0,0.01,PASS
+Monthly Product Collection,2024-03 | Short Term Loan,amount_collected,537434.05,537434.05,0.0,0.01,PASS
+Monthly Product Collection,2024-04 | Personal Loan,amount_collected,629153.64,629153.64,0.0,0.01,PASS
+Monthly Product Collection,2024-04 | Short Term Loan,amount_collected,766693.15,766693.15,0.0,0.01,PASS
+Monthly Product Collection,2024-05 | Personal Loan,amount_collected,899394.08,899394.08,0.0,0.01,PASS
+Monthly Product Collection,2024-05 | Short Term Loan,amount_collected,901271.71,901271.71,0.0,0.01,PASS
+Monthly Product Collection,2024-06 | Personal Loan,amount_collected,1316719.01,1316719.01,0.0,0.01,PASS
+Monthly Product Collection,2024-06 | Short Term Loan,amount_collected,1160353.23,1160353.23,0.0,0.01,PASS
+Monthly Product Collection,2024-07 | Personal Loan,amount_collected,1865460.96,1865460.96,0.0,0.01,PASS
+Monthly Product Collection,2024-07 | Short Term Loan,amount_collected,1366951.77,1366951.77,0.0,0.01,PASS
+Monthly Product Collection,2024-08 | Personal Loan,amount_collected,2279837.58,2279837.58,0.0,0.01,PASS
+Monthly Product Collection,2024-08 | Short Term Loan,amount_collected,1469253.0,1469253.0,0.0,0.01,PASS
+Monthly Product Collection,2024-09 | Personal Loan,amount_collected,2721071.15,2721071.15,0.0,0.01,PASS
+Monthly Product Collection,2024-09 | Short Term Loan,amount_collected,1498966.41,1498966.41,0.0,0.01,PASS
+Monthly Product Collection,2024-10 | Personal Loan,amount_collected,3076047.77,3076047.77,0.0,0.01,PASS
+Monthly Product Collection,2024-10 | Short Term Loan,amount_collected,1779284.47,1779284.47,0.0,0.01,PASS
+Monthly Product Collection,2024-11 | Personal Loan,amount_collected,3734056.53,3734056.53,0.0,0.01,PASS
+Monthly Product Collection,2024-11 | Short Term Loan,amount_collected,1763655.07,1763655.07,0.0,0.01,PASS
+Monthly Product Collection,2024-12 | Personal Loan,amount_collected,4252902.13,4252902.13,0.0,0.01,PASS
+Monthly Product Collection,2024-12 | Short Term Loan,amount_collected,1912908.01,1912908.01,0.0,0.01,PASS
+Monthly Product Collection,2025-01 | Personal Loan,amount_collected,4679581.45,4679581.45,0.0,0.01,PASS
+Monthly Product Collection,2025-01 | Short Term Loan,amount_collected,2272348.89,2272348.89,0.0,0.01,PASS
+Monthly Product Collection,2025-02 | Personal Loan,amount_collected,4870883.24,4870883.24,0.0,0.01,PASS
+Monthly Product Collection,2025-02 | Short Term Loan,amount_collected,2219752.4,2219752.4,0.0,0.01,PASS
+Monthly Product Collection,2025-03 | Personal Loan,amount_collected,5172122.87,5172122.87,0.0,0.01,PASS
+Monthly Product Collection,2025-03 | Short Term Loan,amount_collected,2250436.51,2250436.51,0.0,0.01,PASS
+Monthly Product Collection,2025-04 | Personal Loan,amount_collected,5622143.93,5622143.93,0.0,0.01,PASS
+Monthly Product Collection,2025-04 | Short Term Loan,amount_collected,2316564.46,2316564.46,0.0,0.01,PASS
+Monthly Product Collection,2025-05 | Personal Loan,amount_collected,5986902.79,5986902.79,0.0,0.01,PASS
+Monthly Product Collection,2025-05 | Short Term Loan,amount_collected,2545365.39,2545365.39,0.0,0.01,PASS
+Monthly Product Collection,2025-06 | Personal Loan,amount_collected,6201441.47,6201441.47,0.0,0.01,PASS
+Monthly Product Collection,2025-06 | Short Term Loan,amount_collected,2470379.97,2470379.97,0.0,0.01,PASS
+Monthly Product Collection,2025-07 | Personal Loan,amount_collected,6427538.77,6427538.77,0.0,0.01,PASS
+Monthly Product Collection,2025-07 | Short Term Loan,amount_collected,2752511.27,2752511.27,0.0,0.01,PASS
+Monthly Product Collection,2025-08 | Personal Loan,amount_collected,6872175.79,6872175.79,0.0,0.01,PASS
+Monthly Product Collection,2025-08 | Short Term Loan,amount_collected,2796011.64,2796011.64,0.0,0.01,PASS
+Monthly Product Collection,2025-09 | Personal Loan,amount_collected,6943008.16,6943008.16,0.0,0.01,PASS
+Monthly Product Collection,2025-09 | Short Term Loan,amount_collected,2725123.98,2725123.98,0.0,0.01,PASS
+Monthly Product Collection,2025-10 | Personal Loan,amount_collected,7324152.9,7324152.9,0.0,0.01,PASS
+Monthly Product Collection,2025-10 | Short Term Loan,amount_collected,2790794.62,2790794.62,0.0,0.01,PASS
+Monthly Product Collection,2025-11 | Personal Loan,amount_collected,7770359.46,7770359.46,0.0,0.01,PASS
+Monthly Product Collection,2025-11 | Short Term Loan,amount_collected,2754583.52,2754583.52,0.0,0.01,PASS
+Monthly Product Collection,2025-12 | Personal Loan,amount_collected,7988087.28,7988087.28,0.0,0.01,PASS
+Monthly Product Collection,2025-12 | Short Term Loan,amount_collected,2721655.74,2721655.74,0.0,0.01,PASS
+Monthly Product Collection,2026-01 | Personal Loan,amount_collected,8055845.02,8055845.02,0.0,0.01,PASS
+Monthly Product Collection,2026-01 | Short Term Loan,amount_collected,2940134.39,2940134.39,0.0,0.01,PASS
+Monthly Product Collection,2026-02 | Personal Loan,amount_collected,8702323.38,8702323.38,0.0,0.01,PASS
+Monthly Product Collection,2026-02 | Short Term Loan,amount_collected,3015680.08,3015680.08,0.0,0.01,PASS
+Monthly Product Collection,2026-03 | Personal Loan,amount_collected,9119539.28,9119539.28,0.0,0.01,PASS
+Monthly Product Collection,2026-03 | Short Term Loan,amount_collected,2702608.14,2702608.14,0.0,0.01,PASS
+Monthly Product Collection,2026-04 | Personal Loan,amount_collected,9012855.25,9012855.25,0.0,0.01,PASS
+Monthly Product Collection,2026-04 | Short Term Loan,amount_collected,2652286.51,2652286.51,0.0,0.01,PASS
+Monthly Product Collection,2026-05 | Personal Loan,amount_collected,8788622.16,8788622.16,0.0,0.01,PASS
+Monthly Product Collection,2026-05 | Short Term Loan,amount_collected,2840053.62,2840053.62,0.0,0.01,PASS
+Monthly Product Collection,2026-06 | Personal Loan,amount_collected,9002609.41,9002609.41,0.0,0.01,PASS
+Monthly Product Collection,2026-06 | Short Term Loan,amount_collected,3340535.87,3340535.87,0.0,0.01,PASS
+Monthly Product Collection,2026-07 | Personal Loan,amount_collected,9398992.55,9398992.55,0.0,0.01,PASS
+Monthly Product Collection,2026-07 | Short Term Loan,amount_collected,2940026.22,2940026.22,0.0,0.01,PASS
+Monthly Product Collection,2026-08 | Personal Loan,amount_collected,9151676.01,9151676.01,0.0,0.01,PASS
+Monthly Product Collection,2026-08 | Short Term Loan,amount_collected,3399445.26,3399445.26,0.0,0.01,PASS
+Monthly Product Collection,2026-09 | Personal Loan,amount_collected,9389786.55,9389786.55,0.0,0.01,PASS
+Monthly Product Collection,2026-09 | Short Term Loan,amount_collected,3462955.17,3462955.17,0.0,0.01,PASS
+Monthly Product Collection,2026-10 | Personal Loan,amount_collected,9140477.16,9140477.16,0.0,0.01,PASS
+Monthly Product Collection,2026-10 | Short Term Loan,amount_collected,2856331.46,2856331.46,0.0,0.01,PASS
+Monthly Product Collection,2026-11 | Personal Loan,amount_collected,7803335.67,7803335.67,0.0,0.01,PASS
+Monthly Product Collection,2026-11 | Short Term Loan,amount_collected,2761836.45,2761836.45,0.0,0.01,PASS
+Monthly Product Collection,2024-02 | Personal Loan,uncollected_amount,0.0,0.0,0.0,0.01,PASS
+Monthly Product Collection,2024-02 | Short Term Loan,uncollected_amount,5835.64,5835.64,0.0,0.01,PASS
+Monthly Product Collection,2024-03 | Personal Loan,uncollected_amount,0.0,0.0,0.0,0.01,PASS
+Monthly Product Collection,2024-03 | Short Term Loan,uncollected_amount,5835.63,5835.63,0.0,0.01,PASS
+Monthly Product Collection,2024-04 | Personal Loan,uncollected_amount,26271.0,26271.0,0.0,0.01,PASS
+Monthly Product Collection,2024-04 | Short Term Loan,uncollected_amount,23718.09,23718.09,0.0,0.01,PASS
+Monthly Product Collection,2024-05 | Personal Loan,uncollected_amount,29408.5,29408.5,0.0,0.01,PASS
+Monthly Product Collection,2024-05 | Short Term Loan,uncollected_amount,6773.9,6773.9,0.0,0.01,PASS
+Monthly Product Collection,2024-06 | Personal Loan,uncollected_amount,37584.01,37584.01,0.0,0.01,PASS
+Monthly Product Collection,2024-06 | Short Term Loan,uncollected_amount,34979.46,34979.46,0.0,0.01,PASS
+Monthly Product Collection,2024-07 | Personal Loan,uncollected_amount,39649.5,39649.5,0.0,0.01,PASS
+Monthly Product Collection,2024-07 | Short Term Loan,uncollected_amount,30074.02,30074.02,0.0,0.01,PASS
+Monthly Product Collection,2024-08 | Personal Loan,uncollected_amount,35437.27,35437.27,0.0,0.01,PASS
+Monthly Product Collection,2024-08 | Short Term Loan,uncollected_amount,44184.33,44184.33,0.0,0.01,PASS
+Monthly Product Collection,2024-09 | Personal Loan,uncollected_amount,63266.24,63266.24,0.0,0.01,PASS
+Monthly Product Collection,2024-09 | Short Term Loan,uncollected_amount,44332.58,44332.58,0.0,0.01,PASS
+Monthly Product Collection,2024-10 | Personal Loan,uncollected_amount,80676.06,80676.06,0.0,0.01,PASS
+Monthly Product Collection,2024-10 | Short Term Loan,uncollected_amount,64019.33,64019.33,0.0,0.01,PASS
+Monthly Product Collection,2024-11 | Personal Loan,uncollected_amount,96440.14,96440.14,0.0,0.01,PASS
+Monthly Product Collection,2024-11 | Short Term Loan,uncollected_amount,49453.42,49453.42,0.0,0.01,PASS
+Monthly Product Collection,2024-12 | Personal Loan,uncollected_amount,107537.76,107537.76,0.0,0.01,PASS
+Monthly Product Collection,2024-12 | Short Term Loan,uncollected_amount,42634.0,42634.0,0.0,0.01,PASS
+Monthly Product Collection,2025-01 | Personal Loan,uncollected_amount,169561.63,169561.63,0.0,0.01,PASS
+Monthly Product Collection,2025-01 | Short Term Loan,uncollected_amount,34741.89,34741.89,0.0,0.01,PASS
+Monthly Product Collection,2025-02 | Personal Loan,uncollected_amount,174856.9,174856.9,0.0,0.01,PASS
+Monthly Product Collection,2025-02 | Short Term Loan,uncollected_amount,54481.82,54481.82,0.0,0.01,PASS
+Monthly Product Collection,2025-03 | Personal Loan,uncollected_amount,153594.5,153594.5,0.0,0.01,PASS
+Monthly Product Collection,2025-03 | Short Term Loan,uncollected_amount,74909.12,74909.12,0.0,0.01,PASS
+Monthly Product Collection,2025-04 | Personal Loan,uncollected_amount,108451.22,108451.22,0.0,0.01,PASS
+Monthly Product Collection,2025-04 | Short Term Loan,uncollected_amount,72869.71,72869.71,0.0,0.01,PASS
+Monthly Product Collection,2025-05 | Personal Loan,uncollected_amount,112041.65,112041.65,0.0,0.01,PASS
+Monthly Product Collection,2025-05 | Short Term Loan,uncollected_amount,46259.67,46259.67,0.0,0.01,PASS
+Monthly Product Collection,2025-06 | Personal Loan,uncollected_amount,189768.9,189768.9,0.0,0.01,PASS
+Monthly Product Collection,2025-06 | Short Term Loan,uncollected_amount,65220.54,65220.54,0.0,0.01,PASS
+Monthly Product Collection,2025-07 | Personal Loan,uncollected_amount,121911.27,121911.27,0.0,0.01,PASS
+Monthly Product Collection,2025-07 | Short Term Loan,uncollected_amount,45713.82,45713.82,0.0,0.01,PASS
+Monthly Product Collection,2025-08 | Personal Loan,uncollected_amount,58897.97,58897.97,0.0,0.01,PASS
+Monthly Product Collection,2025-08 | Short Term Loan,uncollected_amount,106899.62,106899.62,0.0,0.01,PASS
+Monthly Product Collection,2025-09 | Personal Loan,uncollected_amount,130282.49,130282.49,0.0,0.01,PASS
+Monthly Product Collection,2025-09 | Short Term Loan,uncollected_amount,75702.82,75702.82,0.0,0.01,PASS
+Monthly Product Collection,2025-10 | Personal Loan,uncollected_amount,167160.59,167160.59,0.0,0.01,PASS
+Monthly Product Collection,2025-10 | Short Term Loan,uncollected_amount,79721.71,79721.71,0.0,0.01,PASS
+Monthly Product Collection,2025-11 | Personal Loan,uncollected_amount,152785.6,152785.6,0.0,0.01,PASS
+Monthly Product Collection,2025-11 | Short Term Loan,uncollected_amount,49709.54,49709.54,0.0,0.01,PASS
+Monthly Product Collection,2025-12 | Personal Loan,uncollected_amount,254349.54,254349.54,0.0,0.01,PASS
+Monthly Product Collection,2025-12 | Short Term Loan,uncollected_amount,84416.09,84416.09,0.0,0.01,PASS
+Monthly Product Collection,2026-01 | Personal Loan,uncollected_amount,265148.42,265148.42,0.0,0.01,PASS
+Monthly Product Collection,2026-01 | Short Term Loan,uncollected_amount,94873.61,94873.61,0.0,0.01,PASS
+Monthly Product Collection,2026-02 | Personal Loan,uncollected_amount,258566.24,258566.24,0.0,0.01,PASS
+Monthly Product Collection,2026-02 | Short Term Loan,uncollected_amount,51177.7,51177.7,0.0,0.01,PASS
+Monthly Product Collection,2026-03 | Personal Loan,uncollected_amount,192207.38,192207.38,0.0,0.01,PASS
+Monthly Product Collection,2026-03 | Short Term Loan,uncollected_amount,49545.15,49545.15,0.0,0.01,PASS
+Monthly Product Collection,2026-04 | Personal Loan,uncollected_amount,332405.07,332405.07,0.0,0.01,PASS
+Monthly Product Collection,2026-04 | Short Term Loan,uncollected_amount,75545.19,75545.19,0.0,0.01,PASS
+Monthly Product Collection,2026-05 | Personal Loan,uncollected_amount,309800.59,309800.59,0.0,0.01,PASS
+Monthly Product Collection,2026-05 | Short Term Loan,uncollected_amount,75511.8,75511.8,0.0,0.01,PASS
+Monthly Product Collection,2026-06 | Personal Loan,uncollected_amount,337820.46,337820.46,0.0,0.01,PASS
+Monthly Product Collection,2026-06 | Short Term Loan,uncollected_amount,99998.16,99998.16,0.0,0.01,PASS
+Monthly Product Collection,2026-07 | Personal Loan,uncollected_amount,372060.44,372060.44,0.0,0.01,PASS
+Monthly Product Collection,2026-07 | Short Term Loan,uncollected_amount,103108.21,103108.21,0.0,0.01,PASS
+Monthly Product Collection,2026-08 | Personal Loan,uncollected_amount,351814.41,351814.41,0.0,0.01,PASS
+Monthly Product Collection,2026-08 | Short Term Loan,uncollected_amount,125300.88,125300.88,0.0,0.01,PASS
+Monthly Product Collection,2026-09 | Personal Loan,uncollected_amount,468197.35,468197.35,0.0,0.01,PASS
+Monthly Product Collection,2026-09 | Short Term Loan,uncollected_amount,140630.52,140630.52,0.0,0.01,PASS
+Monthly Product Collection,2026-10 | Personal Loan,uncollected_amount,628807.96,628807.96,0.0,0.01,PASS
+Monthly Product Collection,2026-10 | Short Term Loan,uncollected_amount,160498.65,160498.65,0.0,0.01,PASS
+Monthly Product Collection,2026-11 | Personal Loan,uncollected_amount,1952035.5,1952035.5,0.0,0.01,PASS
+Monthly Product Collection,2026-11 | Short Term Loan,uncollected_amount,574460.03,574460.03,0.0,0.01,PASS
+Monthly Product Collection,2024-02 | Personal Loan,collection_efficiency,100.0,100.0,0.0,0.01,PASS
+Monthly Product Collection,2024-02 | Short Term Loan,collection_efficiency,97.86,97.86,0.0,0.01,PASS
+Monthly Product Collection,2024-03 | Personal Loan,collection_efficiency,100.0,100.0,0.0,0.01,PASS
+Monthly Product Collection,2024-03 | Short Term Loan,collection_efficiency,98.93,98.93,0.0,0.01,PASS
+Monthly Product Collection,2024-04 | Personal Loan,collection_efficiency,95.99,95.99,0.0,0.01,PASS
+Monthly Product Collection,2024-04 | Short Term Loan,collection_efficiency,97.0,97.0,0.0,0.01,PASS
+Monthly Product Collection,2024-05 | Personal Loan,collection_efficiency,96.83,96.83,0.0,0.01,PASS
+Monthly Product Collection,2024-05 | Short Term Loan,collection_efficiency,99.25,99.25,0.0,0.01,PASS
+Monthly Product Collection,2024-06 | Personal Loan,collection_efficiency,97.22,97.22,0.0,0.01,PASS
+Monthly Product Collection,2024-06 | Short Term Loan,collection_efficiency,97.07,97.07,0.0,0.01,PASS
+Monthly Product Collection,2024-07 | Personal Loan,collection_efficiency,97.92,97.92,0.0,0.01,PASS
+Monthly Product Collection,2024-07 | Short Term Loan,collection_efficiency,97.85,97.85,0.0,0.01,PASS
+Monthly Product Collection,2024-08 | Personal Loan,collection_efficiency,98.47,98.47,0.0,0.01,PASS
+Monthly Product Collection,2024-08 | Short Term Loan,collection_efficiency,97.08,97.08,0.0,0.01,PASS
+Monthly Product Collection,2024-09 | Personal Loan,collection_efficiency,97.73,97.73,0.0,0.01,PASS
+Monthly Product Collection,2024-09 | Short Term Loan,collection_efficiency,97.13,97.13,0.0,0.01,PASS
+Monthly Product Collection,2024-10 | Personal Loan,collection_efficiency,97.44,97.44,0.0,0.01,PASS
+Monthly Product Collection,2024-10 | Short Term Loan,collection_efficiency,96.53,96.53,0.0,0.01,PASS
+Monthly Product Collection,2024-11 | Personal Loan,collection_efficiency,97.48,97.48,0.0,0.01,PASS
+Monthly Product Collection,2024-11 | Short Term Loan,collection_efficiency,97.27,97.27,0.0,0.01,PASS
+Monthly Product Collection,2024-12 | Personal Loan,collection_efficiency,97.53,97.53,0.0,0.01,PASS
+Monthly Product Collection,2024-12 | Short Term Loan,collection_efficiency,97.82,97.82,0.0,0.01,PASS
+Monthly Product Collection,2025-01 | Personal Loan,collection_efficiency,96.5,96.5,0.0,0.01,PASS
+Monthly Product Collection,2025-01 | Short Term Loan,collection_efficiency,98.49,98.49,0.0,0.01,PASS
+Monthly Product Collection,2025-02 | Personal Loan,collection_efficiency,96.53,96.53,0.0,0.01,PASS
+Monthly Product Collection,2025-02 | Short Term Loan,collection_efficiency,97.6,97.6,0.0,0.01,PASS
+Monthly Product Collection,2025-03 | Personal Loan,collection_efficiency,97.12,97.12,0.0,0.01,PASS
+Monthly Product Collection,2025-03 | Short Term Loan,collection_efficiency,96.78,96.78,0.0,0.01,PASS
+Monthly Product Collection,2025-04 | Personal Loan,collection_efficiency,98.11,98.11,0.0,0.01,PASS
+Monthly Product Collection,2025-04 | Short Term Loan,collection_efficiency,96.95,96.95,0.0,0.01,PASS
+Monthly Product Collection,2025-05 | Personal Loan,collection_efficiency,98.16,98.16,0.0,0.01,PASS
+Monthly Product Collection,2025-05 | Short Term Loan,collection_efficiency,98.22,98.22,0.0,0.01,PASS
+Monthly Product Collection,2025-06 | Personal Loan,collection_efficiency,97.03,97.03,0.0,0.01,PASS
+Monthly Product Collection,2025-06 | Short Term Loan,collection_efficiency,97.43,97.43,0.0,0.01,PASS
+Monthly Product Collection,2025-07 | Personal Loan,collection_efficiency,98.14,98.14,0.0,0.01,PASS
+Monthly Product Collection,2025-07 | Short Term Loan,collection_efficiency,98.37,98.37,0.0,0.01,PASS
+Monthly Product Collection,2025-08 | Personal Loan,collection_efficiency,99.15,99.15,0.0,0.01,PASS
+Monthly Product Collection,2025-08 | Short Term Loan,collection_efficiency,96.32,96.32,0.0,0.01,PASS
+Monthly Product Collection,2025-09 | Personal Loan,collection_efficiency,98.16,98.16,0.0,0.01,PASS
+Monthly Product Collection,2025-09 | Short Term Loan,collection_efficiency,97.3,97.3,0.0,0.01,PASS
+Monthly Product Collection,2025-10 | Personal Loan,collection_efficiency,97.77,97.77,0.0,0.01,PASS
+Monthly Product Collection,2025-10 | Short Term Loan,collection_efficiency,97.22,97.22,0.0,0.01,PASS
+Monthly Product Collection,2025-11 | Personal Loan,collection_efficiency,98.07,98.07,0.0,0.01,PASS
+Monthly Product Collection,2025-11 | Short Term Loan,collection_efficiency,98.23,98.23,0.0,0.01,PASS
+Monthly Product Collection,2025-12 | Personal Loan,collection_efficiency,96.91,96.91,0.0,0.01,PASS
+Monthly Product Collection,2025-12 | Short Term Loan,collection_efficiency,96.99,96.99,0.0,0.01,PASS
+Monthly Product Collection,2026-01 | Personal Loan,collection_efficiency,96.81,96.81,0.0,0.01,PASS
+Monthly Product Collection,2026-01 | Short Term Loan,collection_efficiency,96.87,96.87,0.0,0.01,PASS
+Monthly Product Collection,2026-02 | Personal Loan,collection_efficiency,97.11,97.11,0.0,0.01,PASS
+Monthly Product Collection,2026-02 | Short Term Loan,collection_efficiency,98.33,98.33,0.0,0.01,PASS
+Monthly Product Collection,2026-03 | Personal Loan,collection_efficiency,97.94,97.94,0.0,0.01,PASS
+Monthly Product Collection,2026-03 | Short Term Loan,collection_efficiency,98.2,98.2,0.0,0.01,PASS
+Monthly Product Collection,2026-04 | Personal Loan,collection_efficiency,96.44,96.44,0.0,0.01,PASS
+Monthly Product Collection,2026-04 | Short Term Loan,collection_efficiency,97.23,97.23,0.0,0.01,PASS
+Monthly Product Collection,2026-05 | Personal Loan,collection_efficiency,96.6,96.6,0.0,0.01,PASS
+Monthly Product Collection,2026-05 | Short Term Loan,collection_efficiency,97.41,97.41,0.0,0.01,PASS
+Monthly Product Collection,2026-06 | Personal Loan,collection_efficiency,96.38,96.38,0.0,0.01,PASS
+Monthly Product Collection,2026-06 | Short Term Loan,collection_efficiency,97.09,97.09,0.0,0.01,PASS
+Monthly Product Collection,2026-07 | Personal Loan,collection_efficiency,96.19,96.19,0.0,0.01,PASS
+Monthly Product Collection,2026-07 | Short Term Loan,collection_efficiency,96.61,96.61,0.0,0.01,PASS
+Monthly Product Collection,2026-08 | Personal Loan,collection_efficiency,96.3,96.3,0.0,0.01,PASS
+Monthly Product Collection,2026-08 | Short Term Loan,collection_efficiency,96.45,96.45,0.0,0.01,PASS
+Monthly Product Collection,2026-09 | Personal Loan,collection_efficiency,95.25,95.25,0.0,0.01,PASS
+Monthly Product Collection,2026-09 | Short Term Loan,collection_efficiency,96.1,96.1,0.0,0.01,PASS
+Monthly Product Collection,2026-10 | Personal Loan,collection_efficiency,93.56,93.56,0.0,0.01,PASS
+Monthly Product Collection,2026-10 | Short Term Loan,collection_efficiency,94.68,94.68,0.0,0.01,PASS
+Monthly Product Collection,2026-11 | Personal Loan,collection_efficiency,79.99,79.99,0.0,0.01,PASS
+Monthly Product Collection,2026-11 | Short Term Loan,collection_efficiency,82.78,82.78,0.0,0.01,PASS
+Monthly Product Collection,2024-02 | Personal Loan,payment_rate,100.0,100.0,0.0,0.01,PASS
+Monthly Product Collection,2024-02 | Short Term Loan,payment_rate,95.24,95.24,0.0,0.01,PASS
+Monthly Product Collection,2024-03 | Personal Loan,payment_rate,100.0,100.0,0.0,0.01,PASS
+Monthly Product Collection,2024-03 | Short Term Loan,payment_rate,97.8,97.8,0.0,0.01,PASS
+Monthly Product Collection,2024-04 | Personal Loan,payment_rate,95.74,95.74,0.0,0.01,PASS
+Monthly Product Collection,2024-04 | Short Term Loan,payment_rate,98.59,98.59,0.0,0.01,PASS
+Monthly Product Collection,2024-05 | Personal Loan,payment_rate,97.22,97.22,0.0,0.01,PASS
+Monthly Product Collection,2024-05 | Short Term Loan,payment_rate,98.87,98.87,0.0,0.01,PASS
+Monthly Product Collection,2024-06 | Personal Loan,payment_rate,97.22,97.22,0.0,0.01,PASS
+Monthly Product Collection,2024-06 | Short Term Loan,payment_rate,97.07,97.07,0.0,0.01,PASS
+Monthly Product Collection,2024-07 | Personal Loan,payment_rate,98.03,98.03,0.0,0.01,PASS
+Monthly Product Collection,2024-07 | Short Term Loan,payment_rate,97.57,97.57,0.0,0.01,PASS
+Monthly Product Collection,2024-08 | Personal Loan,payment_rate,98.33,98.33,0.0,0.01,PASS
+Monthly Product Collection,2024-08 | Short Term Loan,payment_rate,97.59,97.59,0.0,0.01,PASS
+Monthly Product Collection,2024-09 | Personal Loan,payment_rate,97.27,97.27,0.0,0.01,PASS
+Monthly Product Collection,2024-09 | Short Term Loan,payment_rate,96.85,96.85,0.0,0.01,PASS
+Monthly Product Collection,2024-10 | Personal Loan,payment_rate,97.24,97.24,0.0,0.01,PASS
+Monthly Product Collection,2024-10 | Short Term Loan,payment_rate,97.38,97.38,0.0,0.01,PASS
+Monthly Product Collection,2024-11 | Personal Loan,payment_rate,97.36,97.36,0.0,0.01,PASS
+Monthly Product Collection,2024-11 | Short Term Loan,payment_rate,97.28,97.28,0.0,0.01,PASS
+Monthly Product Collection,2024-12 | Personal Loan,payment_rate,97.38,97.38,0.0,0.01,PASS
+Monthly Product Collection,2024-12 | Short Term Loan,payment_rate,97.04,97.04,0.0,0.01,PASS
+Monthly Product Collection,2025-01 | Personal Loan,payment_rate,96.55,96.55,0.0,0.01,PASS
+Monthly Product Collection,2025-01 | Short Term Loan,payment_rate,97.51,97.51,0.0,0.01,PASS
+Monthly Product Collection,2025-02 | Personal Loan,payment_rate,96.51,96.51,0.0,0.01,PASS
+Monthly Product Collection,2025-02 | Short Term Loan,payment_rate,96.77,96.77,0.0,0.01,PASS
+Monthly Product Collection,2025-03 | Personal Loan,payment_rate,96.93,96.93,0.0,0.01,PASS
+Monthly Product Collection,2025-03 | Short Term Loan,payment_rate,96.66,96.66,0.0,0.01,PASS
+Monthly Product Collection,2025-04 | Personal Loan,payment_rate,97.58,97.58,0.0,0.01,PASS
+Monthly Product Collection,2025-04 | Short Term Loan,payment_rate,96.42,96.42,0.0,0.01,PASS
+Monthly Product Collection,2025-05 | Personal Loan,payment_rate,97.73,97.73,0.0,0.01,PASS
+Monthly Product Collection,2025-05 | Short Term Loan,payment_rate,97.7,97.7,0.0,0.01,PASS
+Monthly Product Collection,2025-06 | Personal Loan,payment_rate,97.22,97.22,0.0,0.01,PASS
+Monthly Product Collection,2025-06 | Short Term Loan,payment_rate,97.54,97.54,0.0,0.01,PASS
+Monthly Product Collection,2025-07 | Personal Loan,payment_rate,97.89,97.89,0.0,0.01,PASS
+Monthly Product Collection,2025-07 | Short Term Loan,payment_rate,98.1,98.1,0.0,0.01,PASS
+Monthly Product Collection,2025-08 | Personal Loan,payment_rate,98.92,98.92,0.0,0.01,PASS
+Monthly Product Collection,2025-08 | Short Term Loan,payment_rate,97.07,97.07,0.0,0.01,PASS
+Monthly Product Collection,2025-09 | Personal Loan,payment_rate,98.24,98.24,0.0,0.01,PASS
+Monthly Product Collection,2025-09 | Short Term Loan,payment_rate,97.57,97.57,0.0,0.01,PASS
+Monthly Product Collection,2025-10 | Personal Loan,payment_rate,97.8,97.8,0.0,0.01,PASS
+Monthly Product Collection,2025-10 | Short Term Loan,payment_rate,97.18,97.18,0.0,0.01,PASS
+Monthly Product Collection,2025-11 | Personal Loan,payment_rate,98.02,98.02,0.0,0.01,PASS
+Monthly Product Collection,2025-11 | Short Term Loan,payment_rate,98.43,98.43,0.0,0.01,PASS
+Monthly Product Collection,2025-12 | Personal Loan,payment_rate,97.28,97.28,0.0,0.01,PASS
+Monthly Product Collection,2025-12 | Short Term Loan,payment_rate,97.38,97.38,0.0,0.01,PASS
+Monthly Product Collection,2026-01 | Personal Loan,payment_rate,97.18,97.18,0.0,0.01,PASS
+Monthly Product Collection,2026-01 | Short Term Loan,payment_rate,97.35,97.35,0.0,0.01,PASS
+Monthly Product Collection,2026-02 | Personal Loan,payment_rate,97.52,97.52,0.0,0.01,PASS
+Monthly Product Collection,2026-02 | Short Term Loan,payment_rate,98.25,98.25,0.0,0.01,PASS
+Monthly Product Collection,2026-03 | Personal Loan,payment_rate,98.16,98.16,0.0,0.01,PASS
+Monthly Product Collection,2026-03 | Short Term Loan,payment_rate,98.01,98.01,0.0,0.01,PASS
+Monthly Product Collection,2026-04 | Personal Loan,payment_rate,96.74,96.74,0.0,0.01,PASS
+Monthly Product Collection,2026-04 | Short Term Loan,payment_rate,97.38,97.38,0.0,0.01,PASS
+Monthly Product Collection,2026-05 | Personal Loan,payment_rate,96.87,96.87,0.0,0.01,PASS
+Monthly Product Collection,2026-05 | Short Term Loan,payment_rate,97.4,97.4,0.0,0.01,PASS
+Monthly Product Collection,2026-06 | Personal Loan,payment_rate,96.95,96.95,0.0,0.01,PASS
+Monthly Product Collection,2026-06 | Short Term Loan,payment_rate,97.69,97.69,0.0,0.01,PASS
+Monthly Product Collection,2026-07 | Personal Loan,payment_rate,96.38,96.38,0.0,0.01,PASS
+Monthly Product Collection,2026-07 | Short Term Loan,payment_rate,96.75,96.75,0.0,0.01,PASS
+Monthly Product Collection,2026-08 | Personal Loan,payment_rate,96.33,96.33,0.0,0.01,PASS
+Monthly Product Collection,2026-08 | Short Term Loan,payment_rate,96.99,96.99,0.0,0.01,PASS
+Monthly Product Collection,2026-09 | Personal Loan,payment_rate,95.59,95.59,0.0,0.01,PASS
+Monthly Product Collection,2026-09 | Short Term Loan,payment_rate,96.43,96.43,0.0,0.01,PASS
+Monthly Product Collection,2026-10 | Personal Loan,payment_rate,93.59,93.59,0.0,0.01,PASS
+Monthly Product Collection,2026-10 | Short Term Loan,payment_rate,94.01,94.01,0.0,0.01,PASS
+Monthly Product Collection,2026-11 | Personal Loan,payment_rate,79.76,79.76,0.0,0.01,PASS
+Monthly Product Collection,2026-11 | Short Term Loan,payment_rate,80.76,80.76,0.0,0.01,PASS
