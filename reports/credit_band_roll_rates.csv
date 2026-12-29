@@ -1,0 +1,6 @@
+credit_band,Stable,Cured,Improved,Deteriorated,Closed,total_loans,deterioration_rate,stabilization_rate,closure_rate,previous_delinquent_loans,cure_rate
+A,415,29,1,99,190,734,13.49,56.54,25.89,158,18.35
+B,269,16,0,89,102,476,18.7,56.51,21.43,167,9.58
+C,202,13,1,63,51,330,19.09,61.21,15.45,144,9.03
+D,118,4,0,33,17,172,19.19,68.6,9.88,87,4.6
+E,20,3,0,4,1,28,14.29,71.43,3.57,21,14.29

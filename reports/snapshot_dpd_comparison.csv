@@ -1,0 +1,7 @@
+dpd_bucket,previous_month,current_month,change
+0 DPD,1163,942,-221
+1-30 DPD,174,215,41
+31-60 DPD,58,49,-9
+61-90 DPD,26,21,-5
+90+ DPD,319,338,19
+Closed,7901,8266,365

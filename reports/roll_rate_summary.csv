@@ -1,0 +1,16 @@
+metric,value,unit
+Total Tracked Loans,1740.0,Count
+Previously Delinquent Loans,577.0,Count
+Previously Current Loans,1163.0,Count
+Cured Loans,65.0,Count
+Improved Loans,2.0,Count
+Deteriorated Loans,288.0,Count
+Stable Loans,1024.0,Count
+Closed Loans,361.0,Count
+New Delinquent Loans,201.0,Count
+Cure Rate,11.27,%
+Improvement Rate,0.35,%
+Deterioration Rate,16.55,%
+Stabilization Rate,58.85,%
+Closure Rate,20.75,%
+New Delinquency Rate,17.28,%
