@@ -1,0 +1,8 @@
+metric,value,unit
+Total Due Installments,30445.0,Count
+Paid Installments,29350.0,Count
+Unpaid Installments,1095.0,Count
+Total Amount Due,282096305.62,INR
+Total Amount Collected,271624372.41,INR
+Total Uncollected Amount,10471933.21,INR
+Collection Efficiency,96.29,%
