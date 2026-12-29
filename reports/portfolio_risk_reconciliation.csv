@@ -1,0 +1,8 @@
+metric,python_value,sql_value,difference,tolerance,status
+delinquency_rate,39.81,39.81,0.0,0.01,PASS
+par_30,17.71,17.71,0.0,0.01,PASS
+par_60,15.59,15.59,0.0,0.01,PASS
+par_90,14.51,14.51,0.0,0.01,PASS
+total_active_loans,1565.0,1565.0,0.0,0.0,PASS
+total_delinquent_loans,623.0,623.0,0.0,0.0,PASS
+total_outstanding_principal,51422159.75,51422159.75,0.0,0.01,PASS

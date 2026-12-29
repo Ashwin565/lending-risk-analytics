@@ -1,0 +1,16 @@
+dpd_bucket,python_value,sql_value,metric,difference,tolerance,status
+0 DPD,22175.0,22175.0,installment_count,0.0,0.0,PASS
+1-30 DPD,6064.0,6064.0,installment_count,0.0,0.0,PASS
+31-60 DPD,877.0,877.0,installment_count,0.0,0.0,PASS
+61-90 DPD,478.0,478.0,installment_count,0.0,0.0,PASS
+90+ DPD,851.0,851.0,installment_count,0.0,0.0,PASS
+0 DPD,186075603.58,186075603.58,total_principal_due,0.0,0.01,PASS
+1-30 DPD,49852765.4,49852765.4,total_principal_due,0.0,0.01,PASS
+31-60 DPD,7522021.93,7522021.93,total_principal_due,0.0,0.01,PASS
+61-90 DPD,3846068.8,3846068.8,total_principal_due,0.0,0.01,PASS
+90+ DPD,7343141.76,7343141.76,total_principal_due,0.0,0.01,PASS
+0 DPD,72.84,72.84,percentage,0.0,0.01,PASS
+1-30 DPD,19.92,19.92,percentage,0.0,0.01,PASS
+31-60 DPD,2.88,2.88,percentage,0.0,0.01,PASS
+61-90 DPD,1.57,1.57,percentage,0.0,0.01,PASS
+90+ DPD,2.8,2.8,percentage,0.0,0.01,PASS
