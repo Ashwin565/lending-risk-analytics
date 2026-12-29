@@ -1,0 +1,15 @@
+metric,value,unit
+Total Disbursed Loans,9831.0,Loans
+Eligible EWS Loans,9250.0,Loans
+Excluded Loans,581.0,Loans
+Ever 30+ DPD Loans,1473.0,Loans
+Ever 30+ DPD Rate,15.92,%
+Ever 60+ DPD Rate,8.28,%
+Ever 90+ DPD Rate,4.21,%
+Flagged Loans,259.0,Loans
+Flagged Portfolio Share,2.8,%
+Flagged 30+ DPD Loans,143.0,Loans
+Flagged Delinquency Rate,55.21,%
+Delinquent Loan Coverage,9.71,%
+Active Flagged Loans,126.0,Loans
+Active Flagged Outstanding Principal,3142266.87,INR

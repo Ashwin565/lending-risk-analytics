@@ -1,0 +1,5 @@
+enquiry_group,total_loans,total_disbursed_principal,outstanding_principal,overdue_principal,ever_30plus_loans,ever_60plus_loans,ever_90plus_loans,current_30plus_loans,avg_max_dpd,ever_30plus_rate,ever_60plus_rate,ever_90plus_rate,current_30plus_rate,loan_share_pct,risk_lift_vs_zero_enquiries,risk_difference_pp
+0,5450,167761100.0,19427561.79,2415847.07,716,280,63,80,17.7,13.14,5.14,1.16,1.47,58.92,1.0,0.0
+1,2780,81425100.0,9746687.48,1879224.56,415,205,100,103,27.0,14.93,7.37,3.6,3.71,30.05,1.14,1.79
+2,761,21971500.0,4648907.08,2264582.85,199,153,113,113,72.61,26.15,20.11,14.85,14.85,8.23,1.99,13.01
+3+,259,8741800.0,3142266.87,2537032.79,143,128,113,112,182.85,55.21,49.42,43.63,43.24,2.8,4.2,42.07

@@ -1,0 +1,9 @@
+product,enquiry_group,total_loans,ever_30plus_loans,ever_60plus_loans,ever_90plus_loans,outstanding_principal,overdue_principal,ever_30plus_rate,ever_60plus_rate,ever_90plus_rate
+Personal Loan,0,1206,335,123,15,18694710.63,1891270.63,27.78,10.2,1.24
+Personal Loan,1,582,167,63,15,9116395.75,1338984.92,28.69,10.82,2.58
+Personal Loan,2,158,60,36,25,3979017.08,1630374.64,37.97,22.78,15.82
+Personal Loan,3+,68,46,38,34,2572452.05,1976003.87,67.65,55.88,50.0
+Short Term Loan,0,4244,381,157,48,732851.16,524576.44,8.98,3.7,1.13
+Short Term Loan,1,2198,248,142,85,630291.73,540239.64,11.28,6.46,3.87
+Short Term Loan,2,603,139,117,88,669890.0,634208.21,23.05,19.4,14.59
+Short Term Loan,3+,191,97,90,79,569814.82,561028.92,50.79,47.12,41.36

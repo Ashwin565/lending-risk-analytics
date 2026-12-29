@@ -1,0 +1,127 @@
+loan_id,customer_id,product,credit_band,enquiries_30d_post_disbursal,enquiry_group,current_dpd,max_dpd,outstanding_principal,overdue_principal,monitoring_group
+7472,9099,Short Term Loan,A,3,3+,963,963.0,8700.19,8700.19,Enhanced Monitoring
+876,1096,Personal Loan,B,4,3+,956,956.0,23496.4,23496.39,Enhanced Monitoring
+7467,9092,Short Term Loan,D,3,3+,926,926.0,2227.63,2227.63,Enhanced Monitoring
+8539,10477,Short Term Loan,C,4,3+,876,876.0,5800.0,5800.0,Enhanced Monitoring
+6727,8171,Personal Loan,D,5,3+,815,815.0,89148.38,89148.37,Enhanced Monitoring
+732,929,Personal Loan,B,3,3+,796,796.0,35956.61,35956.61,Enhanced Monitoring
+6065,7384,Short Term Loan,D,4,3+,794,794.0,8913.73,8913.720000000001,Enhanced Monitoring
+1957,2384,Short Term Loan,D,4,3+,793,793.0,3700.0,3700.0,Enhanced Monitoring
+4490,5476,Personal Loan,B,3,3+,791,791.0,40176.15,40176.15,Enhanced Monitoring
+9462,11591,Short Term Loan,D,3,3+,787,787.0,7500.0,7500.0,Enhanced Monitoring
+2977,3680,Short Term Loan,D,3,3+,785,785.0,2665.61,2665.62,Enhanced Monitoring
+9431,11550,Short Term Loan,B,3,3+,779,779.0,17200.0,17200.0,Enhanced Monitoring
+9128,11197,Short Term Loan,D,5,3+,730,730.0,5335.38,5335.38,Enhanced Monitoring
+826,1048,Short Term Loan,B,4,3+,723,723.0,1513.63,1513.63,Enhanced Monitoring
+3066,3768,Personal Loan,A,4,3+,716,716.0,120628.32,120628.31999999999,Enhanced Monitoring
+633,835,Short Term Loan,A,3,3+,708,708.0,1934.0,1934.0,Enhanced Monitoring
+4855,5893,Short Term Loan,B,7,3+,681,681.0,10300.0,10300.0,Enhanced Monitoring
+6717,8159,Short Term Loan,B,4,3+,680,680.0,3387.3,3387.3,Enhanced Monitoring
+8524,10459,Short Term Loan,C,3,3+,662,662.0,3467.39,3467.3900000000003,Enhanced Monitoring
+3638,4497,Short Term Loan,C,3,3+,652,652.0,10300.0,10299.99,Enhanced Monitoring
+6382,7784,Short Term Loan,A,3,3+,646,646.0,9100.0,9100.0,Enhanced Monitoring
+7074,8595,Personal Loan,D,3,3+,643,643.0,64257.05,64257.049999999996,Enhanced Monitoring
+5820,7105,Short Term Loan,B,3,3+,642,642.0,7100.0,7100.0,Enhanced Monitoring
+6869,8314,Short Term Loan,E,3,3+,632,632.0,9686.42,9686.42,Enhanced Monitoring
+4220,5198,Short Term Loan,E,3,3+,629,629.0,6308.66,6308.66,Enhanced Monitoring
+3559,4389,Short Term Loan,C,3,3+,616,616.0,3516.54,3516.54,Enhanced Monitoring
+8491,10411,Short Term Loan,B,3,3+,615,615.0,10400.0,10400.0,Enhanced Monitoring
+1282,1612,Personal Loan,B,3,3+,612,612.0,21926.32,21926.309999999998,Enhanced Monitoring
+1412,1778,Short Term Loan,B,3,3+,603,603.0,2342.43,2342.43,Enhanced Monitoring
+1467,1838,Personal Loan,C,4,3+,596,596.0,56651.06,56651.06,Enhanced Monitoring
+7819,9529,Short Term Loan,B,4,3+,596,596.0,4400.0,4400.0,Enhanced Monitoring
+2627,3227,Short Term Loan,E,5,3+,586,586.0,10500.0,10500.0,Enhanced Monitoring
+9621,11760,Short Term Loan,B,5,3+,556,556.0,999.54,999.55,Enhanced Monitoring
+3664,4523,Personal Loan,B,3,3+,552,552.0,23394.21,23394.22,Enhanced Monitoring
+702,890,Short Term Loan,D,3,3+,535,535.0,2435.89,2435.89,Enhanced Monitoring
+6904,8370,Short Term Loan,C,3,3+,531,531.0,2450.26,2450.26,Enhanced Monitoring
+9076,11107,Personal Loan,A,4,3+,527,527.0,40473.77,40473.78,Enhanced Monitoring
+4330,5301,Short Term Loan,C,3,3+,519,519.0,14700.0,14700.0,Enhanced Monitoring
+3120,3850,Personal Loan,D,5,3+,497,497.0,90154.03,90154.02,Enhanced Monitoring
+9029,11067,Short Term Loan,C,4,3+,489,489.0,7982.93,7982.93,Enhanced Monitoring
+1219,1551,Short Term Loan,B,3,3+,485,485.0,10900.0,10900.0,Enhanced Monitoring
+3799,4699,Short Term Loan,C,3,3+,471,471.0,4474.07,4474.07,Enhanced Monitoring
+4049,5018,Short Term Loan,A,4,3+,469,469.0,4114.77,4114.77,Enhanced Monitoring
+9458,11584,Short Term Loan,B,3,3+,467,467.0,9100.0,9099.99,Enhanced Monitoring
+6021,7332,Short Term Loan,B,5,3+,436,436.0,12600.0,12600.0,Enhanced Monitoring
+2044,2533,Short Term Loan,A,4,3+,436,436.0,2438.59,2438.59,Enhanced Monitoring
+7293,8867,Short Term Loan,B,4,3+,435,435.0,6500.0,6500.0,Enhanced Monitoring
+3345,4125,Personal Loan,A,3,3+,411,411.0,51784.58,51784.57,Enhanced Monitoring
+8519,10453,Short Term Loan,D,4,3+,409,409.0,3614.5,3614.5,Enhanced Monitoring
+9780,11957,Short Term Loan,A,3,3+,397,397.0,4200.0,4200.0,Enhanced Monitoring
+2787,3443,Short Term Loan,D,3,3+,365,365.0,25100.0,25100.0,Enhanced Monitoring
+837,1056,Short Term Loan,C,5,3+,358,358.0,8110.87,8110.87,Enhanced Monitoring
+8842,10858,Personal Loan,A,5,3+,357,357.0,35237.42,35237.41,Enhanced Monitoring
+1216,1547,Short Term Loan,D,3,3+,353,353.0,30000.0,29999.99,Enhanced Monitoring
+6983,8462,Short Term Loan,C,3,3+,346,346.0,7100.0,7100.0,Enhanced Monitoring
+1247,1581,Short Term Loan,D,3,3+,345,345.0,7534.17,7534.17,Enhanced Monitoring
+2887,3569,Personal Loan,E,3,3+,341,341.0,104208.85,104208.87000000001,Enhanced Monitoring
+2293,2828,Short Term Loan,A,3,3+,339,339.0,7300.0,7300.0,Enhanced Monitoring
+6719,8160,Short Term Loan,C,4,3+,337,337.0,13600.0,13600.0,Enhanced Monitoring
+8012,9787,Short Term Loan,A,4,3+,337,337.0,7300.0,7300.0,Enhanced Monitoring
+3293,4069,Short Term Loan,C,3,3+,327,327.0,5700.0,5700.0,Enhanced Monitoring
+8335,10195,Personal Loan,D,4,3+,322,322.0,24808.25,24808.25,Enhanced Monitoring
+7610,9268,Personal Loan,B,5,3+,307,307.0,96470.85,96470.85,Enhanced Monitoring
+3243,4019,Short Term Loan,C,3,3+,306,306.0,8100.0,8100.0,Enhanced Monitoring
+7541,9180,Personal Loan,D,4,3+,294,294.0,123810.35,123810.36,Enhanced Monitoring
+2330,2863,Personal Loan,B,3,3+,279,279.0,43180.18,43180.18,Enhanced Monitoring
+2515,3070,Personal Loan,A,4,3+,277,277.0,23000.11,23000.120000000003,Enhanced Monitoring
+4508,5489,Personal Loan,C,4,3+,276,276.0,59303.49,59303.49,Enhanced Monitoring
+4347,5326,Short Term Loan,C,3,3+,253,253.0,3304.64,3304.64,Enhanced Monitoring
+3601,4446,Short Term Loan,B,3,3+,248,248.0,18800.0,18800.0,Enhanced Monitoring
+2494,3048,Short Term Loan,A,3,3+,239,239.0,9600.0,9600.0,Enhanced Monitoring
+1215,1546,Short Term Loan,C,4,3+,237,237.0,9740.56,9740.56,Enhanced Monitoring
+1446,1814,Short Term Loan,C,3,3+,237,237.0,9000.0,9000.0,Enhanced Monitoring
+609,808,Short Term Loan,C,3,3+,232,232.0,7100.0,7100.0,Enhanced Monitoring
+241,326,Personal Loan,D,3,3+,222,222.0,68420.44,68420.44,Enhanced Monitoring
+6223,7606,Personal Loan,D,4,3+,220,220.0,27654.56,27654.559999999998,Enhanced Monitoring
+5668,6900,Personal Loan,D,7,3+,216,216.0,113172.11,113172.1,Enhanced Monitoring
+1722,2120,Short Term Loan,C,3,3+,200,200.0,3736.1,3736.09,Enhanced Monitoring
+2877,3549,Short Term Loan,B,3,3+,181,181.0,20270.88,20270.870000000003,Enhanced Monitoring
+2540,3104,Personal Loan,C,3,3+,175,175.0,63892.82,53995.22,Enhanced Monitoring
+6160,7505,Personal Loan,B,4,3+,161,161.0,90831.0,90830.99,Enhanced Monitoring
+2455,3005,Short Term Loan,B,3,3+,161,161.0,4466.64,4466.64,Enhanced Monitoring
+9285,11367,Personal Loan,A,3,3+,154,154.0,104873.25,104873.25,Enhanced Monitoring
+3965,4918,Short Term Loan,C,3,3+,151,151.0,1527.56,1527.56,Enhanced Monitoring
+6222,7605,Short Term Loan,B,4,3+,148,148.0,5133.86,5133.87,Enhanced Monitoring
+5558,6768,Short Term Loan,B,5,3+,144,144.0,3352.01,3352.01,Enhanced Monitoring
+6405,7812,Short Term Loan,B,3,3+,144,144.0,2185.31,2185.31,Enhanced Monitoring
+7387,8994,Short Term Loan,D,3,3+,143,143.0,2750.38,2750.38,Enhanced Monitoring
+5081,6176,Short Term Loan,B,3,3+,140,140.0,20300.0,20300.0,Enhanced Monitoring
+5864,7155,Short Term Loan,E,3,3+,136,136.0,7480.46,7480.46,Enhanced Monitoring
+8874,10892,Personal Loan,B,4,3+,133,133.0,14073.78,9852.33,Enhanced Monitoring
+7103,8628,Short Term Loan,C,3,3+,133,133.0,7300.0,7300.0,Enhanced Monitoring
+5852,7143,Personal Loan,B,3,3+,124,124.0,57332.86,57332.869999999995,Enhanced Monitoring
+1809,2207,Personal Loan,B,3,3+,122,122.0,60410.66,22360.6,Enhanced Monitoring
+5488,6667,Personal Loan,D,4,3+,120,139.0,120238.81,57790.59,Enhanced Monitoring
+3163,3907,Short Term Loan,B,4,3+,117,117.0,2085.23,2085.23,Enhanced Monitoring
+1749,2153,Personal Loan,B,4,3+,110,110.0,20929.27,20929.27,Enhanced Monitoring
+1139,1467,Short Term Loan,C,4,3+,109,109.0,4202.07,4202.07,Enhanced Monitoring
+7565,9211,Short Term Loan,D,3,3+,107,107.0,4318.94,4318.94,Enhanced Monitoring
+5597,6818,Personal Loan,A,3,3+,103,103.0,41802.16,41802.16,Enhanced Monitoring
+9355,11449,Personal Loan,B,3,3+,102,102.0,51000.0,33162.68,Enhanced Monitoring
+4140,5107,Short Term Loan,B,6,3+,97,97.0,13700.0,13700.0,Enhanced Monitoring
+5654,6883,Short Term Loan,A,3,3+,92,92.0,10900.0,10900.0,Enhanced Monitoring
+5579,6804,Short Term Loan,D,4,3+,76,91.0,4471.77,4471.77,Enhanced Monitoring
+8406,10287,Short Term Loan,C,3,3+,64,64.0,3500.0,3500.0,Enhanced Monitoring
+6743,8187,Personal Loan,C,3,3+,61,61.0,39661.8,16145.17,Enhanced Monitoring
+3287,4063,Personal Loan,B,3,3+,61,61.0,16462.07,16462.059999999998,Enhanced Monitoring
+3302,4083,Short Term Loan,E,4,3+,60,60.0,5500.0,5500.0,Enhanced Monitoring
+9332,11408,Short Term Loan,C,3,3+,59,59.0,1105.71,1105.71,Enhanced Monitoring
+7888,9615,Short Term Loan,D,4,3+,58,58.0,4325.44,4325.4400000000005,Enhanced Monitoring
+7302,8880,Personal Loan,A,5,3+,48,48.0,88416.86,7789.51,Enhanced Monitoring
+2778,3430,Personal Loan,A,3,3+,46,46.0,83526.89,31975.879999999997,Enhanced Monitoring
+2913,3598,Personal Loan,B,3,3+,28,28.0,103019.76,15607.55,Enhanced Monitoring
+1015,1320,Personal Loan,C,3,3+,15,27.0,8586.57,4252.99,Enhanced Monitoring
+3683,4547,Short Term Loan,C,4,3+,12,12.0,3462.0,3462.0,Enhanced Monitoring
+1078,1392,Short Term Loan,D,4,3+,8,12.0,2784.21,2784.21,Enhanced Monitoring
+8431,10321,Short Term Loan,A,3,3+,5,5.0,1970.69,1970.68,Enhanced Monitoring
+2236,2765,Personal Loan,D,4,3+,1,10.0,71154.32,13527.27,Enhanced Monitoring
+4341,5316,Personal Loan,C,3,3+,0,18.0,51793.97,0.0,Enhanced Monitoring
+8944,10984,Personal Loan,B,3,3+,0,30.0,34781.34,0.0,Enhanced Monitoring
+1507,1890,Personal Loan,A,3,3+,0,30.0,28616.7,0.0,Enhanced Monitoring
+1829,2223,Personal Loan,A,3,3+,0,52.0,27690.23,0.0,Enhanced Monitoring
+4745,5780,Personal Loan,C,3,3+,0,17.0,16043.44,0.0,Enhanced Monitoring
+3658,4519,Short Term Loan,B,3,3+,0,0.0,5378.59,0.0,Enhanced Monitoring
+1399,1763,Short Term Loan,B,3,3+,0,0.0,1747.24,0.0,Enhanced Monitoring
+8788,10778,Short Term Loan,A,3,3+,0,0.0,1660.03,0.0,Enhanced Monitoring

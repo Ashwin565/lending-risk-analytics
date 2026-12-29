@@ -1,0 +1,3 @@
+monitoring_group,total_loans,ever_30plus_loans,ever_60plus_loans,ever_90plus_loans,outstanding_principal,overdue_principal,ever_30plus_rate,ever_60plus_rate,ever_90plus_rate,portfolio_share_pct
+Enhanced Monitoring,259,143,128,113,3142266.87,2537032.79,55.21,49.42,43.63,2.8
+Standard Monitoring,8991,1330,638,276,33823156.35,6559654.48,14.79,7.1,3.07,97.2
