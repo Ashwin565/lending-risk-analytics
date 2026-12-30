@@ -1,0 +1,12 @@
+metric,value,unit
+Total Disbursed Loans,9831.0,Loans
+90+ DPD Loans,338.0,Loans
+Total Disbursed Principal,297016400.0,INR
+Total Outstanding Principal,51422159.75,INR
+Estimated Principal Loss,7459082.47,INR
+Principal Loss Rate,2.51,%
+90+ DPD Loan Rate,3.44,%
+Outstanding Principal Loss Share,14.51,%
+Average Loss per 90+ DPD Loan,22068.29,INR
+Overdue Principal on 90+ DPD Loans,6906457.59,INR
+Remaining Principal Not Yet Due,552624.88,INR

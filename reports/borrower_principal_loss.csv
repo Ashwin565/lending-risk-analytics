@@ -1,0 +1,3 @@
+borrower_type,total_loans,defaulted_loans,disbursed_principal,outstanding_principal,overdue_principal,principal_lost,defaulted_loan_rate,principal_loss_rate,outstanding_loss_share,avg_loss_per_defaulted_loan,loss_contribution_pct
+New Borrower,6331,290,188372000.0,31522571.14,7412179.91,6191232.59,4.58,3.29,19.64,21349.08,83.0
+Repeat Borrower,3500,48,108644400.0,19899588.61,2158701.29,1267849.88,1.37,1.17,6.37,26413.54,17.0

@@ -1,0 +1,3 @@
+product,total_loans,defaulted_loans,disbursed_principal,outstanding_principal,overdue_principal,principal_lost,defaulted_loan_rate,principal_loss_rate,outstanding_loss_share,avg_loss_per_defaulted_loan,loss_contribution_pct
+Personal Loan,2134,88,217998000.0,45844508.21,6988621.22,5646980.42,4.12,2.59,12.32,64170.23,75.71
+Short Term Loan,7697,250,79018400.0,5577651.54,2582259.98,1812102.05,3.25,2.29,32.49,7248.41,24.29
