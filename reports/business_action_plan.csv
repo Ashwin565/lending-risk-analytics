@@ -1,0 +1,4 @@
+recommendation_id,action,owner,proposed_timeline,review_frequency,status
+R01,Review weak credit band underwriting,Credit Risk Team,Within 30 days,Monthly,Proposed
+R02,Pilot early warning monitoring,Portfolio Monitoring Team,Within 14 days,Weekly,Proposed
+R03,Pilot preventive collections queue,Collections Team,Within 7 days,Weekly,Proposed

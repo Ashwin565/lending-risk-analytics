@@ -1,0 +1,4 @@
+scenario,assumed_recovery_pct,target_overdue_principal,potential_principal_recovery
+Conservative,5,438760.89,21938.04
+Moderate,10,438760.89,43876.09
+Optimistic,20,438760.89,87752.18
