@@ -1,10 +1,13 @@
+
 -- Project: Digital Lending Portfolio Risk & Collections Analytics
 -- Task: M2 - Import CSV Data
 -- Snapshot Date: 2026-11-30
 
 USE lending_risk_analytics;
 
+-- ============================================
 -- 1. Import Customers Data
+-- ============================================
 
 LOAD DATA LOCAL INFILE
 'C:/Users/Ashwin.V/git/lending-risk-analytics/data/raw/customers.csv'
@@ -32,7 +35,11 @@ SET
     credit_utilisation_pct = NULLIF(@credit_utilisation_pct, ''),
     source_channel = TRIM(TRAILING '\r' FROM @source_channel);
 
+SHOW WARNINGS;
+
+-- ============================================
 -- 2. Import Applications Data
+-- ============================================
 
 LOAD DATA LOCAL INFILE
 'C:/Users/Ashwin.V/git/lending-risk-analytics/data/raw/applications.csv'
@@ -58,10 +65,9 @@ SET
 
 SHOW WARNINGS;
 
-SELECT COUNT(*) AS total_applications
-FROM applications;
-
+-- ============================================
 -- 3. Import Loans Data
+-- ============================================
 
 LOAD DATA LOCAL INFILE
 'C:/Users/Ashwin.V/git/lending-risk-analytics/data/raw/loans.csv'
@@ -93,10 +99,9 @@ SET
 
 SHOW WARNINGS;
 
-SELECT COUNT(*) AS total_loans
-FROM loans;
-
+-- ============================================
 -- 4. Import Installments Data
+-- ============================================
 
 LOAD DATA LOCAL INFILE
 'C:/Users/Ashwin.V/git/lending-risk-analytics/data/raw/installments.csv'
@@ -123,80 +128,10 @@ SET
     penalty_paid = TRIM(TRAILING '\r' FROM @penalty_paid);
 
 SHOW WARNINGS;
-SELECT COUNT(*) AS total_installments
-FROM installments;
 
-SELECT a.application_id, a.loan_id
-FROM applications a
-LEFT JOIN loans l
-    ON a.loan_id = l.loan_id
-WHERE a.loan_id IS NOT NULL
-    AND l.loan_id IS NULL;
-
-ALTER TABLE applications
-ADD CONSTRAINT fk_application_loan
-FOREIGN KEY (loan_id)
-REFERENCES loans(loan_id);
-
-SHOW CREATE TABLE applications;
-
--- 5. Verify Imported Row Counts
-
-SELECT 'Customers' AS table_name,
-       COUNT(*) AS total_rows
-FROM customers
-
-UNION ALL
-
-SELECT 'Applications', COUNT(*)
-FROM applications
-
-UNION ALL
-
-SELECT 'Loans', COUNT(*)
-FROM loans
-
-UNION ALL
-
-SELECT 'Installments', COUNT(*)
-FROM installments;
-
--- Preview imported records
-
-SELECT * FROM customers
-LIMIT 5;
-
-SELECT * FROM applications
-LIMIT 5;
-
-SELECT * FROM loans
-LIMIT 5;
-
-SELECT * FROM installments
-LIMIT 5;
-
--- Verify missing values
-
-SELECT
-    COUNT(*) - COUNT(bureau_score) AS missing_bureau_score,
-    COUNT(*) - COUNT(credit_utilisation_pct) AS missing_utilisation
-FROM customers;
-
-SELECT
-    COUNT(*) - COUNT(bureau_score) AS missing_bureau_score,
-    COUNT(*) - COUNT(reject_reason) AS missing_reject_reason,
-    COUNT(*) - COUNT(loan_id) AS missing_loan_id
-FROM applications;
-
-SELECT
-    COUNT(*) - COUNT(closed_date) AS missing_closed_date
-FROM loans;
-
-SELECT
-    COUNT(*) - COUNT(paid_date) AS missing_paid_date
-FROM installments;
-
--- 5. Validate Record Counts
+-- ============================================
+-- 5. Validate Imported Record Counts
+-- ============================================
 
 SELECT 'customers' AS table_name, COUNT(*) AS total_records
 FROM customers
@@ -216,7 +151,9 @@ UNION ALL
 SELECT 'installments', COUNT(*)
 FROM installments;
 
+-- ============================================
 -- 6. Validate Application-Loan Relationship
+-- ============================================
 
 SELECT COUNT(*) AS invalid_loan_references
 FROM applications AS a
@@ -225,14 +162,41 @@ LEFT JOIN loans AS l
 WHERE a.loan_id IS NOT NULL
     AND l.loan_id IS NULL;
 
+-- ============================================
 -- 7. Add Application-Loan Foreign Key
+-- ============================================
+
+-- Execute only if invalid_loan_references = 0
+-- and the foreign key does not already exist.
 
 ALTER TABLE applications
 ADD CONSTRAINT fk_application_loan
 FOREIGN KEY (loan_id)
 REFERENCES loans(loan_id);
 
--- 8. Validate Missing Values
+SHOW CREATE TABLE applications;
+
+-- ============================================
+-- 8. Preview Imported Records
+-- ============================================
+
+SELECT * FROM customers
+LIMIT 5;
+
+SELECT * FROM applications
+LIMIT 5;
+
+SELECT * FROM loans
+LIMIT 5;
+
+SELECT * FROM installments
+LIMIT 5;
+
+-- ============================================
+-- 9. Validate Missing Values
+-- ============================================
+
+-- Customers
 
 SELECT
     COUNT(*) - COUNT(bureau_score)
@@ -240,6 +204,8 @@ SELECT
     COUNT(*) - COUNT(credit_utilisation_pct)
         AS missing_credit_utilisation
 FROM customers;
+
+-- Applications
 
 SELECT
     COUNT(*) - COUNT(reject_reason)
@@ -250,10 +216,14 @@ SELECT
         AS missing_loan_id
 FROM applications;
 
+-- Loans
+
 SELECT
     COUNT(*) - COUNT(closed_date)
         AS missing_closed_date
 FROM loans;
+
+-- Installments
 
 SELECT
     COUNT(*) - COUNT(paid_date)

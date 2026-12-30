@@ -1,0 +1,4 @@
+employment_type,total_loans,delinquent_loans,outstanding_principal,overdue_amount,par30_principal,par60_principal,par90_principal,delinquency_rate,par_30,par_60,par_90,portfolio_share_pct
+Other,211,90,7105337.82,1559458.21,1416314.59,1327355.52,1320886.9,42.65,19.93,18.68,18.59,13.82
+Self-employed,444,189,14033476.52,2954968.38,2527273.26,2031633.27,1774477.17,42.57,18.01,14.48,12.64,27.29
+Salaried,910,344,30283345.41,5957506.62,5165604.34,4657703.47,4363718.4,37.8,17.06,15.38,14.41,58.89

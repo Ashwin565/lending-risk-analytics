@@ -1,0 +1,3 @@
+is_repeat,total_loans,delinquent_loans,outstanding_principal,overdue_amount,par30_principal,par60_principal,par90_principal,delinquency_rate,par_30,par_60,par_90,portfolio_share_pct
+0,991,478,31522571.14,8098340.43,7354924.28,6547245.46,6191232.59,48.23,23.33,20.77,19.64,61.3
+1,574,145,19899588.61,2373592.78,1754267.91,1469446.8,1267849.88,25.26,8.82,7.38,6.37,38.7

@@ -1,0 +1,10 @@
+metric,value,unit
+Total Disbursed Loans,9831.0,Count
+Total Outstanding Loans,1565.0,Count
+Total Delinquent Loans,623.0,Count
+Total Outstanding Principal,51422159.75,INR
+Total Overdue Amount,10471933.21,INR
+Delinquency Rate,39.81,%
+PAR 30,17.71,%
+PAR 60,15.59,%
+PAR 90,14.51,%

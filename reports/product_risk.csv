@@ -1,0 +1,3 @@
+product,total_loans,delinquent_loans,outstanding_principal,overdue_amount,par30_principal,par60_principal,par90_principal,delinquency_rate,par_30,par_60,par_90,portfolio_share_pct
+Short Term Loan,773,396,5577651.54,2693136.65,2062258.99,1916751.24,1812102.05,51.23,36.97,34.36,32.49,10.85
+Personal Loan,792,227,45844508.21,7778796.56,7046933.2,6099941.02,5646980.42,28.66,15.37,13.31,12.32,89.15

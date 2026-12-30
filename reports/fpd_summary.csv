@@ -1,0 +1,4 @@
+metric,total_loans,eligible_loans,default_loans,fpd_rate
+FPD 1,9831,9623,2582,26.83
+FPD 7,9831,9539,2153,22.57
+FPD 30,9831,9250,667,7.21
