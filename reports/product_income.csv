@@ -1,0 +1,3 @@
+product,total_loans,disbursed_principal,interest_income,processing_fee_income,penalty_income,total_income,avg_income_per_loan,gross_income_yield,income_share_pct
+Personal Loan,2134,217998000.0,22987470.56,6500113,2318299.0,31805882.56,14904.35,14.59,82.13
+Short Term Loan,7697,79018400.0,3629015.44,2374799,915884.0,6919698.44,899.01,8.76,17.87
