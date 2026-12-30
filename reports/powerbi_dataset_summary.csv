@@ -1,0 +1,6 @@
+table_name,row_count,column_count
+dim_customers,12000,14
+fact_applications,23174,13
+fact_loans,9831,37
+fact_installments,34656,21
+dim_date,1429,7
