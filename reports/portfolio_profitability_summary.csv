@@ -1,0 +1,15 @@
+metric,value,unit
+Total Disbursed Loans,9831.0,Loans
+Total Disbursed Principal,297016400.0,INR
+Total Portfolio Income,38725581.0,INR
+Estimated Principal Loss,7459082.47,INR
+Net Portfolio Income,31266498.53,INR
+Gross Income Yield,13.04,%
+Principal Loss Rate,2.51,%
+Net Portfolio Yield,10.53,%
+Average Net Income per Loan,3180.4,INR
+Profitable Loans,9500.0,Loans
+Loss-Making Loans,331.0,Loans
+Break-Even Loans,0.0,Loans
+Profitable Loan Rate,96.63,%
+Loss-Making Loan Rate,3.37,%

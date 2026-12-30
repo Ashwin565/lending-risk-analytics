@@ -1,0 +1,3 @@
+product,total_loans,profitable_loans,loss_making_loans,disbursed_principal,interest_income,processing_fee_income,penalty_income,total_income,principal_lost,net_income,gross_income_yield,principal_loss_rate,net_yield,avg_net_income_per_loan,profitable_loan_rate,profitability_status
+Personal Loan,2134,2052,82,217998000.0,22987470.56,6500113,2318299.0,31805882.56,5646980.42,26158902.14,14.59,2.59,12.0,12258.15,96.16,Profitable
+Short Term Loan,7697,7448,249,79018400.0,3629015.44,2374799,915884.0,6919698.44,1812102.05,5107596.39,8.76,2.29,6.46,663.58,96.76,Profitable
